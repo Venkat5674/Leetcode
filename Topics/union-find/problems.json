@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-16T02:57:15.157Z",
+  "updatedAt": "2026-12-16T02:58:57.679Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -24,6 +24,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
           "lastSyncedAt": "2026-12-16T02:57:15.157Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2076",
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "problemName": "2076-process-restricted-friend-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+      "folderPath": "2076-process-restricted-friend-requests/",
+      "readmePath": "2076-process-restricted-friend-requests/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2076-process-restricted-friend-requests.java",
+          "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
+          "sha": "e99fdbe405eaaddd031376db32c4a4e574d9c94c",
+          "lastSyncedAt": "2026-12-16T02:58:57.679Z"
         }
       ]
     }
