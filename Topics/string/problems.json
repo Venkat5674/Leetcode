@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T02:54:18.637Z",
+  "updatedAt": "2026-12-16T02:54:40.747Z",
   "problems": [
     {
       "frontendId": "1844",
@@ -24,6 +24,26 @@
           "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.java",
           "sha": "0139631ab06d947ade78fb94b2c0e7eaa47c731a",
           "lastSyncedAt": "2026-12-16T02:54:18.637Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "3983-subsequence-after-one-replacement/",
+      "readmePath": "3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3983-subsequence-after-one-replacement.java",
+          "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
+          "sha": "97b4362c4d21204f76030a3ac7e043223b2f6182",
+          "lastSyncedAt": "2026-12-16T02:54:40.747Z"
         }
       ]
     }
