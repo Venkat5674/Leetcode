@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T03:11:27.696Z",
+  "updatedAt": "2026-12-16T03:11:52.019Z",
   "problems": [
     {
       "frontendId": "5",
@@ -163,7 +163,7 @@
           "filename": "3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "sha": "18177b2453411bd6e6a52642034e762ff9ae1f5b",
-          "lastSyncedAt": "2026-12-16T03:01:27.310Z"
+          "lastSyncedAt": "2026-12-16T03:11:52.019Z"
         }
       ]
     },
