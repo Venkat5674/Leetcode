@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T02:55:30.099Z",
+  "updatedAt": "2026-12-16T02:55:38.945Z",
   "problems": [
+    {
+      "frontendId": "1148",
+      "title": "Article Views I",
+      "slug": "article-views-i",
+      "problemName": "1148-article-views-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/article-views-i/",
+      "folderPath": "1148-article-views-i/",
+      "readmePath": "1148-article-views-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1148-article-views-i.sql",
+          "path": "1148-article-views-i/1148-article-views-i.sql",
+          "sha": "edfb1a4ccab8bedbdd708458bce95efbade36675",
+          "lastSyncedAt": "2026-12-16T02:55:38.945Z"
+        }
+      ]
+    },
     {
       "frontendId": "1683",
       "title": "Invalid Tweets",
