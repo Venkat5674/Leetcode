@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T02:57:35.464Z",
+  "updatedAt": "2026-12-16T03:00:32.928Z",
   "problems": [
     {
       "frontendId": "643",
@@ -24,6 +24,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
           "lastSyncedAt": "2026-12-16T02:57:35.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3411",
+      "title": "Maximum Subarray With Equal Products",
+      "slug": "maximum-subarray-with-equal-products",
+      "problemName": "3411-maximum-subarray-with-equal-products",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
+      "folderPath": "3411-maximum-subarray-with-equal-products/",
+      "readmePath": "3411-maximum-subarray-with-equal-products/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3411-maximum-subarray-with-equal-products.java",
+          "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
+          "sha": "388c4d328bf298c2b5dd47d0ab2d0544cb7e2164",
+          "lastSyncedAt": "2026-12-16T03:00:32.928Z"
         }
       ]
     }
