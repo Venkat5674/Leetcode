@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T03:06:21.022Z",
+  "updatedAt": "2026-12-16T03:07:03.709Z",
   "problems": [
     {
       "frontendId": "76",
@@ -84,6 +84,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "dfce6eeafa06354e3069439dbe64cd99feef531a",
           "lastSyncedAt": "2026-12-16T03:06:21.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2747",
+      "title": "Count Zero Request Servers",
+      "slug": "count-zero-request-servers",
+      "problemName": "2747-count-zero-request-servers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-zero-request-servers/",
+      "folderPath": "2747-count-zero-request-servers/",
+      "readmePath": "2747-count-zero-request-servers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2747-count-zero-request-servers.java",
+          "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
+          "sha": "49ed3f7c06aa262dabe80d53d3cb14437c84ade3",
+          "lastSyncedAt": "2026-12-16T03:07:03.709Z"
         }
       ]
     },
