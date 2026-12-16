@@ -5,7 +5,7 @@
     "name": "Least Common Multiple",
     "tagId": "84009"
   },
-  "updatedAt": "2026-12-16T02:57:47.453Z",
+  "updatedAt": "2026-12-16T03:03:37.284Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -23,7 +23,7 @@
           "filename": "1201-ugly-number-iii.java",
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "ee42d3e8ab4f69cd8b299ad37f1d72b5b6f6ad5e",
-          "lastSyncedAt": "2026-12-16T02:57:47.453Z"
+          "lastSyncedAt": "2026-12-16T03:03:37.284Z"
         }
       ]
     }
