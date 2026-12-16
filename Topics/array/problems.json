@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:06:52.839Z",
+  "updatedAt": "2026-12-16T03:06:55.448Z",
   "problems": [
     {
       "frontendId": "34",
@@ -364,6 +364,26 @@
           "path": "1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.java",
           "sha": "1239c649f2a4a07115cfab7856fb9f0c73c4231e",
           "lastSyncedAt": "2026-12-16T03:06:04.989Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1882",
+      "title": "Process Tasks Using Servers",
+      "slug": "process-tasks-using-servers",
+      "problemName": "1882-process-tasks-using-servers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/process-tasks-using-servers/",
+      "folderPath": "1882-process-tasks-using-servers/",
+      "readmePath": "1882-process-tasks-using-servers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1882-process-tasks-using-servers.java",
+          "path": "1882-process-tasks-using-servers/1882-process-tasks-using-servers.java",
+          "sha": "4d7404bb8c22286b758efbcab9cca44a80f140b1",
+          "lastSyncedAt": "2026-12-16T03:06:55.448Z"
         }
       ]
     },
