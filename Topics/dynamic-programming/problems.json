@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T03:01:27.310Z",
+  "updatedAt": "2026-12-16T03:01:39.219Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "9e0391d9098f1e061145565735c4eb4bb70eff76",
           "lastSyncedAt": "2026-12-16T03:00:56.129Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "435",
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "problemName": "0435-non-overlapping-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "folderPath": "0435-non-overlapping-intervals/",
+      "readmePath": "0435-non-overlapping-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0435-non-overlapping-intervals.java",
+          "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
+          "sha": "c4b80d6d72288572236dcfe641caa7517df3f60a",
+          "lastSyncedAt": "2026-12-16T03:01:39.219Z"
         }
       ]
     },
