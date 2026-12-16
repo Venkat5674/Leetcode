@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T03:03:15.440Z",
+  "updatedAt": "2026-12-16T03:04:14.161Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
           "lastSyncedAt": "2026-12-16T03:02:01.251Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2914",
+      "title": "Minimum Number of Changes to Make Binary String Beautiful",
+      "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+      "problemName": "2914-minimum-number-of-changes-to-make-binary-string-beautiful",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/",
+      "folderPath": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/",
+      "readmePath": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2914-minimum-number-of-changes-to-make-binary-string-beautiful.java",
+          "path": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.java",
+          "sha": "0580a84f1a53eead4e1482ac8ba820201c99c01f",
+          "lastSyncedAt": "2026-12-16T03:04:14.161Z"
         }
       ]
     },
