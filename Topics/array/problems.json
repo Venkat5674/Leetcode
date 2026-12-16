@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:05:32.003Z",
+  "updatedAt": "2026-12-16T03:05:45.864Z",
   "problems": [
     {
       "frontendId": "34",
@@ -604,6 +604,26 @@
           "path": "3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.java",
           "sha": "d5c7d8d0f24e6f7eba0a06e17e0c638501f71885",
           "lastSyncedAt": "2026-12-16T03:05:10.167Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3693",
+      "title": "Climbing Stairs II",
+      "slug": "climbing-stairs-ii",
+      "problemName": "3693-climbing-stairs-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs-ii/",
+      "folderPath": "3693-climbing-stairs-ii/",
+      "readmePath": "3693-climbing-stairs-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3693-climbing-stairs-ii.java",
+          "path": "3693-climbing-stairs-ii/3693-climbing-stairs-ii.java",
+          "sha": "570214e8855d616556b058e89eced81f547dedfd",
+          "lastSyncedAt": "2026-12-16T03:05:45.864Z"
         }
       ]
     },
