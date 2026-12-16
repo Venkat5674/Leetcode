@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:01:16.347Z",
+  "updatedAt": "2026-12-16T03:01:27.310Z",
   "problems": [
     {
       "frontendId": "134",
@@ -304,6 +304,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
           "lastSyncedAt": "2026-12-16T02:55:05.628Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3041",
+      "title": "Maximize Consecutive Elements in an Array After Modification",
+      "slug": "maximize-consecutive-elements-in-an-array-after-modification",
+      "problemName": "3041-maximize-consecutive-elements-in-an-array-after-modification",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/",
+      "folderPath": "3041-maximize-consecutive-elements-in-an-array-after-modification/",
+      "readmePath": "3041-maximize-consecutive-elements-in-an-array-after-modification/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3041-maximize-consecutive-elements-in-an-array-after-modification.java",
+          "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
+          "sha": "18177b2453411bd6e6a52642034e762ff9ae1f5b",
+          "lastSyncedAt": "2026-12-16T03:01:27.310Z"
         }
       ]
     },
