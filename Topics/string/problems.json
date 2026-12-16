@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T03:06:21.022Z",
+  "updatedAt": "2026-12-16T03:07:14.881Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
           "lastSyncedAt": "2026-12-16T03:02:01.251Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+      "problemName": "2379-minimum-recolors-to-get-k-consecutive-black-blocks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "folderPath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "readmePath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
+          "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
+          "sha": "a965b7206da6ffca2c9dc8c48189cea440da308b",
+          "lastSyncedAt": "2026-12-16T03:07:14.881Z"
         }
       ]
     },
