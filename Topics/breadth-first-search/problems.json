@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-16T03:03:15.440Z",
+  "updatedAt": "2026-12-16T03:06:36.556Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -44,6 +44,26 @@
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "bc679088d3f9d8b05d400ba3e5d890c34e4da26b",
           "lastSyncedAt": "2026-12-16T03:03:01.627Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1267",
+      "title": "Count Servers that Communicate",
+      "slug": "count-servers-that-communicate",
+      "problemName": "1267-count-servers-that-communicate",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-servers-that-communicate/",
+      "folderPath": "1267-count-servers-that-communicate/",
+      "readmePath": "1267-count-servers-that-communicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1267-count-servers-that-communicate.java",
+          "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.java",
+          "sha": "e76b8afb8b4014eb8c9805ff2d5aa03d86e716ba",
+          "lastSyncedAt": "2026-12-16T03:06:36.556Z"
         }
       ]
     },
