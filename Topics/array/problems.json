@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T02:58:30.473Z",
+  "updatedAt": "2026-12-16T02:58:39.316Z",
   "problems": [
     {
       "frontendId": "134",
@@ -44,6 +44,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "7dcf9805a5d7ae76a163b98a132262abfda3e678",
           "lastSyncedAt": "2026-12-16T02:53:53.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0455-assign-cookies.java",
+          "path": "0455-assign-cookies/0455-assign-cookies.java",
+          "sha": "da514f03e188e849d3620de762389cea1781c281",
+          "lastSyncedAt": "2026-12-16T02:58:39.316Z"
         }
       ]
     },
