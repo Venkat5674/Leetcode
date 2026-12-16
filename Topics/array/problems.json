@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T02:59:40.166Z",
+  "updatedAt": "2026-12-16T02:59:51.464Z",
   "problems": [
     {
       "frontendId": "134",
@@ -84,6 +84,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
           "lastSyncedAt": "2026-12-16T02:57:35.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0912-sort-an-array.java",
+          "path": "0912-sort-an-array/0912-sort-an-array.java",
+          "sha": "b030f6f1e15ef699ac34a174073224bf558bed33",
+          "lastSyncedAt": "2026-12-16T02:59:51.464Z"
         }
       ]
     },
