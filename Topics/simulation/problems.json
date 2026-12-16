@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T03:00:22.034Z",
+  "updatedAt": "2026-12-16T03:01:54.453Z",
   "problems": [
     {
       "frontendId": "2295",
@@ -23,7 +23,7 @@
           "filename": "2295-replace-elements-in-an-array.java",
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "b0ea9abb65f1ae506367838497dff3810d168ef7",
-          "lastSyncedAt": "2026-12-16T02:54:51.637Z"
+          "lastSyncedAt": "2026-12-16T03:01:54.453Z"
         }
       ]
     },
