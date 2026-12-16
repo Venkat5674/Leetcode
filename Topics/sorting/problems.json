@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T03:10:14.775Z",
+  "updatedAt": "2026-12-16T03:10:31.271Z",
   "problems": [
     {
       "frontendId": "435",
@@ -163,7 +163,7 @@
           "filename": "1502-can-make-arithmetic-progression-from-sequence.java",
           "path": "1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
           "sha": "e94d8b1706bfe740f11a57e34ded6ab2838bdeae",
-          "lastSyncedAt": "2026-12-16T02:59:32.378Z"
+          "lastSyncedAt": "2026-12-16T03:10:31.271Z"
         }
       ]
     },
