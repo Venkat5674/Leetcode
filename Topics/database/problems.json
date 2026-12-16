@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "database",
+    "name": "Database",
+    "tagId": "61043"
+  },
+  "updatedAt": "2026-12-16T02:55:30.099Z",
+  "problems": [
+    {
+      "frontendId": "1683",
+      "title": "Invalid Tweets",
+      "slug": "invalid-tweets",
+      "problemName": "1683-invalid-tweets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invalid-tweets/",
+      "folderPath": "1683-invalid-tweets/",
+      "readmePath": "1683-invalid-tweets/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1683-invalid-tweets.sql",
+          "path": "1683-invalid-tweets/1683-invalid-tweets.sql",
+          "sha": "e21e678e658415d10a75fcb984599e2b08cabf58",
+          "lastSyncedAt": "2026-12-16T02:55:30.099Z"
+        }
+      ]
+    }
+  ]
+}
