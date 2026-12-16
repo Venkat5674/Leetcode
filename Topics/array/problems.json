@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:00:32.928Z",
+  "updatedAt": "2026-12-16T03:00:47.909Z",
   "problems": [
     {
       "frontendId": "134",
@@ -304,6 +304,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
           "lastSyncedAt": "2026-12-16T02:55:05.628Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3206",
+      "title": "Alternating Groups I",
+      "slug": "alternating-groups-i",
+      "problemName": "3206-alternating-groups-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/alternating-groups-i/",
+      "folderPath": "3206-alternating-groups-i/",
+      "readmePath": "3206-alternating-groups-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3206-alternating-groups-i.java",
+          "path": "3206-alternating-groups-i/3206-alternating-groups-i.java",
+          "sha": "4f935f9a7cdb8588417bcb5684ee2dbd77c28901",
+          "lastSyncedAt": "2026-12-16T03:00:47.909Z"
         }
       ]
     },
