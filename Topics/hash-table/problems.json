@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T03:07:37.384Z",
+  "updatedAt": "2026-12-16T03:07:45.164Z",
   "problems": [
     {
       "frontendId": "76",
@@ -143,7 +143,7 @@
           "filename": "2295-replace-elements-in-an-array.java",
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "b0ea9abb65f1ae506367838497dff3810d168ef7",
-          "lastSyncedAt": "2026-12-16T03:01:54.453Z"
+          "lastSyncedAt": "2026-12-16T03:07:45.164Z"
         }
       ]
     },
