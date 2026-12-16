@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T03:11:52.019Z",
+  "updatedAt": "2026-12-16T03:12:00.996Z",
   "problems": [
     {
       "frontendId": "5",
@@ -63,7 +63,7 @@
           "filename": "0435-non-overlapping-intervals.java",
           "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
           "sha": "c4b80d6d72288572236dcfe641caa7517df3f60a",
-          "lastSyncedAt": "2026-12-16T03:01:39.219Z"
+          "lastSyncedAt": "2026-12-16T03:12:00.996Z"
         }
       ]
     },
