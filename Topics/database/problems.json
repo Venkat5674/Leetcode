@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T02:55:38.945Z",
+  "updatedAt": "2026-12-16T02:55:45.212Z",
   "problems": [
+    {
+      "frontendId": "595",
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "problemName": "0595-big-countries",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/big-countries/",
+      "folderPath": "0595-big-countries/",
+      "readmePath": "0595-big-countries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0595-big-countries.sql",
+          "path": "0595-big-countries/0595-big-countries.sql",
+          "sha": "9df5efb2b4f3251026bb0088096cf4932ef5e8d4",
+          "lastSyncedAt": "2026-12-16T02:55:45.212Z"
+        }
+      ]
+    },
     {
       "frontendId": "1148",
       "title": "Article Views I",
