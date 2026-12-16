@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:05:45.864Z",
+  "updatedAt": "2026-12-16T03:05:54.012Z",
   "problems": [
     {
       "frontendId": "34",
@@ -384,6 +384,26 @@
           "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
           "sha": "ae5068cc8dc28222d52e64300633e7d0e982c725",
           "lastSyncedAt": "2026-12-16T03:02:35.062Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "2149-rearrange-array-elements-by-sign/",
+      "readmePath": "2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2149-rearrange-array-elements-by-sign.java",
+          "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
+          "sha": "d1c7b92f3a827e16a4012c6b0c599f0a70ae88ad",
+          "lastSyncedAt": "2026-12-16T03:05:54.012Z"
         }
       ]
     },
