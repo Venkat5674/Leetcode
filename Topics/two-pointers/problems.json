@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T02:54:40.747Z",
+  "updatedAt": "2026-12-16T02:56:44.922Z",
   "problems": [
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "0f155e944ad6e935faa3d0fcd52d4032b14a8958",
+          "lastSyncedAt": "2026-12-16T02:56:44.922Z"
+        }
+      ]
+    },
     {
       "frontendId": "3983",
       "title": "Subsequence After One Replacement",
