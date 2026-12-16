@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T02:57:15.157Z",
+  "updatedAt": "2026-12-16T02:57:35.464Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "7dcf9805a5d7ae76a163b98a132262abfda3e678",
           "lastSyncedAt": "2026-12-16T02:53:53.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "0643-maximum-average-subarray-i/",
+      "readmePath": "0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0643-maximum-average-subarray-i.js",
+          "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
+          "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
+          "lastSyncedAt": "2026-12-16T02:57:35.464Z"
         }
       ]
     },
