@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T03:03:55.817Z",
+  "updatedAt": "2026-12-16T03:04:02.738Z",
   "problems": [
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "0496-next-greater-element-i/",
+      "readmePath": "0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0496-next-greater-element-i.java",
+          "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
+          "sha": "ecd30c8f1f818e534288986a8cfb7dc71e96327e",
+          "lastSyncedAt": "2026-12-16T03:04:02.738Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
