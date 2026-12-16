@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-16T02:59:51.464Z",
+  "updatedAt": "2026-12-16T03:06:04.989Z",
   "problems": [
     {
       "frontendId": "912",
@@ -24,6 +24,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "b030f6f1e15ef699ac34a174073224bf558bed33",
           "lastSyncedAt": "2026-12-16T02:59:51.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1606",
+      "title": "Find Servers That Handled Most Number of Requests",
+      "slug": "find-servers-that-handled-most-number-of-requests",
+      "problemName": "1606-find-servers-that-handled-most-number-of-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/",
+      "folderPath": "1606-find-servers-that-handled-most-number-of-requests/",
+      "readmePath": "1606-find-servers-that-handled-most-number-of-requests/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1606-find-servers-that-handled-most-number-of-requests.java",
+          "path": "1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.java",
+          "sha": "1239c649f2a4a07115cfab7856fb9f0c73c4231e",
+          "lastSyncedAt": "2026-12-16T03:06:04.989Z"
         }
       ]
     },
