@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:02:01.251Z",
+  "updatedAt": "2026-12-16T03:02:08.563Z",
   "problems": [
     {
       "frontendId": "134",
@@ -84,6 +84,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
           "lastSyncedAt": "2026-12-16T02:57:35.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "problemName": "0860-lemonade-change",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+      "folderPath": "0860-lemonade-change/",
+      "readmePath": "0860-lemonade-change/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0860-lemonade-change.java",
+          "path": "0860-lemonade-change/0860-lemonade-change.java",
+          "sha": "3be38a5e76221ece31a77b1b5801db7e0e97572c",
+          "lastSyncedAt": "2026-12-16T03:02:08.563Z"
         }
       ]
     },
