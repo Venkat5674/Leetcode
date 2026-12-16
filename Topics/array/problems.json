@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:04:10.130Z",
+  "updatedAt": "2026-12-16T03:04:47.147Z",
   "problems": [
     {
       "frontendId": "34",
@@ -304,6 +304,26 @@
           "path": "1502-can-make-arithmetic-progression-from-sequence/1502-can-make-arithmetic-progression-from-sequence.java",
           "sha": "e94d8b1706bfe740f11a57e34ded6ab2838bdeae",
           "lastSyncedAt": "2026-12-16T02:59:32.378Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1524",
+      "title": "Number of Sub-arrays With Odd Sum",
+      "slug": "number-of-sub-arrays-with-odd-sum",
+      "problemName": "1524-number-of-sub-arrays-with-odd-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/",
+      "folderPath": "1524-number-of-sub-arrays-with-odd-sum/",
+      "readmePath": "1524-number-of-sub-arrays-with-odd-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1524-number-of-sub-arrays-with-odd-sum.java",
+          "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
+          "sha": "f7c9349504781c046372b9e2bc04291de2988a03",
+          "lastSyncedAt": "2026-12-16T03:04:47.147Z"
         }
       ]
     },
