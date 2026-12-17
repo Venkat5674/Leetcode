@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:08:17.685Z",
+  "updatedAt": "2026-12-17T12:08:31.469Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3044,6 +3044,26 @@
           "path": "1872-stone-game-viii/1872-stone-game-viii.java",
           "sha": "cef82f310f1c7c5e61efd0d1875359dcf7fbefab",
           "lastSyncedAt": "2026-12-17T11:00:47.369Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1877",
+      "title": "Minimize Maximum Pair Sum in Array",
+      "slug": "minimize-maximum-pair-sum-in-array",
+      "problemName": "1877-minimize-maximum-pair-sum-in-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/",
+      "folderPath": "1877-minimize-maximum-pair-sum-in-array/",
+      "readmePath": "1877-minimize-maximum-pair-sum-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1877-minimize-maximum-pair-sum-in-array.java",
+          "path": "1877-minimize-maximum-pair-sum-in-array/1877-minimize-maximum-pair-sum-in-array.java",
+          "sha": "f7809a5c894c28bc7dff7904967b4eefeae72d62",
+          "lastSyncedAt": "2026-12-17T12:08:31.469Z"
         }
       ]
     },
