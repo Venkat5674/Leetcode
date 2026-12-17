@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:52:51.659Z",
+  "updatedAt": "2026-12-17T10:54:17.815Z",
   "problems": [
     {
       "frontendId": "229",
@@ -64,6 +64,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
           "sha": "726f4bf1b6ace39f6e77c105f0790b302dd459e5",
           "lastSyncedAt": "2026-12-17T10:45:49.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "594",
+      "title": "Longest Harmonious Subsequence",
+      "slug": "longest-harmonious-subsequence",
+      "problemName": "0594-longest-harmonious-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-harmonious-subsequence/",
+      "folderPath": "0594-longest-harmonious-subsequence/",
+      "readmePath": "0594-longest-harmonious-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0594-longest-harmonious-subsequence.js",
+          "path": "0594-longest-harmonious-subsequence/0594-longest-harmonious-subsequence.js",
+          "sha": "5a25108f55a2d484f8d8f74b15c3db3292f602a4",
+          "lastSyncedAt": "2026-12-17T10:54:17.815Z"
         }
       ]
     },
