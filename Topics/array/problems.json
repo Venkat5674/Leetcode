@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:52:51.659Z",
+  "updatedAt": "2026-12-17T10:53:02.391Z",
   "problems": [
     {
       "frontendId": "1",
@@ -904,6 +904,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
           "lastSyncedAt": "2026-12-17T10:20:22.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1207-unique-number-of-occurrences.js",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.js",
+          "sha": "a4b93124de601daaf5042849c7787b1c50ae1de8",
+          "lastSyncedAt": "2026-12-17T10:53:02.391Z"
         }
       ]
     },
