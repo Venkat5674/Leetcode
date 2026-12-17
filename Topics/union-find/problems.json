@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-17T11:23:11.585Z",
+  "updatedAt": "2026-12-17T11:23:52.269Z",
   "problems": [
     {
       "frontendId": "128",
@@ -184,6 +184,26 @@
           "path": "2948-make-lexicographically-smallest-array-by-swapping-elements/2948-make-lexicographically-smallest-array-by-swapping-elements.java",
           "sha": "c48eabc4b4a80de450a14eb9c4dfb789849771ae",
           "lastSyncedAt": "2026-12-17T10:59:34.864Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3532",
+      "title": "Path Existence Queries in a Graph I",
+      "slug": "path-existence-queries-in-a-graph-i",
+      "problemName": "3532-path-existence-queries-in-a-graph-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-i/",
+      "folderPath": "3532-path-existence-queries-in-a-graph-i/",
+      "readmePath": "3532-path-existence-queries-in-a-graph-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3532-path-existence-queries-in-a-graph-i.java",
+          "path": "3532-path-existence-queries-in-a-graph-i/3532-path-existence-queries-in-a-graph-i.java",
+          "sha": "06b7217b3f32f4343ae758a4df10b62d5b01e9e4",
+          "lastSyncedAt": "2026-12-17T11:23:52.269Z"
         }
       ]
     },
