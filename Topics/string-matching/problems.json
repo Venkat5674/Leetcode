@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-17T11:38:27.567Z",
+  "updatedAt": "2026-12-17T11:45:53.418Z",
   "problems": [
     {
       "frontendId": "28",
@@ -64,6 +64,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
           "lastSyncedAt": "2026-12-17T10:18:55.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3474",
+      "title": "Lexicographically Smallest Generated String",
+      "slug": "lexicographically-smallest-generated-string",
+      "problemName": "3474-lexicographically-smallest-generated-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-generated-string/",
+      "folderPath": "3474-lexicographically-smallest-generated-string/",
+      "readmePath": "3474-lexicographically-smallest-generated-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3474-lexicographically-smallest-generated-string.java",
+          "path": "3474-lexicographically-smallest-generated-string/3474-lexicographically-smallest-generated-string.java",
+          "sha": "1a1718d524574b0f70387607409958fdbb8d86d7",
+          "lastSyncedAt": "2026-12-17T11:45:53.418Z"
         }
       ]
     }
