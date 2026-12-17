@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:01:13.870Z",
+  "updatedAt": "2026-12-17T11:01:51.242Z",
   "problems": [
     {
       "frontendId": "209",
@@ -284,6 +284,26 @@
           "path": "3904-smallest-stable-index-ii/3904-smallest-stable-index-ii.java",
           "sha": "55b0906bfc9f7573ae27b3c4b48b05c58854e301",
           "lastSyncedAt": "2026-12-17T10:55:16.814Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4033",
+      "title": "Valid K-Unique Subarrays I",
+      "slug": "valid-k-unique-subarrays-i",
+      "problemName": "4033-valid-k-unique-subarrays-i",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-k-unique-subarrays-i/",
+      "folderPath": "4033-valid-k-unique-subarrays-i/",
+      "readmePath": "4033-valid-k-unique-subarrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4033-valid-k-unique-subarrays-i.java",
+          "path": "4033-valid-k-unique-subarrays-i/4033-valid-k-unique-subarrays-i.java",
+          "sha": "3a8587ab4c9c64e3478d23b1398bf5973ae0bf29",
+          "lastSyncedAt": "2026-12-17T11:01:51.242Z"
         }
       ]
     }
