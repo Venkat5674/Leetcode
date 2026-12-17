@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:54:35.253Z",
+  "updatedAt": "2026-12-17T10:54:41.660Z",
   "problems": [
     {
       "frontendId": "7",
@@ -84,6 +84,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "7dcf9805a5d7ae76a163b98a132262abfda3e678",
           "lastSyncedAt": "2026-12-17T10:18:07.304Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0342-power-of-four.js",
+          "path": "0342-power-of-four/0342-power-of-four.js",
+          "sha": "973fe391e8a152c5173c516971b25bc9c089f428",
+          "lastSyncedAt": "2026-12-17T10:54:41.660Z"
         }
       ]
     },
