@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:50:48.461Z",
+  "updatedAt": "2026-12-17T10:50:58.039Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.js",
           "sha": "f2900a54b06df965b2ddd5fcad009279fa8291c0",
           "lastSyncedAt": "2026-12-17T10:48:07.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "0003-longest-substring-without-repeating-characters/",
+      "readmePath": "0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0003-longest-substring-without-repeating-characters.js",
+          "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.js",
+          "sha": "4551a1d6db567f9686638ce349d3d36be15d9679",
+          "lastSyncedAt": "2026-12-17T10:50:58.039Z"
         }
       ]
     },
