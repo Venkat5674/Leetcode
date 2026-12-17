@@ -5,7 +5,7 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-12-17T10:51:08.678Z",
+  "updatedAt": "2026-12-17T11:32:42.203Z",
   "problems": [
     {
       "frontendId": "692",
@@ -24,6 +24,26 @@
           "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.js",
           "sha": "16162ff981861470804b158a9864a947f2bed798",
           "lastSyncedAt": "2026-12-17T10:51:08.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3093",
+      "title": "Longest Common Suffix Queries",
+      "slug": "longest-common-suffix-queries",
+      "problemName": "3093-longest-common-suffix-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-suffix-queries/",
+      "folderPath": "3093-longest-common-suffix-queries/",
+      "readmePath": "3093-longest-common-suffix-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3093-longest-common-suffix-queries.java",
+          "path": "3093-longest-common-suffix-queries/3093-longest-common-suffix-queries.java",
+          "sha": "aad670827b258da512e16f435444f7410a2329a5",
+          "lastSyncedAt": "2026-12-17T11:32:42.203Z"
         }
       ]
     }
