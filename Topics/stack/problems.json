@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T10:42:47.034Z",
+  "updatedAt": "2026-12-17T10:43:21.709Z",
   "problems": [
     {
       "frontendId": "225",
@@ -64,6 +64,26 @@
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "ecd30c8f1f818e534288986a8cfb7dc71e96327e",
           "lastSyncedAt": "2026-12-17T10:25:26.934Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "0678-valid-parenthesis-string/",
+      "readmePath": "0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0678-valid-parenthesis-string.java",
+          "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
+          "sha": "f8d668046d6ca2a9e95268e029d286f0bcb55cd0",
+          "lastSyncedAt": "2026-12-17T10:43:21.709Z"
         }
       ]
     },
