@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T12:02:27.398Z",
+  "updatedAt": "2026-12-17T12:03:44.902Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1164,6 +1164,26 @@
           "path": "3620-network-recovery-pathways/3620-network-recovery-pathways.java",
           "sha": "c5340f8b653045216159ea2d8dc6403413aaca40",
           "lastSyncedAt": "2026-12-17T11:24:48.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3640",
+      "title": "Trionic Array II",
+      "slug": "trionic-array-ii",
+      "problemName": "3640-trionic-array-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trionic-array-ii/",
+      "folderPath": "3640-trionic-array-ii/",
+      "readmePath": "3640-trionic-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3640-trionic-array-ii.java",
+          "path": "3640-trionic-array-ii/3640-trionic-array-ii.java",
+          "sha": "9abaf65b5f1bbf73cea2dbe98eb4c5b07938c7fd",
+          "lastSyncedAt": "2026-12-17T12:03:44.902Z"
         }
       ]
     },
