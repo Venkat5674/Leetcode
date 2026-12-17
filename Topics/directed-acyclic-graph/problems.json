@@ -5,7 +5,7 @@
     "name": "Directed Acyclic Graph",
     "tagId": "68864"
   },
-  "updatedAt": "2026-12-17T10:20:08.549Z",
+  "updatedAt": "2026-12-17T11:57:35.335Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -24,6 +24,26 @@
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "bc679088d3f9d8b05d400ba3e5d890c34e4da26b",
           "lastSyncedAt": "2026-12-17T10:20:08.549Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1461",
+      "title": "Check If a String Contains All Binary Codes of Size K",
+      "slug": "check-if-a-string-contains-all-binary-codes-of-size-k",
+      "problemName": "1461-check-if-a-string-contains-all-binary-codes-of-size-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+      "folderPath": "1461-check-if-a-string-contains-all-binary-codes-of-size-k/",
+      "readmePath": "1461-check-if-a-string-contains-all-binary-codes-of-size-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1461-check-if-a-string-contains-all-binary-codes-of-size-k.java",
+          "path": "1461-check-if-a-string-contains-all-binary-codes-of-size-k/1461-check-if-a-string-contains-all-binary-codes-of-size-k.java",
+          "sha": "2ba6f5b9da2b3a6ad857d593732e0a93b98192ab",
+          "lastSyncedAt": "2026-12-17T11:57:35.335Z"
         }
       ]
     }
