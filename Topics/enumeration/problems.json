@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T11:18:27.164Z",
+  "updatedAt": "2026-12-17T11:22:50.787Z",
   "problems": [
     {
       "frontendId": "204",
@@ -44,6 +44,26 @@
           "path": "0845-longest-mountain-in-array/0845-longest-mountain-in-array.java",
           "sha": "b6a53b35d873fd9f7fee179a738a54ee7741ba06",
           "lastSyncedAt": "2026-12-17T11:18:27.164Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1291",
+      "title": "Sequential Digits",
+      "slug": "sequential-digits",
+      "problemName": "1291-sequential-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sequential-digits/",
+      "folderPath": "1291-sequential-digits/",
+      "readmePath": "1291-sequential-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1291-sequential-digits.java",
+          "path": "1291-sequential-digits/1291-sequential-digits.java",
+          "sha": "2d81f8d30f519f3b41461509f0ec5189e9c76863",
+          "lastSyncedAt": "2026-12-17T11:22:50.787Z"
         }
       ]
     },
