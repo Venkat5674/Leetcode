@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:34:30.128Z",
+  "updatedAt": "2026-12-17T10:34:44.166Z",
   "problems": [
     {
       "frontendId": "37",
@@ -144,6 +144,26 @@
           "path": "0706-design-hashmap/0706-design-hashmap.java",
           "sha": "e72f06c0ed302265ce29c60434c57c23cd5abcc7",
           "lastSyncedAt": "2026-12-17T10:34:30.128Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1160",
+      "title": "Find Words That Can Be Formed by Characters",
+      "slug": "find-words-that-can-be-formed-by-characters",
+      "problemName": "1160-find-words-that-can-be-formed-by-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/",
+      "folderPath": "1160-find-words-that-can-be-formed-by-characters/",
+      "readmePath": "1160-find-words-that-can-be-formed-by-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1160-find-words-that-can-be-formed-by-characters.java",
+          "path": "1160-find-words-that-can-be-formed-by-characters/1160-find-words-that-can-be-formed-by-characters.java",
+          "sha": "02a60819e0dd3c0aa564cafc5f3143ecc3adfb85",
+          "lastSyncedAt": "2026-12-17T10:34:44.166Z"
         }
       ]
     },
