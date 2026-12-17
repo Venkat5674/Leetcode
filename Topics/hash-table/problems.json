@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:44:27.124Z",
+  "updatedAt": "2026-12-17T10:45:09.007Z",
   "problems": [
     {
       "frontendId": "37",
@@ -644,6 +644,26 @@
           "path": "2418-sort-the-people/2418-sort-the-people.js",
           "sha": "875860e4c1ba413e508daf735b511ebb3a927850",
           "lastSyncedAt": "2026-12-17T10:42:12.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2461",
+      "title": "Maximum Sum of Distinct Subarrays With Length K",
+      "slug": "maximum-sum-of-distinct-subarrays-with-length-k",
+      "problemName": "2461-maximum-sum-of-distinct-subarrays-with-length-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/",
+      "folderPath": "2461-maximum-sum-of-distinct-subarrays-with-length-k/",
+      "readmePath": "2461-maximum-sum-of-distinct-subarrays-with-length-k/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2461-maximum-sum-of-distinct-subarrays-with-length-k.js",
+          "path": "2461-maximum-sum-of-distinct-subarrays-with-length-k/2461-maximum-sum-of-distinct-subarrays-with-length-k.js",
+          "sha": "3001682eb5e46bfbaef032dce294f2675412a534",
+          "lastSyncedAt": "2026-12-17T10:45:09.007Z"
         }
       ]
     },
