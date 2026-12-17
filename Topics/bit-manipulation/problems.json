@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T10:17:26.802Z",
+  "updatedAt": "2026-12-17T10:31:06.155Z",
   "problems": [
     {
       "frontendId": "78",
@@ -24,6 +24,26 @@
           "path": "0078-subsets/0078-subsets.java",
           "sha": "075941b985fb3612e0650aaa538492c6df8e172b",
           "lastSyncedAt": "2026-12-17T10:17:26.802Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3841",
+      "title": "Palindromic Path Queries in a Tree",
+      "slug": "palindromic-path-queries-in-a-tree",
+      "problemName": "3841-palindromic-path-queries-in-a-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-path-queries-in-a-tree/",
+      "folderPath": "3841-palindromic-path-queries-in-a-tree/",
+      "readmePath": "3841-palindromic-path-queries-in-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3841-palindromic-path-queries-in-a-tree.java",
+          "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
+          "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
+          "lastSyncedAt": "2026-12-17T10:31:06.155Z"
         }
       ]
     }
