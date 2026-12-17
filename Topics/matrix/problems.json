@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:48:29.467Z",
+  "updatedAt": "2026-12-17T11:49:07.221Z",
   "problems": [
     {
       "frontendId": "37",
@@ -584,6 +584,26 @@
           "path": "3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.java",
           "sha": "4aefafe9bd3944ca6b284d24c07b69c3e2a5c587",
           "lastSyncedAt": "2026-12-17T10:31:46.881Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3643",
+      "title": "Flip Square Submatrix Vertically",
+      "slug": "flip-square-submatrix-vertically",
+      "problemName": "3643-flip-square-submatrix-vertically",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/flip-square-submatrix-vertically/",
+      "folderPath": "3643-flip-square-submatrix-vertically/",
+      "readmePath": "3643-flip-square-submatrix-vertically/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3643-flip-square-submatrix-vertically.java",
+          "path": "3643-flip-square-submatrix-vertically/3643-flip-square-submatrix-vertically.java",
+          "sha": "2866e71c5ecae3c343115b4a599327ce777e265b",
+          "lastSyncedAt": "2026-12-17T11:49:07.221Z"
         }
       ]
     },
