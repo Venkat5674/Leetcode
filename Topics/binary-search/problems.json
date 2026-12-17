@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:23:26.935Z",
+  "updatedAt": "2026-12-17T11:23:52.269Z",
   "problems": [
     {
       "frontendId": "4",
@@ -544,6 +544,26 @@
           "path": "3501-maximize-active-section-with-trade-ii/3501-maximize-active-section-with-trade-ii.java",
           "sha": "8c6a57d45f69a272cdda48ef110921f42245507e",
           "lastSyncedAt": "2026-12-17T11:17:56.095Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3532",
+      "title": "Path Existence Queries in a Graph I",
+      "slug": "path-existence-queries-in-a-graph-i",
+      "problemName": "3532-path-existence-queries-in-a-graph-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-i/",
+      "folderPath": "3532-path-existence-queries-in-a-graph-i/",
+      "readmePath": "3532-path-existence-queries-in-a-graph-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3532-path-existence-queries-in-a-graph-i.java",
+          "path": "3532-path-existence-queries-in-a-graph-i/3532-path-existence-queries-in-a-graph-i.java",
+          "sha": "06b7217b3f32f4343ae758a4df10b62d5b01e9e4",
+          "lastSyncedAt": "2026-12-17T11:23:52.269Z"
         }
       ]
     },
