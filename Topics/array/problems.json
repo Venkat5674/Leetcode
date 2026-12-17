@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:59:36.988Z",
+  "updatedAt": "2026-12-17T12:01:11.956Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5364,6 +5364,26 @@
           "path": "3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.java",
           "sha": "e997f3365c7f5fd3fa139b001d049815f8dae206",
           "lastSyncedAt": "2026-12-17T11:00:36.708Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3721",
+      "title": "Longest Balanced Subarray II",
+      "slug": "longest-balanced-subarray-ii",
+      "problemName": "3721-longest-balanced-subarray-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-ii/",
+      "folderPath": "3721-longest-balanced-subarray-ii/",
+      "readmePath": "3721-longest-balanced-subarray-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3721-longest-balanced-subarray-ii.java",
+          "path": "3721-longest-balanced-subarray-ii/3721-longest-balanced-subarray-ii.java",
+          "sha": "0ddcfd964fa20edbb905f4fc55fdb362d6f443c2",
+          "lastSyncedAt": "2026-12-17T12:01:11.956Z"
         }
       ]
     },
