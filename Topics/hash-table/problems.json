@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:07:50.202Z",
+  "updatedAt": "2026-12-17T10:08:17.844Z",
   "problems": [
     {
       "frontendId": "76",
@@ -243,7 +243,7 @@
           "filename": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "2de9a4dd884a3e1e44dbedf9dbfc9542c8f2d795",
-          "lastSyncedAt": "2026-12-16T03:07:37.384Z"
+          "lastSyncedAt": "2026-12-17T10:08:17.844Z"
         }
       ]
     }
