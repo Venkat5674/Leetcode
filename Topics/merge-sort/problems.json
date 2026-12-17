@@ -5,7 +5,7 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-12-17T11:13:18.891Z",
+  "updatedAt": "2026-12-17T11:26:45.054Z",
   "problems": [
     {
       "frontendId": "148",
@@ -44,6 +44,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "b030f6f1e15ef699ac34a174073224bf558bed33",
           "lastSyncedAt": "2026-12-17T10:22:21.091Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3739",
+      "title": "Count Subarrays With Majority Element II",
+      "slug": "count-subarrays-with-majority-element-ii",
+      "problemName": "3739-count-subarrays-with-majority-element-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-majority-element-ii/",
+      "folderPath": "3739-count-subarrays-with-majority-element-ii/",
+      "readmePath": "3739-count-subarrays-with-majority-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3739-count-subarrays-with-majority-element-ii.java",
+          "path": "3739-count-subarrays-with-majority-element-ii/3739-count-subarrays-with-majority-element-ii.java",
+          "sha": "b64ceb8bb812102a0c3a5a51f573e3f67540233b",
+          "lastSyncedAt": "2026-12-17T11:26:45.054Z"
         }
       ]
     }
