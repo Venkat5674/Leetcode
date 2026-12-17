@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:32:55.984Z",
+  "updatedAt": "2026-12-17T11:33:16.348Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1764,6 +1764,26 @@
           "path": "3090-maximum-length-substring-with-two-occurrences/3090-maximum-length-substring-with-two-occurrences.java",
           "sha": "75376983cf3eb4d979c539bdbeff9cc309f113d9",
           "lastSyncedAt": "2026-12-17T11:06:00.881Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3120",
+      "title": "Count the Number of Special Characters I",
+      "slug": "count-the-number-of-special-characters-i",
+      "problemName": "3120-count-the-number-of-special-characters-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-special-characters-i/",
+      "folderPath": "3120-count-the-number-of-special-characters-i/",
+      "readmePath": "3120-count-the-number-of-special-characters-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3120-count-the-number-of-special-characters-i.java",
+          "path": "3120-count-the-number-of-special-characters-i/3120-count-the-number-of-special-characters-i.java",
+          "sha": "1a3664b8c7bb97bb8174b342ea68d4bc99d1368c",
+          "lastSyncedAt": "2026-12-17T11:33:16.348Z"
         }
       ]
     },
