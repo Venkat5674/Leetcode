@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:57:34.916Z",
+  "updatedAt": "2026-12-17T10:58:04.787Z",
   "problems": [
     {
       "frontendId": "3",
@@ -624,6 +624,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
           "lastSyncedAt": "2026-12-17T10:20:22.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "slug": "destination-city",
+      "problemName": "1436-destination-city",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/destination-city/",
+      "folderPath": "1436-destination-city/",
+      "readmePath": "1436-destination-city/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1436-destination-city.js",
+          "path": "1436-destination-city/1436-destination-city.js",
+          "sha": "62063231ea16ceaa5ccf3e066f8be81a180112dc",
+          "lastSyncedAt": "2026-12-17T10:58:04.787Z"
         }
       ]
     },
