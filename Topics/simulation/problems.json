@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:47:02.947Z",
+  "updatedAt": "2026-12-17T11:55:05.369Z",
   "problems": [
     {
       "frontendId": "67",
@@ -124,6 +124,26 @@
           "path": "1260-shift-2d-grid/1260-shift-2d-grid.java",
           "sha": "1d910b61c796d6e2dfc6c8d1baa8a7d9e89b0e7c",
           "lastSyncedAt": "2026-12-17T11:18:57.204Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1545",
+      "title": "Find Kth Bit in Nth Binary String",
+      "slug": "find-kth-bit-in-nth-binary-string",
+      "problemName": "1545-find-kth-bit-in-nth-binary-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/",
+      "folderPath": "1545-find-kth-bit-in-nth-binary-string/",
+      "readmePath": "1545-find-kth-bit-in-nth-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1545-find-kth-bit-in-nth-binary-string.java",
+          "path": "1545-find-kth-bit-in-nth-binary-string/1545-find-kth-bit-in-nth-binary-string.java",
+          "sha": "d4cbe562356ac94a0f2a3401a616c3cdf9368f2d",
+          "lastSyncedAt": "2026-12-17T11:55:05.369Z"
         }
       ]
     },
