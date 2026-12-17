@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:37:06.436Z",
+  "updatedAt": "2026-12-17T11:37:46.655Z",
   "problems": [
     {
       "frontendId": "5",
@@ -864,6 +864,26 @@
           "path": "3620-network-recovery-pathways/3620-network-recovery-pathways.java",
           "sha": "c5340f8b653045216159ea2d8dc6403413aaca40",
           "lastSyncedAt": "2026-12-17T11:24:48.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3660",
+      "title": "Jump Game IX",
+      "slug": "jump-game-ix",
+      "problemName": "3660-jump-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-ix/",
+      "folderPath": "3660-jump-game-ix/",
+      "readmePath": "3660-jump-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3660-jump-game-ix.java",
+          "path": "3660-jump-game-ix/3660-jump-game-ix.java",
+          "sha": "35d753dea8b3a523d0fd90ed89a69e9f9a899a23",
+          "lastSyncedAt": "2026-12-17T11:37:46.655Z"
         }
       ]
     },
