@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-17T11:37:28.627Z",
+  "updatedAt": "2026-12-17T11:51:23.467Z",
   "problems": [
     {
       "frontendId": "204",
@@ -44,6 +44,26 @@
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "ee42d3e8ab4f69cd8b299ad37f1d72b5b6f6ad5e",
           "lastSyncedAt": "2026-12-17T10:20:47.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1622",
+      "title": "Fancy Sequence",
+      "slug": "fancy-sequence",
+      "problemName": "1622-fancy-sequence",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/fancy-sequence/",
+      "folderPath": "1622-fancy-sequence/",
+      "readmePath": "1622-fancy-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1622-fancy-sequence.java",
+          "path": "1622-fancy-sequence/1622-fancy-sequence.java",
+          "sha": "c38b128c2184acc7377564667fa297c432a8cc20",
+          "lastSyncedAt": "2026-12-17T11:51:23.467Z"
         }
       ]
     },
