@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:52:27.740Z",
+  "updatedAt": "2026-12-17T10:53:19.635Z",
   "problems": [
     {
       "frontendId": "7",
@@ -144,6 +144,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "52f0627a382759f86ef88dcc5ceb8b439acf3019",
           "lastSyncedAt": "2026-12-17T10:29:38.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "836",
+      "title": "Rectangle Overlap",
+      "slug": "rectangle-overlap",
+      "problemName": "0836-rectangle-overlap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rectangle-overlap/",
+      "folderPath": "0836-rectangle-overlap/",
+      "readmePath": "0836-rectangle-overlap/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0836-rectangle-overlap.js",
+          "path": "0836-rectangle-overlap/0836-rectangle-overlap.js",
+          "sha": "722361d353aad994cf8daef654a2b3dd6a2dbd94",
+          "lastSyncedAt": "2026-12-17T10:53:19.635Z"
         }
       ]
     },
