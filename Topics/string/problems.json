@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:42:02.189Z",
+  "updatedAt": "2026-12-17T10:42:12.714Z",
   "problems": [
     {
       "frontendId": "5",
@@ -584,6 +584,26 @@
           "path": "2409-count-days-spent-together/2409-count-days-spent-together.java",
           "sha": "238b896b41b2ec4fb50b5f981dbb6d974b5add88",
           "lastSyncedAt": "2026-12-17T10:32:14.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2418-sort-the-people.js",
+          "path": "2418-sort-the-people/2418-sort-the-people.js",
+          "sha": "875860e4c1ba413e508daf735b511ebb3a927850",
+          "lastSyncedAt": "2026-12-17T10:42:12.714Z"
         }
       ]
     },
