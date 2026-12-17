@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T11:22:37.791Z",
+  "updatedAt": "2026-12-17T11:25:57.034Z",
   "problems": [
     {
       "frontendId": "3",
@@ -304,6 +304,26 @@
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java",
           "sha": "7d163cefa22738dadeaf18f8c65c9cc3b6b05e40",
           "lastSyncedAt": "2026-12-17T10:49:29.680Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1358",
+      "title": "Number of Substrings Containing All Three Characters",
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "problemName": "1358-number-of-substrings-containing-all-three-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+      "folderPath": "1358-number-of-substrings-containing-all-three-characters/",
+      "readmePath": "1358-number-of-substrings-containing-all-three-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1358-number-of-substrings-containing-all-three-characters.java",
+          "path": "1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.java",
+          "sha": "2ffce67ebdf72eff3f7e49c515e64b2fe340a138",
+          "lastSyncedAt": "2026-12-17T11:25:57.034Z"
         }
       ]
     },
