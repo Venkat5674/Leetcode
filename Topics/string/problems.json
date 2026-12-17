@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:42:27.281Z",
+  "updatedAt": "2026-12-17T10:42:47.034Z",
   "problems": [
     {
       "frontendId": "5",
@@ -144,6 +144,26 @@
           "path": "0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.java",
           "sha": "dde951626aa44f15d84f79ccfa32c43d19cb17fc",
           "lastSyncedAt": "2026-12-17T10:36:37.554Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0856-score-of-parentheses.js",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.js",
+          "sha": "6ad7f150034b5aba15676266ece3043f65611683",
+          "lastSyncedAt": "2026-12-17T10:42:47.034Z"
         }
       ]
     },
