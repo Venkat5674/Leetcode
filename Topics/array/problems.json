@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:55:16.814Z",
+  "updatedAt": "2026-12-17T10:56:38.576Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2484,6 +2484,26 @@
           "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.java",
           "sha": "bb53ec8ca5c7974f8f0fed7473c8fe70594293d1",
           "lastSyncedAt": "2026-12-17T10:32:43.871Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "problemName": "3903-smallest-stable-index-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-i/",
+      "folderPath": "3903-smallest-stable-index-i/",
+      "readmePath": "3903-smallest-stable-index-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3903-smallest-stable-index-i.java",
+          "path": "3903-smallest-stable-index-i/3903-smallest-stable-index-i.java",
+          "sha": "b8ef32e39456fb5281e8a7ce8fd6cf4c1ee17cda",
+          "lastSyncedAt": "2026-12-17T10:56:38.576Z"
         }
       ]
     },
