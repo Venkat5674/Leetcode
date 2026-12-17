@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T11:01:51.242Z",
+  "updatedAt": "2026-12-17T11:02:43.726Z",
   "problems": [
     {
       "frontendId": "78",
@@ -264,6 +264,26 @@
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
           "sha": "54fe3eaac493dc2d798fb800840a2b7c7676f11d",
           "lastSyncedAt": "2026-12-17T10:31:30.935Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4030",
+      "title": "Check ASCII Palindromic",
+      "slug": "check-ascii-palindromic",
+      "problemName": "4030-check-ascii-palindromic",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-ascii-palindromic/",
+      "folderPath": "4030-check-ascii-palindromic/",
+      "readmePath": "4030-check-ascii-palindromic/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4030-check-ascii-palindromic.java",
+          "path": "4030-check-ascii-palindromic/4030-check-ascii-palindromic.java",
+          "sha": "664a1f31db17d01a315e2a9ac1a08fb3237de178",
+          "lastSyncedAt": "2026-12-17T11:02:43.726Z"
         }
       ]
     },
