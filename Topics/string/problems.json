@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:22:37.791Z",
+  "updatedAt": "2026-12-17T11:24:06.293Z",
   "problems": [
     {
       "frontendId": "3",
@@ -2044,6 +2044,26 @@
           "path": "3734-lexicographically-smallest-palindromic-permutation-greater-than-target/3734-lexicographically-smallest-palindromic-permutation-greater-than-target.java",
           "sha": "31bb074347d826f0a5899fde9dc19289367fccec",
           "lastSyncedAt": "2026-12-17T10:59:57.319Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3756",
+      "title": "Concatenate Non-Zero Digits and Multiply by Sum II",
+      "slug": "concatenate-non-zero-digits-and-multiply-by-sum-ii",
+      "problemName": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-ii/",
+      "folderPath": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/",
+      "readmePath": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.java",
+          "path": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.java",
+          "sha": "733122e0cabdafd33fd3fcf7a2e97f56e9bf8339",
+          "lastSyncedAt": "2026-12-17T11:24:06.293Z"
         }
       ]
     },
