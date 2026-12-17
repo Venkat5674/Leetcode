@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T10:38:01.667Z",
+  "updatedAt": "2026-12-17T10:39:26.936Z",
   "problems": [
     {
       "frontendId": "78",
@@ -44,6 +44,26 @@
           "path": "0260-single-number-iii/0260-single-number-iii.js",
           "sha": "b660306785544fa7aaab50f75dcd0a12eaa64536",
           "lastSyncedAt": "2026-12-17T10:38:01.667Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1763-longest-nice-substring.js",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
+          "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
+          "lastSyncedAt": "2026-12-17T10:39:26.936Z"
         }
       ]
     },
