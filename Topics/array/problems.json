@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:22:19.583Z",
+  "updatedAt": "2026-12-17T11:22:57.905Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1604,6 +1604,26 @@
           "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.java",
           "sha": "e76b8afb8b4014eb8c9805ff2d5aa03d86e716ba",
           "lastSyncedAt": "2026-12-17T10:27:37.150Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1331",
+      "title": "Rank Transform of an Array",
+      "slug": "rank-transform-of-an-array",
+      "problemName": "1331-rank-transform-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rank-transform-of-an-array/",
+      "folderPath": "1331-rank-transform-of-an-array/",
+      "readmePath": "1331-rank-transform-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1331-rank-transform-of-an-array.java",
+          "path": "1331-rank-transform-of-an-array/1331-rank-transform-of-an-array.java",
+          "sha": "901d0361fe94928d715617170f476131ef176167",
+          "lastSyncedAt": "2026-12-17T11:22:57.905Z"
         }
       ]
     },
