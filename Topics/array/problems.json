@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:32:23.545Z",
+  "updatedAt": "2026-12-17T10:32:31.595Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1264,6 +1264,26 @@
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
           "sha": "54fe3eaac493dc2d798fb800840a2b7c7676f11d",
           "lastSyncedAt": "2026-12-17T10:31:30.935Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3942",
+      "title": "Minimum Operations to Sort a Permutation",
+      "slug": "minimum-operations-to-sort-a-permutation",
+      "problemName": "3942-minimum-operations-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/",
+      "folderPath": "3942-minimum-operations-to-sort-a-permutation/",
+      "readmePath": "3942-minimum-operations-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3942-minimum-operations-to-sort-a-permutation.java",
+          "path": "3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.java",
+          "sha": "778fd4c24b2a3febb34479b11a4c7174ec38fa34",
+          "lastSyncedAt": "2026-12-17T10:32:31.595Z"
         }
       ]
     },
