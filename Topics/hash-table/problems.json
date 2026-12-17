@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:35:09.749Z",
+  "updatedAt": "2026-12-17T10:35:22.376Z",
   "problems": [
     {
       "frontendId": "37",
@@ -224,6 +224,26 @@
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "d3b5c7cdcb9c7175dbc8063087823447d9dce4de",
           "lastSyncedAt": "2026-12-17T10:21:09.110Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1394",
+      "title": "Find Lucky Integer in an Array",
+      "slug": "find-lucky-integer-in-an-array",
+      "problemName": "1394-find-lucky-integer-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-lucky-integer-in-an-array/",
+      "folderPath": "1394-find-lucky-integer-in-an-array/",
+      "readmePath": "1394-find-lucky-integer-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1394-find-lucky-integer-in-an-array.js",
+          "path": "1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.js",
+          "sha": "0f20838eedbc01c41eadac730d2c53144b1eeae9",
+          "lastSyncedAt": "2026-12-17T10:35:22.376Z"
         }
       ]
     },
