@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T11:53:58.994Z",
+  "updatedAt": "2026-12-17T11:59:07.189Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
           "sha": "633ca2dc6b0e8429b24f296ef223eec370bc7212",
           "lastSyncedAt": "2026-12-17T10:41:02.084Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "401",
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "problemName": "0401-binary-watch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-watch/",
+      "folderPath": "0401-binary-watch/",
+      "readmePath": "0401-binary-watch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0401-binary-watch.java",
+          "path": "0401-binary-watch/0401-binary-watch.java",
+          "sha": "1c372c3a962bbbd3b3288297ba8b486b5e76b743",
+          "lastSyncedAt": "2026-12-17T11:59:07.189Z"
         }
       ]
     },
