@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:31:06.155Z",
+  "updatedAt": "2026-12-17T10:32:14.527Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
           "sha": "a965b7206da6ffca2c9dc8c48189cea440da308b",
           "lastSyncedAt": "2026-12-17T10:28:11.591Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "problemName": "2409-count-days-spent-together",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-days-spent-together/",
+      "folderPath": "2409-count-days-spent-together/",
+      "readmePath": "2409-count-days-spent-together/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2409-count-days-spent-together.java",
+          "path": "2409-count-days-spent-together/2409-count-days-spent-together.java",
+          "sha": "238b896b41b2ec4fb50b5f981dbb6d974b5add88",
+          "lastSyncedAt": "2026-12-17T10:32:14.527Z"
         }
       ]
     },
