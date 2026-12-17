@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:27:04.165Z",
+  "updatedAt": "2026-12-17T11:27:59.250Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2184,6 +2184,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.js",
           "sha": "1f0bc6c5844af472eb0d92c8d77eb2c0382c3deb",
           "lastSyncedAt": "2026-12-17T10:47:39.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1833",
+      "title": "Maximum Ice Cream Bars",
+      "slug": "maximum-ice-cream-bars",
+      "problemName": "1833-maximum-ice-cream-bars",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-ice-cream-bars/",
+      "folderPath": "1833-maximum-ice-cream-bars/",
+      "readmePath": "1833-maximum-ice-cream-bars/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1833-maximum-ice-cream-bars.java",
+          "path": "1833-maximum-ice-cream-bars/1833-maximum-ice-cream-bars.java",
+          "sha": "b2a68057f93bc2cc995dcdebe9344d5904f55e1f",
+          "lastSyncedAt": "2026-12-17T11:27:59.250Z"
         }
       ]
     },
