@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T11:29:55.481Z",
+  "updatedAt": "2026-12-17T11:30:49.856Z",
   "problems": [
     {
       "frontendId": "101",
@@ -124,6 +124,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "7b340334f4e54f2ab42bee9956ecc8077f56389b",
           "lastSyncedAt": "2026-12-17T10:32:57.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2196",
+      "title": "Create Binary Tree From Descriptions",
+      "slug": "create-binary-tree-from-descriptions",
+      "problemName": "2196-create-binary-tree-from-descriptions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/create-binary-tree-from-descriptions/",
+      "folderPath": "2196-create-binary-tree-from-descriptions/",
+      "readmePath": "2196-create-binary-tree-from-descriptions/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2196-create-binary-tree-from-descriptions.java",
+          "path": "2196-create-binary-tree-from-descriptions/2196-create-binary-tree-from-descriptions.java",
+          "sha": "1f275ba979999fd2a21a8c6256eb283ab31388b0",
+          "lastSyncedAt": "2026-12-17T11:30:49.856Z"
         }
       ]
     },
