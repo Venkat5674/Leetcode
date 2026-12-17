@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:25:57.034Z",
+  "updatedAt": "2026-12-17T11:26:11.625Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1424,6 +1424,26 @@
           "path": "1941-check-if-all-characters-have-equal-number-of-occurrences/1941-check-if-all-characters-have-equal-number-of-occurrences.js",
           "sha": "1a23615623abe1553488715190cd02bb635cd933",
           "lastSyncedAt": "2026-12-17T10:38:09.582Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1967",
+      "title": "Number of Strings That Appear as Substrings in Word",
+      "slug": "number-of-strings-that-appear-as-substrings-in-word",
+      "problemName": "1967-number-of-strings-that-appear-as-substrings-in-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/",
+      "folderPath": "1967-number-of-strings-that-appear-as-substrings-in-word/",
+      "readmePath": "1967-number-of-strings-that-appear-as-substrings-in-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1967-number-of-strings-that-appear-as-substrings-in-word.java",
+          "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.java",
+          "sha": "551c93224c02803339e157e8ea40751e3c80df88",
+          "lastSyncedAt": "2026-12-17T11:26:11.625Z"
         }
       ]
     },
