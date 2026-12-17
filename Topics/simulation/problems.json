@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:44:03.426Z",
+  "updatedAt": "2026-12-17T11:44:14.134Z",
   "problems": [
     {
       "frontendId": "67",
@@ -64,6 +64,26 @@
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
           "sha": "848974f228fd591542d0c761520822b3fc4d02b7",
           "lastSyncedAt": "2026-12-17T11:07:32.983Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "874",
+      "title": "Walking Robot Simulation",
+      "slug": "walking-robot-simulation",
+      "problemName": "0874-walking-robot-simulation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/walking-robot-simulation/",
+      "folderPath": "0874-walking-robot-simulation/",
+      "readmePath": "0874-walking-robot-simulation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0874-walking-robot-simulation.java",
+          "path": "0874-walking-robot-simulation/0874-walking-robot-simulation.java",
+          "sha": "2438af123828019fc542b36877a1400c58c5890d",
+          "lastSyncedAt": "2026-12-17T11:44:14.134Z"
         }
       ]
     },
