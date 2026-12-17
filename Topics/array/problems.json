@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:44:14.134Z",
+  "updatedAt": "2026-12-17T11:44:45.012Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4644,6 +4644,26 @@
           "path": "3660-jump-game-ix/3660-jump-game-ix.java",
           "sha": "35d753dea8b3a523d0fd90ed89a69e9f9a899a23",
           "lastSyncedAt": "2026-12-17T11:37:46.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3661",
+      "title": "Maximum Walls Destroyed by Robots",
+      "slug": "maximum-walls-destroyed-by-robots",
+      "problemName": "3661-maximum-walls-destroyed-by-robots",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-walls-destroyed-by-robots/",
+      "folderPath": "3661-maximum-walls-destroyed-by-robots/",
+      "readmePath": "3661-maximum-walls-destroyed-by-robots/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3661-maximum-walls-destroyed-by-robots.java",
+          "path": "3661-maximum-walls-destroyed-by-robots/3661-maximum-walls-destroyed-by-robots.java",
+          "sha": "2c350fee1eaff37e8856d6c27ebb8e4b5cf967d0",
+          "lastSyncedAt": "2026-12-17T11:44:45.012Z"
         }
       ]
     },
