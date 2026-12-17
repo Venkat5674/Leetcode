@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:25:40.480Z",
+  "updatedAt": "2026-12-17T11:37:16.335Z",
   "problems": [
     {
       "frontendId": "37",
@@ -144,6 +144,26 @@
           "path": "1301-number-of-paths-with-max-score/1301-number-of-paths-with-max-score.java",
           "sha": "3b27d2eea01e4a885fd47d9eb98d199c65316b61",
           "lastSyncedAt": "2026-12-17T11:25:10.682Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1914",
+      "title": "Cyclically Rotating a Grid",
+      "slug": "cyclically-rotating-a-grid",
+      "problemName": "1914-cyclically-rotating-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cyclically-rotating-a-grid/",
+      "folderPath": "1914-cyclically-rotating-a-grid/",
+      "readmePath": "1914-cyclically-rotating-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1914-cyclically-rotating-a-grid.java",
+          "path": "1914-cyclically-rotating-a-grid/1914-cyclically-rotating-a-grid.java",
+          "sha": "159f2a1505852ce41dbff0ba7e504e8afc0ae6cd",
+          "lastSyncedAt": "2026-12-17T11:37:16.335Z"
         }
       ]
     },
