@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-17T10:30:28.802Z",
+  "updatedAt": "2026-12-17T10:38:42.860Z",
   "problems": [
     {
       "frontendId": "912",
@@ -64,6 +64,26 @@
           "path": "1882-process-tasks-using-servers/1882-process-tasks-using-servers.java",
           "sha": "4d7404bb8c22286b758efbcab9cca44a80f140b1",
           "lastSyncedAt": "2026-12-17T10:27:53.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "2333-minimum-sum-of-squared-difference/",
+      "readmePath": "2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2333-minimum-sum-of-squared-difference.java",
+          "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.java",
+          "sha": "0552236dea990a58d7224781743872ceb517cedc",
+          "lastSyncedAt": "2026-12-17T10:38:42.860Z"
         }
       ]
     },
