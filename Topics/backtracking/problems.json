@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T11:51:58.693Z",
+  "updatedAt": "2026-12-17T11:53:58.994Z",
   "problems": [
     {
       "frontendId": "22",
@@ -144,6 +144,26 @@
           "path": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n.java",
           "sha": "1237005f9f1899adf6206f54e5ba1032afc8282d",
           "lastSyncedAt": "2026-12-17T11:51:58.693Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1980",
+      "title": "Find Unique Binary String",
+      "slug": "find-unique-binary-string",
+      "problemName": "1980-find-unique-binary-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-unique-binary-string/",
+      "folderPath": "1980-find-unique-binary-string/",
+      "readmePath": "1980-find-unique-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1980-find-unique-binary-string.java",
+          "path": "1980-find-unique-binary-string/1980-find-unique-binary-string.java",
+          "sha": "d828f1017857afc02c5e860f1f803448931fad86",
+          "lastSyncedAt": "2026-12-17T11:53:58.994Z"
         }
       ]
     },
