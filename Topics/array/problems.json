@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:02:43.228Z",
+  "updatedAt": "2026-12-17T12:03:21.865Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4564,6 +4564,26 @@
           "path": "3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
           "sha": "ba781cf7b5ded7056555081ac3870145dafea734",
           "lastSyncedAt": "2026-12-17T10:26:18.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3379",
+      "title": "Transformed Array",
+      "slug": "transformed-array",
+      "problemName": "3379-transformed-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transformed-array/",
+      "folderPath": "3379-transformed-array/",
+      "readmePath": "3379-transformed-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3379-transformed-array.java",
+          "path": "3379-transformed-array/3379-transformed-array.java",
+          "sha": "ae5a8f4de06f1c2d6f0734e431ca75e762c244cd",
+          "lastSyncedAt": "2026-12-17T12:03:21.865Z"
         }
       ]
     },
