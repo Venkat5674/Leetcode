@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:23:26.935Z",
+  "updatedAt": "2026-12-17T11:23:52.269Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3304,6 +3304,26 @@
           "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.js",
           "sha": "dae6769692c6a77445e796946abd332c066cfbba",
           "lastSyncedAt": "2026-12-17T10:49:09.584Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3532",
+      "title": "Path Existence Queries in a Graph I",
+      "slug": "path-existence-queries-in-a-graph-i",
+      "problemName": "3532-path-existence-queries-in-a-graph-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-i/",
+      "folderPath": "3532-path-existence-queries-in-a-graph-i/",
+      "readmePath": "3532-path-existence-queries-in-a-graph-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3532-path-existence-queries-in-a-graph-i.java",
+          "path": "3532-path-existence-queries-in-a-graph-i/3532-path-existence-queries-in-a-graph-i.java",
+          "sha": "06b7217b3f32f4343ae758a4df10b62d5b01e9e4",
+          "lastSyncedAt": "2026-12-17T11:23:52.269Z"
         }
       ]
     },
