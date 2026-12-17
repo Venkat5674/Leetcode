@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:44:14.134Z",
+  "updatedAt": "2026-12-17T11:46:05.753Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1744,6 +1744,26 @@
           "path": "2784-check-if-array-is-good/2784-check-if-array-is-good.java",
           "sha": "501ea3d524d7c59fc4e66e8024a00d40fba5bbfc",
           "lastSyncedAt": "2026-12-17T11:35:32.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2840",
+      "title": "Check if Strings Can be Made Equal With Operations II",
+      "slug": "check-if-strings-can-be-made-equal-with-operations-ii",
+      "problemName": "2840-check-if-strings-can-be-made-equal-with-operations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/",
+      "folderPath": "2840-check-if-strings-can-be-made-equal-with-operations-ii/",
+      "readmePath": "2840-check-if-strings-can-be-made-equal-with-operations-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2840-check-if-strings-can-be-made-equal-with-operations-ii.java",
+          "path": "2840-check-if-strings-can-be-made-equal-with-operations-ii/2840-check-if-strings-can-be-made-equal-with-operations-ii.java",
+          "sha": "6180464c78a6e484f618c9216b661f5aa234c32c",
+          "lastSyncedAt": "2026-12-17T11:46:05.753Z"
         }
       ]
     },
