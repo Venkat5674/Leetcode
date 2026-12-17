@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:03:17.565Z",
+  "updatedAt": "2026-12-17T11:03:31.660Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2184,6 +2184,26 @@
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "sha": "18177b2453411bd6e6a52642034e762ff9ae1f5b",
           "lastSyncedAt": "2026-12-17T10:23:34.020Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3069",
+      "title": "Distribute Elements Into Two Arrays I",
+      "slug": "distribute-elements-into-two-arrays-i",
+      "problemName": "3069-distribute-elements-into-two-arrays-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/distribute-elements-into-two-arrays-i/",
+      "folderPath": "3069-distribute-elements-into-two-arrays-i/",
+      "readmePath": "3069-distribute-elements-into-two-arrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3069-distribute-elements-into-two-arrays-i.java",
+          "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.java",
+          "sha": "f323f743db74253b1bca7558ed39b8446e0b35f2",
+          "lastSyncedAt": "2026-12-17T11:03:31.660Z"
         }
       ]
     },
