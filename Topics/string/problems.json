@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:03:28.010Z",
+  "updatedAt": "2026-12-17T10:05:36.436Z",
   "problems": [
     {
       "frontendId": "5",
@@ -223,7 +223,7 @@
           "filename": "2914-minimum-number-of-changes-to-make-binary-string-beautiful.java",
           "path": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.java",
           "sha": "0580a84f1a53eead4e1482ac8ba820201c99c01f",
-          "lastSyncedAt": "2026-12-16T03:04:14.161Z"
+          "lastSyncedAt": "2026-12-17T10:05:36.436Z"
         }
       ]
     },
