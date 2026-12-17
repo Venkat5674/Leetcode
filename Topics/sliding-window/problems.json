@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T11:01:13.870Z",
+  "updatedAt": "2026-12-17T11:01:51.242Z",
   "problems": [
     {
       "frontendId": "3",
@@ -524,6 +524,26 @@
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "2de9a4dd884a3e1e44dbedf9dbfc9542c8f2d795",
           "lastSyncedAt": "2026-12-17T10:28:29.239Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4033",
+      "title": "Valid K-Unique Subarrays I",
+      "slug": "valid-k-unique-subarrays-i",
+      "problemName": "4033-valid-k-unique-subarrays-i",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-k-unique-subarrays-i/",
+      "folderPath": "4033-valid-k-unique-subarrays-i/",
+      "readmePath": "4033-valid-k-unique-subarrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4033-valid-k-unique-subarrays-i.java",
+          "path": "4033-valid-k-unique-subarrays-i/4033-valid-k-unique-subarrays-i.java",
+          "sha": "3a8587ab4c9c64e3478d23b1398bf5973ae0bf29",
+          "lastSyncedAt": "2026-12-17T11:01:51.242Z"
         }
       ]
     }
