@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T10:39:00.710Z",
+  "updatedAt": "2026-12-17T10:39:42.982Z",
   "problems": [
     {
       "frontendId": "88",
@@ -204,6 +204,26 @@
           "path": "1460-make-two-arrays-equal-by-reversing-subarrays/1460-make-two-arrays-equal-by-reversing-subarrays.java",
           "sha": "a9596ca871b1f706c3b8f3d1428539e093c35127",
           "lastSyncedAt": "2026-12-17T10:22:12.819Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1481",
+      "title": "Least Number of Unique Integers after K Removals",
+      "slug": "least-number-of-unique-integers-after-k-removals",
+      "problemName": "1481-least-number-of-unique-integers-after-k-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/",
+      "folderPath": "1481-least-number-of-unique-integers-after-k-removals/",
+      "readmePath": "1481-least-number-of-unique-integers-after-k-removals/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1481-least-number-of-unique-integers-after-k-removals.js",
+          "path": "1481-least-number-of-unique-integers-after-k-removals/1481-least-number-of-unique-integers-after-k-removals.js",
+          "sha": "8ea3397c2dfdeb353200caf94c085268ec933825",
+          "lastSyncedAt": "2026-12-17T10:39:42.982Z"
         }
       ]
     },
