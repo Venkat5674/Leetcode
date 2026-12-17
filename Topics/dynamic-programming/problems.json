@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:38:57.743Z",
+  "updatedAt": "2026-12-17T11:39:08.883Z",
   "problems": [
     {
       "frontendId": "5",
@@ -744,6 +744,26 @@
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "sha": "18177b2453411bd6e6a52642034e762ff9ae1f5b",
           "lastSyncedAt": "2026-12-17T10:23:34.020Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3225",
+      "title": "Maximum Score From Grid Operations",
+      "slug": "maximum-score-from-grid-operations",
+      "problemName": "3225-maximum-score-from-grid-operations",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-score-from-grid-operations/",
+      "folderPath": "3225-maximum-score-from-grid-operations/",
+      "readmePath": "3225-maximum-score-from-grid-operations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3225-maximum-score-from-grid-operations.java",
+          "path": "3225-maximum-score-from-grid-operations/3225-maximum-score-from-grid-operations.java",
+          "sha": "e4fc4ded16502f041ea0e7bfcd5ae10205fcbdf2",
+          "lastSyncedAt": "2026-12-17T11:39:08.883Z"
         }
       ]
     },
