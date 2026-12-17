@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T10:29:59.435Z",
+  "updatedAt": "2026-12-17T10:32:43.871Z",
   "problems": [
     {
       "frontendId": "204",
@@ -84,6 +84,26 @@
           "path": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.java",
           "sha": "c60591d0558f54c4828ea472788c1f161870ece0",
           "lastSyncedAt": "2026-12-17T10:17:20.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3886-sum-of-sortable-integers.java",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.java",
+          "sha": "bb53ec8ca5c7974f8f0fed7473c8fe70594293d1",
+          "lastSyncedAt": "2026-12-17T10:32:43.871Z"
         }
       ]
     }
