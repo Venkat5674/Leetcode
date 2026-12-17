@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T10:55:16.814Z",
+  "updatedAt": "2026-12-17T10:56:38.576Z",
   "problems": [
     {
       "frontendId": "209",
@@ -204,6 +204,26 @@
           "path": "3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
           "sha": "ba781cf7b5ded7056555081ac3870145dafea734",
           "lastSyncedAt": "2026-12-17T10:26:18.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "problemName": "3903-smallest-stable-index-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-i/",
+      "folderPath": "3903-smallest-stable-index-i/",
+      "readmePath": "3903-smallest-stable-index-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3903-smallest-stable-index-i.java",
+          "path": "3903-smallest-stable-index-i/3903-smallest-stable-index-i.java",
+          "sha": "b8ef32e39456fb5281e8a7ce8fd6cf4c1ee17cda",
+          "lastSyncedAt": "2026-12-17T10:56:38.576Z"
         }
       ]
     },
