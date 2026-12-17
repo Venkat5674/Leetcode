@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T06:01:51.789Z",
+  "updatedAt": "2026-12-17T09:57:37.303Z",
   "problems": [
     {
       "frontendId": "46",
@@ -23,7 +23,7 @@
           "filename": "0046-permutations.java",
           "path": "0046-permutations/0046-permutations.java",
           "sha": "7cfd5f096a945d0174b93dfdd43920059603034b",
-          "lastSyncedAt": "2026-12-17T06:01:26.228Z"
+          "lastSyncedAt": "2026-12-17T09:57:37.303Z"
         }
       ]
     },
