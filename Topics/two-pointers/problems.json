@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:09:16.789Z",
+  "updatedAt": "2026-12-17T11:10:00.618Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.java",
           "sha": "da514f03e188e849d3620de762389cea1781c281",
           "lastSyncedAt": "2026-12-17T10:21:25.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "0567-permutation-in-string/",
+      "readmePath": "0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0567-permutation-in-string.java",
+          "path": "0567-permutation-in-string/0567-permutation-in-string.java",
+          "sha": "3fb0dbdd0e573277af34bf9ca4172294b7aa6cad",
+          "lastSyncedAt": "2026-12-17T11:10:00.618Z"
         }
       ]
     },
