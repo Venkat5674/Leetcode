@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:37:28.627Z",
+  "updatedAt": "2026-12-17T11:38:16.333Z",
   "problems": [
     {
       "frontendId": "7",
@@ -44,6 +44,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.java",
           "sha": "1be1237d746b2d5d5bba76c4a517431e228f0c3a",
           "lastSyncedAt": "2026-12-17T10:48:00.861Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "0048-rotate-image/",
+      "readmePath": "0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0048-rotate-image.java",
+          "path": "0048-rotate-image/0048-rotate-image.java",
+          "sha": "953f09e5976b68567f94e9d1a220e57a1d57a768",
+          "lastSyncedAt": "2026-12-17T11:38:16.333Z"
         }
       ]
     },
