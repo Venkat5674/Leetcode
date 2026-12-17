@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:05:00.334Z",
+  "updatedAt": "2026-12-17T11:06:32.280Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0152-maximum-product-subarray/0152-maximum-product-subarray.js",
           "sha": "fd6b4c2447b4fdd5a4a983a311e34b5c8bba64d1",
           "lastSyncedAt": "2026-12-17T10:40:52.147Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "1765d22e37b9b62309f8671ecb41ad46e39e56e3",
+          "lastSyncedAt": "2026-12-17T11:06:32.280Z"
         }
       ]
     },
