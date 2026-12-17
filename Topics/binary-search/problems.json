@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:41:33.639Z",
+  "updatedAt": "2026-12-17T11:42:09.052Z",
   "problems": [
     {
       "frontendId": "4",
@@ -664,6 +664,26 @@
           "path": "3464-maximize-the-distance-between-points-on-a-square/3464-maximize-the-distance-between-points-on-a-square.java",
           "sha": "607e9253ab49ee5a19de8a15ff46ad278b6718eb",
           "lastSyncedAt": "2026-12-17T11:40:08.529Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3488",
+      "title": "Closest Equal Element Queries",
+      "slug": "closest-equal-element-queries",
+      "problemName": "3488-closest-equal-element-queries",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/closest-equal-element-queries/",
+      "folderPath": "3488-closest-equal-element-queries/",
+      "readmePath": "3488-closest-equal-element-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3488-closest-equal-element-queries.java",
+          "path": "3488-closest-equal-element-queries/3488-closest-equal-element-queries.java",
+          "sha": "22139e7fc30308b98019eeabe2aeba7d3d8da2ac",
+          "lastSyncedAt": "2026-12-17T11:42:09.052Z"
         }
       ]
     },
