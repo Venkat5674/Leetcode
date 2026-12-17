@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T12:02:43.228Z",
+  "updatedAt": "2026-12-17T12:04:18.389Z",
   "problems": [
     {
       "frontendId": "3",
@@ -644,6 +644,26 @@
           "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.java",
           "sha": "792362af5498fa58d8cb211ca3ae156012a1fc1e",
           "lastSyncedAt": "2026-12-17T11:08:08.599Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3013",
+      "title": "Divide an Array Into Subarrays With Minimum Cost II",
+      "slug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+      "problemName": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii/",
+      "folderPath": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii/",
+      "readmePath": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii.java",
+          "path": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii/3013-divide-an-array-into-subarrays-with-minimum-cost-ii.java",
+          "sha": "f3dca640d3c4eda23d9b6fa03f9d7d3340fe503f",
+          "lastSyncedAt": "2026-12-17T12:04:18.389Z"
         }
       ]
     },
