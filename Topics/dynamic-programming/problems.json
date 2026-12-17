@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:31:33.362Z",
+  "updatedAt": "2026-12-17T11:33:25.985Z",
   "problems": [
     {
       "frontendId": "5",
@@ -504,6 +504,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
           "sha": "3fba2be27e1de85b45974067d68388f32eb583a4",
           "lastSyncedAt": "2026-12-17T10:51:49.513Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1871",
+      "title": "Jump Game VII",
+      "slug": "jump-game-vii",
+      "problemName": "1871-jump-game-vii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-vii/",
+      "folderPath": "1871-jump-game-vii/",
+      "readmePath": "1871-jump-game-vii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1871-jump-game-vii.java",
+          "path": "1871-jump-game-vii/1871-jump-game-vii.java",
+          "sha": "3f297e9bd9f53acf828166671b4c1a48ac9b76f8",
+          "lastSyncedAt": "2026-12-17T11:33:25.985Z"
         }
       ]
     },
