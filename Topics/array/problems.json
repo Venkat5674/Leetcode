@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:52:08.815Z",
+  "updatedAt": "2026-12-17T11:52:18.828Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4304,6 +4304,26 @@
           "path": "3286-find-a-safe-walk-through-a-grid/3286-find-a-safe-walk-through-a-grid.java",
           "sha": "d0e18d886b8412d255289e6b90d6d40c82376eb9",
           "lastSyncedAt": "2026-12-17T11:25:23.819Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3296",
+      "title": "Minimum Number of Seconds to Make Mountain Height Zero",
+      "slug": "minimum-number-of-seconds-to-make-mountain-height-zero",
+      "problemName": "3296-minimum-number-of-seconds-to-make-mountain-height-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/",
+      "folderPath": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/",
+      "readmePath": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3296-minimum-number-of-seconds-to-make-mountain-height-zero.java",
+          "path": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/3296-minimum-number-of-seconds-to-make-mountain-height-zero.java",
+          "sha": "e2da25ea6b57c050f6071d5220fc490ce12fe7e6",
+          "lastSyncedAt": "2026-12-17T11:52:18.828Z"
         }
       ]
     },
