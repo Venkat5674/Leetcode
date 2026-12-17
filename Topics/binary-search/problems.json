@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:45:44.195Z",
+  "updatedAt": "2026-12-17T11:52:08.815Z",
   "problems": [
     {
       "frontendId": "4",
@@ -304,6 +304,26 @@
           "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
           "sha": "baa112e5316deac714befcee1fcbf9faa93fb9e6",
           "lastSyncedAt": "2026-12-17T10:24:54.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "0704-binary-search/0704-binary-search.java",
+          "sha": "d94d0cac42cb317efb38cbbe03016f1a718e5cb6",
+          "lastSyncedAt": "2026-12-17T11:52:08.815Z"
         }
       ]
     },
