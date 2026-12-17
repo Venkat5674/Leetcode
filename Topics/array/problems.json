@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:36:00.367Z",
+  "updatedAt": "2026-12-17T10:36:22.227Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1044,6 +1044,26 @@
           "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
           "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
           "lastSyncedAt": "2026-12-17T10:35:44.850Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2563",
+      "title": "Count the Number of Fair Pairs",
+      "slug": "count-the-number-of-fair-pairs",
+      "problemName": "2563-count-the-number-of-fair-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-fair-pairs/",
+      "folderPath": "2563-count-the-number-of-fair-pairs/",
+      "readmePath": "2563-count-the-number-of-fair-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2563-count-the-number-of-fair-pairs.java",
+          "path": "2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
+          "sha": "f6b209a9ee38feef32b0beaabb5ed2d8632eb8c5",
+          "lastSyncedAt": "2026-12-17T10:36:22.227Z"
         }
       ]
     },
