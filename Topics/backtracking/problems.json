@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T11:09:32.480Z",
+  "updatedAt": "2026-12-17T11:51:58.693Z",
   "problems": [
     {
       "frontendId": "22",
@@ -124,6 +124,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "630bc35486926a469bbeeda55edd83a57371b528",
           "lastSyncedAt": "2026-12-17T10:48:24.531Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1415",
+      "title": "The k-th Lexicographical String of All Happy Strings of Length n",
+      "slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+      "problemName": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/",
+      "folderPath": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/",
+      "readmePath": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n.java",
+          "path": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n.java",
+          "sha": "1237005f9f1899adf6206f54e5ba1032afc8282d",
+          "lastSyncedAt": "2026-12-17T11:51:58.693Z"
         }
       ]
     },
