@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-17T11:49:58.857Z",
+  "updatedAt": "2026-12-17T11:56:59.388Z",
   "problems": [
     {
       "frontendId": "100",
@@ -144,6 +144,26 @@
           "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
           "sha": "4224bf8b9dc379414f4137952cd4dadff8f43370",
           "lastSyncedAt": "2026-12-17T10:56:16.594Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1022",
+      "title": "Sum of Root To Leaf Binary Numbers",
+      "slug": "sum-of-root-to-leaf-binary-numbers",
+      "problemName": "1022-sum-of-root-to-leaf-binary-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers/",
+      "folderPath": "1022-sum-of-root-to-leaf-binary-numbers/",
+      "readmePath": "1022-sum-of-root-to-leaf-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1022-sum-of-root-to-leaf-binary-numbers.java",
+          "path": "1022-sum-of-root-to-leaf-binary-numbers/1022-sum-of-root-to-leaf-binary-numbers.java",
+          "sha": "242662e4e4f1947f0266f6d62aaf1e30b89474fd",
+          "lastSyncedAt": "2026-12-17T11:56:59.388Z"
         }
       ]
     },
