@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:51:40.312Z",
+  "updatedAt": "2026-12-17T11:58:49.951Z",
   "problems": [
     {
       "frontendId": "5",
@@ -624,6 +624,26 @@
           "path": "0680-valid-palindrome-ii/0680-valid-palindrome-ii.java",
           "sha": "15ef16da1a04ef3dc6c3f8a4649923750380692c",
           "lastSyncedAt": "2026-12-17T11:17:44.624Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "696",
+      "title": "Count Binary Substrings",
+      "slug": "count-binary-substrings",
+      "problemName": "0696-count-binary-substrings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-binary-substrings/",
+      "folderPath": "0696-count-binary-substrings/",
+      "readmePath": "0696-count-binary-substrings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0696-count-binary-substrings.java",
+          "path": "0696-count-binary-substrings/0696-count-binary-substrings.java",
+          "sha": "15da7d638341c2d98535dd3a414a96c3e58e5a50",
+          "lastSyncedAt": "2026-12-17T11:58:49.951Z"
         }
       ]
     },
