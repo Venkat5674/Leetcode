@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-17T11:56:59.388Z",
+  "updatedAt": "2026-12-17T12:01:53.744Z",
   "problems": [
     {
       "frontendId": "100",
@@ -164,6 +164,26 @@
           "path": "1022-sum-of-root-to-leaf-binary-numbers/1022-sum-of-root-to-leaf-binary-numbers.java",
           "sha": "242662e4e4f1947f0266f6d62aaf1e30b89474fd",
           "lastSyncedAt": "2026-12-17T11:56:59.388Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1382",
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "problemName": "1382-balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/balance-a-binary-search-tree/",
+      "folderPath": "1382-balance-a-binary-search-tree/",
+      "readmePath": "1382-balance-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1382-balance-a-binary-search-tree.java",
+          "path": "1382-balance-a-binary-search-tree/1382-balance-a-binary-search-tree.java",
+          "sha": "3fcac87628ac512657c192e27b1df5d0f50f3291",
+          "lastSyncedAt": "2026-12-17T12:01:53.744Z"
         }
       ]
     },
