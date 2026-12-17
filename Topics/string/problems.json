@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:51:08.678Z",
+  "updatedAt": "2026-12-17T10:52:03.157Z",
   "problems": [
     {
       "frontendId": "3",
@@ -544,6 +544,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
           "lastSyncedAt": "2026-12-17T10:20:22.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "problemName": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "folderPath": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "readmePath": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
+          "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.js",
+          "sha": "cfc4c3aaa27a9482989fa4c5eae5c74eaf0e04f4",
+          "lastSyncedAt": "2026-12-17T10:52:03.157Z"
         }
       ]
     },
