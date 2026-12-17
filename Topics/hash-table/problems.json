@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:34:31.666Z",
+  "updatedAt": "2026-12-17T11:34:47.797Z",
   "problems": [
     {
       "frontendId": "1",
@@ -944,6 +944,26 @@
           "path": "1331-rank-transform-of-an-array/1331-rank-transform-of-an-array.java",
           "sha": "901d0361fe94928d715617170f476131ef176167",
           "lastSyncedAt": "2026-12-17T11:22:57.905Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1345",
+      "title": "Jump Game IV",
+      "slug": "jump-game-iv",
+      "problemName": "1345-jump-game-iv",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-iv/",
+      "folderPath": "1345-jump-game-iv/",
+      "readmePath": "1345-jump-game-iv/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1345-jump-game-iv.java",
+          "path": "1345-jump-game-iv/1345-jump-game-iv.java",
+          "sha": "f91cb78535901f459e9298d5100e38743df9d72f",
+          "lastSyncedAt": "2026-12-17T11:34:47.797Z"
         }
       ]
     },
