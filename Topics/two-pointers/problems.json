@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T10:36:22.227Z",
+  "updatedAt": "2026-12-17T10:36:43.718Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.js",
           "sha": "20a42cf90683408076ad9729b047967950677869",
           "lastSyncedAt": "2026-12-17T10:24:38.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "925",
+      "title": "Long Pressed Name",
+      "slug": "long-pressed-name",
+      "problemName": "0925-long-pressed-name",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/long-pressed-name/",
+      "folderPath": "0925-long-pressed-name/",
+      "readmePath": "0925-long-pressed-name/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0925-long-pressed-name.java",
+          "path": "0925-long-pressed-name/0925-long-pressed-name.java",
+          "sha": "cb01bbee9f097681d3de3d9dbdb4008af806e1fb",
+          "lastSyncedAt": "2026-12-17T10:36:43.718Z"
         }
       ]
     },
