@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:51:58.693Z",
+  "updatedAt": "2026-12-17T11:53:58.994Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1644,6 +1644,26 @@
           "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.java",
           "sha": "551c93224c02803339e157e8ea40751e3c80df88",
           "lastSyncedAt": "2026-12-17T11:26:11.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1980",
+      "title": "Find Unique Binary String",
+      "slug": "find-unique-binary-string",
+      "problemName": "1980-find-unique-binary-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-unique-binary-string/",
+      "folderPath": "1980-find-unique-binary-string/",
+      "readmePath": "1980-find-unique-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1980-find-unique-binary-string.java",
+          "path": "1980-find-unique-binary-string/1980-find-unique-binary-string.java",
+          "sha": "d828f1017857afc02c5e860f1f803448931fad86",
+          "lastSyncedAt": "2026-12-17T11:53:58.994Z"
         }
       ]
     },
