@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:40:36.674Z",
+  "updatedAt": "2026-12-17T11:40:47.002Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1644,6 +1644,26 @@
           "path": "2540-minimum-common-value/2540-minimum-common-value.java",
           "sha": "3678518fc2e650b18c7841bdfebc4127ce35d7f9",
           "lastSyncedAt": "2026-12-17T11:34:31.666Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2615",
+      "title": "Sum of Distances",
+      "slug": "sum-of-distances",
+      "problemName": "2615-sum-of-distances",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-distances/",
+      "folderPath": "2615-sum-of-distances/",
+      "readmePath": "2615-sum-of-distances/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2615-sum-of-distances.java",
+          "path": "2615-sum-of-distances/2615-sum-of-distances.java",
+          "sha": "507f9b6f51348576a61328345aa654a53208a2b4",
+          "lastSyncedAt": "2026-12-17T11:40:47.002Z"
         }
       ]
     },
