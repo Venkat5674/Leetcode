@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:54:28.731Z",
+  "updatedAt": "2026-12-17T11:54:36.805Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1424,6 +1424,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "a65c11f8cc4b5ec87b19b166264c26bacde93581",
           "lastSyncedAt": "2026-12-17T10:42:27.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1758",
+      "title": "Minimum Changes To Make Alternating Binary String",
+      "slug": "minimum-changes-to-make-alternating-binary-string",
+      "problemName": "1758-minimum-changes-to-make-alternating-binary-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-changes-to-make-alternating-binary-string/",
+      "folderPath": "1758-minimum-changes-to-make-alternating-binary-string/",
+      "readmePath": "1758-minimum-changes-to-make-alternating-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1758-minimum-changes-to-make-alternating-binary-string.java",
+          "path": "1758-minimum-changes-to-make-alternating-binary-string/1758-minimum-changes-to-make-alternating-binary-string.java",
+          "sha": "36611bd30a112e1158e90ec2056616cf12d43a06",
+          "lastSyncedAt": "2026-12-17T11:54:36.805Z"
         }
       ]
     },
