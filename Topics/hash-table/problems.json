@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:58:52.289Z",
+  "updatedAt": "2026-12-17T10:59:20.887Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "0594-longest-harmonious-subsequence/0594-longest-harmonious-subsequence.js",
           "sha": "5a25108f55a2d484f8d8f74b15c3db3292f602a4",
           "lastSyncedAt": "2026-12-17T10:54:17.815Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "599",
+      "title": "Minimum Index Sum of Two Lists",
+      "slug": "minimum-index-sum-of-two-lists",
+      "problemName": "0599-minimum-index-sum-of-two-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-index-sum-of-two-lists/",
+      "folderPath": "0599-minimum-index-sum-of-two-lists/",
+      "readmePath": "0599-minimum-index-sum-of-two-lists/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0599-minimum-index-sum-of-two-lists.js",
+          "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.js",
+          "sha": "d4f841319ee70ba613626d68b0a17f6c4c5bb983",
+          "lastSyncedAt": "2026-12-17T10:59:20.887Z"
         }
       ]
     },
