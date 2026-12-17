@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-17T11:23:11.585Z",
+  "updatedAt": "2026-12-17T11:24:34.584Z",
   "problems": [
     {
       "frontendId": "101",
@@ -264,6 +264,26 @@
           "path": "2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.js",
           "sha": "dcd024ca73d4a9e1f988e52d53fb4ce0dc27bfa6",
           "lastSyncedAt": "2026-12-17T10:54:06.588Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2492",
+      "title": "Minimum Score of a Path Between Two Cities",
+      "slug": "minimum-score-of-a-path-between-two-cities",
+      "problemName": "2492-minimum-score-of-a-path-between-two-cities",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/",
+      "folderPath": "2492-minimum-score-of-a-path-between-two-cities/",
+      "readmePath": "2492-minimum-score-of-a-path-between-two-cities/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2492-minimum-score-of-a-path-between-two-cities.java",
+          "path": "2492-minimum-score-of-a-path-between-two-cities/2492-minimum-score-of-a-path-between-two-cities.java",
+          "sha": "da4f4706e3d6bb6753a426e432970043355e7988",
+          "lastSyncedAt": "2026-12-17T11:24:34.584Z"
         }
       ]
     },
