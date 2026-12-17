@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T12:01:32.200Z",
+  "updatedAt": "2026-12-17T13:31:38.468Z",
   "problems": [
     {
       "frontendId": "209",
@@ -163,7 +163,7 @@
           "filename": "1413-minimum-value-to-get-positive-step-by-step-sum.java",
           "path": "1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.java",
           "sha": "3978db41c4e55b3a285d3c3cbe4849a2d459dc3c",
-          "lastSyncedAt": "2026-12-17T10:16:59.049Z"
+          "lastSyncedAt": "2026-12-17T13:31:38.468Z"
         }
       ]
     },
