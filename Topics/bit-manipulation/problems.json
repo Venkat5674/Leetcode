@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T10:32:23.545Z",
+  "updatedAt": "2026-12-17T10:35:44.850Z",
   "problems": [
     {
       "frontendId": "78",
@@ -24,6 +24,26 @@
           "path": "0078-subsets/0078-subsets.java",
           "sha": "075941b985fb3612e0650aaa538492c6df8e172b",
           "lastSyncedAt": "2026-12-17T10:17:26.802Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2506",
+      "title": "Count Pairs Of Similar Strings",
+      "slug": "count-pairs-of-similar-strings",
+      "problemName": "2506-count-pairs-of-similar-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-of-similar-strings/",
+      "folderPath": "2506-count-pairs-of-similar-strings/",
+      "readmePath": "2506-count-pairs-of-similar-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2506-count-pairs-of-similar-strings.js",
+          "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
+          "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
+          "lastSyncedAt": "2026-12-17T10:35:44.850Z"
         }
       ]
     },
