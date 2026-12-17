@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:10:00.618Z",
+  "updatedAt": "2026-12-17T11:10:13.473Z",
   "problems": [
     {
       "frontendId": "3",
@@ -264,6 +264,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
           "sha": "633ca2dc6b0e8429b24f296ef223eec370bc7212",
           "lastSyncedAt": "2026-12-17T10:41:02.084Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "problemName": "0345-reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+      "folderPath": "0345-reverse-vowels-of-a-string/",
+      "readmePath": "0345-reverse-vowels-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0345-reverse-vowels-of-a-string.java",
+          "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.java",
+          "sha": "0b44572c5428c4e14aeb2a3867900beb46554131",
+          "lastSyncedAt": "2026-12-17T11:10:13.473Z"
         }
       ]
     },
