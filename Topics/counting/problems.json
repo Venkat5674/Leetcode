@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:38:09.582Z",
+  "updatedAt": "2026-12-17T10:39:42.982Z",
   "problems": [
     {
       "frontendId": "1160",
@@ -64,6 +64,26 @@
           "path": "1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.js",
           "sha": "0f20838eedbc01c41eadac730d2c53144b1eeae9",
           "lastSyncedAt": "2026-12-17T10:35:22.376Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1481",
+      "title": "Least Number of Unique Integers after K Removals",
+      "slug": "least-number-of-unique-integers-after-k-removals",
+      "problemName": "1481-least-number-of-unique-integers-after-k-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/",
+      "folderPath": "1481-least-number-of-unique-integers-after-k-removals/",
+      "readmePath": "1481-least-number-of-unique-integers-after-k-removals/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1481-least-number-of-unique-integers-after-k-removals.js",
+          "path": "1481-least-number-of-unique-integers-after-k-removals/1481-least-number-of-unique-integers-after-k-removals.js",
+          "sha": "8ea3397c2dfdeb353200caf94c085268ec933825",
+          "lastSyncedAt": "2026-12-17T10:39:42.982Z"
         }
       ]
     },
