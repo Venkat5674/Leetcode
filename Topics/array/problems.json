@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:46:41.438Z",
+  "updatedAt": "2026-12-17T10:47:17.143Z",
   "problems": [
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "0033-search-in-rotated-sorted-array/",
+      "readmePath": "0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0033-search-in-rotated-sorted-array.js",
+          "path": "0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.js",
+          "sha": "77bc60243c4064eeca8b56a3e2e7dfe7d17542d2",
+          "lastSyncedAt": "2026-12-17T10:47:17.143Z"
+        }
+      ]
+    },
     {
       "frontendId": "34",
       "title": "Find First and Last Position of Element in Sorted Array",
