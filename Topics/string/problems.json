@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:49:29.598Z",
+  "updatedAt": "2026-12-17T11:51:58.693Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1264,6 +1264,26 @@
           "path": "1358-number-of-substrings-containing-all-three-characters/1358-number-of-substrings-containing-all-three-characters.java",
           "sha": "2ffce67ebdf72eff3f7e49c515e64b2fe340a138",
           "lastSyncedAt": "2026-12-17T11:25:57.034Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1415",
+      "title": "The k-th Lexicographical String of All Happy Strings of Length n",
+      "slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+      "problemName": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/",
+      "folderPath": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/",
+      "readmePath": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n.java",
+          "path": "1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n.java",
+          "sha": "1237005f9f1899adf6206f54e5ba1032afc8282d",
+          "lastSyncedAt": "2026-12-17T11:51:58.693Z"
         }
       ]
     },
