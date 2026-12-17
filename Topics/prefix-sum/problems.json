@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:51:04.125Z",
+  "updatedAt": "2026-12-17T11:53:32.615Z",
   "problems": [
     {
       "frontendId": "209",
@@ -424,6 +424,26 @@
           "path": "3070-count-submatrices-with-top-left-element-and-sum-less-than-k/3070-count-submatrices-with-top-left-element-and-sum-less-than-k.java",
           "sha": "f8c6aa19664d115318f08c44cdb6de2b43879333",
           "lastSyncedAt": "2026-12-17T11:50:27.553Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3130",
+      "title": "Find All Possible Stable Binary Arrays II",
+      "slug": "find-all-possible-stable-binary-arrays-ii",
+      "problemName": "3130-find-all-possible-stable-binary-arrays-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-possible-stable-binary-arrays-ii/",
+      "folderPath": "3130-find-all-possible-stable-binary-arrays-ii/",
+      "readmePath": "3130-find-all-possible-stable-binary-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3130-find-all-possible-stable-binary-arrays-ii.java",
+          "path": "3130-find-all-possible-stable-binary-arrays-ii/3130-find-all-possible-stable-binary-arrays-ii.java",
+          "sha": "b17d19723308fe2aa6584c863b0cf0b0e46f66c8",
+          "lastSyncedAt": "2026-12-17T11:53:32.615Z"
         }
       ]
     },
