@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:17:06.900Z",
+  "updatedAt": "2026-12-17T11:17:56.095Z",
   "problems": [
     {
       "frontendId": "4",
@@ -484,6 +484,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.java",
           "sha": "7aed28c4c143094197e7bad5e07bb357c72c534d",
           "lastSyncedAt": "2026-12-17T10:53:37.127Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3501",
+      "title": "Maximize Active Section with Trade II",
+      "slug": "maximize-active-section-with-trade-ii",
+      "problemName": "3501-maximize-active-section-with-trade-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-active-section-with-trade-ii/",
+      "folderPath": "3501-maximize-active-section-with-trade-ii/",
+      "readmePath": "3501-maximize-active-section-with-trade-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3501-maximize-active-section-with-trade-ii.java",
+          "path": "3501-maximize-active-section-with-trade-ii/3501-maximize-active-section-with-trade-ii.java",
+          "sha": "8c6a57d45f69a272cdda48ef110921f42245507e",
+          "lastSyncedAt": "2026-12-17T11:17:56.095Z"
         }
       ]
     },
