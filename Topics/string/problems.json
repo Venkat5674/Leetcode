@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:07:25.407Z",
+  "updatedAt": "2026-12-17T11:07:32.983Z",
   "problems": [
     {
       "frontendId": "3",
@@ -524,6 +524,26 @@
           "path": "0771-jewels-and-stones/0771-jewels-and-stones.java",
           "sha": "64833d085268241789703fb4aaba400a53a97457",
           "lastSyncedAt": "2026-12-17T10:58:43.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "problemName": "0844-backspace-string-compare",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+      "folderPath": "0844-backspace-string-compare/",
+      "readmePath": "0844-backspace-string-compare/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0844-backspace-string-compare.java",
+          "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
+          "sha": "848974f228fd591542d0c761520822b3fc4d02b7",
+          "lastSyncedAt": "2026-12-17T11:07:32.983Z"
         }
       ]
     },
