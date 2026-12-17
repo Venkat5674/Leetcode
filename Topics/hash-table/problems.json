@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:14:24.755Z",
+  "updatedAt": "2026-12-17T11:14:37.996Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.js",
           "sha": "2123fef12c8f3fce55596b3d0fbaa1b2d04d6521",
           "lastSyncedAt": "2026-12-17T10:43:06.802Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "142",
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "problemName": "0142-linked-list-cycle-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/",
+      "folderPath": "0142-linked-list-cycle-ii/",
+      "readmePath": "0142-linked-list-cycle-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0142-linked-list-cycle-ii.java",
+          "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java",
+          "sha": "9969e88e3b15d4d89c1695731599505109401b83",
+          "lastSyncedAt": "2026-12-17T11:14:37.996Z"
         }
       ]
     },
