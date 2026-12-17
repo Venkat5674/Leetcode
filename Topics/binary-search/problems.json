@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T10:48:53.167Z",
+  "updatedAt": "2026-12-17T10:50:33.825Z",
   "problems": [
     {
       "frontendId": "33",
@@ -124,6 +124,26 @@
           "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
           "sha": "baa112e5316deac714befcee1fcbf9faa93fb9e6",
           "lastSyncedAt": "2026-12-17T10:24:54.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "1004-max-consecutive-ones-iii/",
+      "readmePath": "1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1004-max-consecutive-ones-iii.js",
+          "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.js",
+          "sha": "df386eddd34d3b96dee255dfa42db842c3bef5ef",
+          "lastSyncedAt": "2026-12-17T10:50:33.825Z"
         }
       ]
     },
