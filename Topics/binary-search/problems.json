@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T10:53:37.127Z",
+  "updatedAt": "2026-12-17T10:57:47.243Z",
   "problems": [
     {
       "frontendId": "33",
@@ -84,6 +84,26 @@
           "path": "0278-first-bad-version/0278-first-bad-version.java",
           "sha": "7de147f7288634abbb038c3345630b2d26c0acce",
           "lastSyncedAt": "2026-12-17T10:25:00.992Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0350-intersection-of-two-arrays-ii.js",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
+          "sha": "9f30b1433d8d064e47ee3e67e8442f86bc4d1dc9",
+          "lastSyncedAt": "2026-12-17T10:57:47.243Z"
         }
       ]
     },
