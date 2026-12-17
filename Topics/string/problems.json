@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:43:48.306Z",
+  "updatedAt": "2026-12-17T10:44:00.406Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "9e0391d9098f1e061145565735c4eb4bb70eff76",
           "lastSyncedAt": "2026-12-17T10:23:07.794Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "problemName": "0022-generate-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+      "folderPath": "0022-generate-parentheses/",
+      "readmePath": "0022-generate-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0022-generate-parentheses.js",
+          "path": "0022-generate-parentheses/0022-generate-parentheses.js",
+          "sha": "2efaa2dd46178084074788d71d219cee5f027616",
+          "lastSyncedAt": "2026-12-17T10:44:00.406Z"
         }
       ]
     },
