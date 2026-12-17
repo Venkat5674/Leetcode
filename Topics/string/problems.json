@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T12:00:54.692Z",
+  "updatedAt": "2026-12-17T12:02:27.398Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1504,6 +1504,26 @@
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.js",
           "sha": "285b0e9e1931eda25f196383b6ffa1abb0883a29",
           "lastSyncedAt": "2026-12-17T10:46:55.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1653",
+      "title": "Minimum Deletions to Make String Balanced",
+      "slug": "minimum-deletions-to-make-string-balanced",
+      "problemName": "1653-minimum-deletions-to-make-string-balanced",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/",
+      "folderPath": "1653-minimum-deletions-to-make-string-balanced/",
+      "readmePath": "1653-minimum-deletions-to-make-string-balanced/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1653-minimum-deletions-to-make-string-balanced.java",
+          "path": "1653-minimum-deletions-to-make-string-balanced/1653-minimum-deletions-to-make-string-balanced.java",
+          "sha": "42c4fa7461f29384f9f0619aa0d350890a0a4946",
+          "lastSyncedAt": "2026-12-17T12:02:27.398Z"
         }
       ]
     },
