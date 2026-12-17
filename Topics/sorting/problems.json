@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T12:08:08.560Z",
+  "updatedAt": "2026-12-17T12:08:17.685Z",
   "problems": [
     {
       "frontendId": "15",
@@ -964,6 +964,26 @@
           "path": "1878-get-biggest-three-rhombus-sums-in-a-grid/1878-get-biggest-three-rhombus-sums-in-a-grid.java",
           "sha": "a9d9fbf24ef743c1389feb3a8ba72eef67a6583d",
           "lastSyncedAt": "2026-12-17T11:51:04.125Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1984",
+      "title": "Minimum Difference Between Highest and Lowest of K Scores",
+      "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+      "problemName": "1984-minimum-difference-between-highest-and-lowest-of-k-scores",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/",
+      "folderPath": "1984-minimum-difference-between-highest-and-lowest-of-k-scores/",
+      "readmePath": "1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
+          "path": "1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
+          "sha": "1af7a9b7f20e0b511f9d83b8f65a987a64f53517",
+          "lastSyncedAt": "2026-12-17T12:08:17.685Z"
         }
       ]
     },
