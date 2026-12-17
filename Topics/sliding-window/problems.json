@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T10:52:03.157Z",
+  "updatedAt": "2026-12-17T10:54:17.815Z",
   "problems": [
     {
       "frontendId": "3",
@@ -84,6 +84,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.js",
           "sha": "a7870ed783ec85be07e7d3be368c94845aeb754e",
           "lastSyncedAt": "2026-12-17T10:50:22.687Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "594",
+      "title": "Longest Harmonious Subsequence",
+      "slug": "longest-harmonious-subsequence",
+      "problemName": "0594-longest-harmonious-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-harmonious-subsequence/",
+      "folderPath": "0594-longest-harmonious-subsequence/",
+      "readmePath": "0594-longest-harmonious-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0594-longest-harmonious-subsequence.js",
+          "path": "0594-longest-harmonious-subsequence/0594-longest-harmonious-subsequence.js",
+          "sha": "5a25108f55a2d484f8d8f74b15c3db3292f602a4",
+          "lastSyncedAt": "2026-12-17T10:54:17.815Z"
         }
       ]
     },
