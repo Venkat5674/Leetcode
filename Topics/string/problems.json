@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:41:33.880Z",
+  "updatedAt": "2026-12-17T10:42:02.189Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
           "sha": "633ca2dc6b0e8429b24f296ef223eec370bc7212",
           "lastSyncedAt": "2026-12-17T10:41:02.084Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0409-longest-palindrome.js",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.js",
+          "sha": "1f5bb216eaf7887320f5a3d8789876c2bfd38d2a",
+          "lastSyncedAt": "2026-12-17T10:42:02.189Z"
         }
       ]
     },
