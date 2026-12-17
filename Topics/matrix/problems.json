@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:47:25.393Z",
+  "updatedAt": "2026-12-17T11:48:05.301Z",
   "problems": [
     {
       "frontendId": "37",
@@ -364,6 +364,26 @@
           "path": "2812-find-the-safest-path-in-a-grid/2812-find-the-safest-path-in-a-grid.java",
           "sha": "e0f58690b9c629fc4a6205ef2ae01cba165bdad3",
           "lastSyncedAt": "2026-12-17T11:25:40.480Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2906",
+      "title": "Construct Product Matrix",
+      "slug": "construct-product-matrix",
+      "problemName": "2906-construct-product-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-product-matrix/",
+      "folderPath": "2906-construct-product-matrix/",
+      "readmePath": "2906-construct-product-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2906-construct-product-matrix.java",
+          "path": "2906-construct-product-matrix/2906-construct-product-matrix.java",
+          "sha": "fce01150141cb9ea25f60ba18b03900579dc4361",
+          "lastSyncedAt": "2026-12-17T11:48:05.301Z"
         }
       ]
     },
