@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-17T10:45:02.638Z",
+  "updatedAt": "2026-12-17T10:59:04.070Z",
   "problems": [
     {
       "frontendId": "83",
@@ -64,6 +64,26 @@
           "path": "0706-design-hashmap/0706-design-hashmap.java",
           "sha": "e72f06c0ed302265ce29c60434c57c23cd5abcc7",
           "lastSyncedAt": "2026-12-17T10:34:30.128Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2058",
+      "title": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+      "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+      "problemName": "2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points/",
+      "folderPath": "2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/",
+      "readmePath": "2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points.java",
+          "path": "2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points.java",
+          "sha": "869429b63986de115dfc75760db11dbd20d51863",
+          "lastSyncedAt": "2026-12-17T10:59:04.070Z"
         }
       ]
     }
