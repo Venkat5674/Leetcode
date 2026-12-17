@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:32:42.203Z",
+  "updatedAt": "2026-12-17T11:33:05.736Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3344,6 +3344,26 @@
           "path": "3286-find-a-safe-walk-through-a-grid/3286-find-a-safe-walk-through-a-grid.java",
           "sha": "d0e18d886b8412d255289e6b90d6d40c82376eb9",
           "lastSyncedAt": "2026-12-17T11:25:23.819Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3300",
+      "title": "Minimum Element After Replacement With Digit Sum",
+      "slug": "minimum-element-after-replacement-with-digit-sum",
+      "problemName": "3300-minimum-element-after-replacement-with-digit-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/",
+      "folderPath": "3300-minimum-element-after-replacement-with-digit-sum/",
+      "readmePath": "3300-minimum-element-after-replacement-with-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3300-minimum-element-after-replacement-with-digit-sum.java",
+          "path": "3300-minimum-element-after-replacement-with-digit-sum/3300-minimum-element-after-replacement-with-digit-sum.java",
+          "sha": "23992ba43475f7b68ff368036667dbbf389f3a03",
+          "lastSyncedAt": "2026-12-17T11:33:05.736Z"
         }
       ]
     },
