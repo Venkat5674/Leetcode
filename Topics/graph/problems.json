@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-17T11:10:31.939Z",
+  "updatedAt": "2026-12-17T11:23:11.585Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -84,6 +84,26 @@
           "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
           "sha": "ae5068cc8dc28222d52e64300633e7d0e982c725",
           "lastSyncedAt": "2026-12-17T10:19:37.049Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2685",
+      "title": "Count the Number of Complete Components",
+      "slug": "count-the-number-of-complete-components",
+      "problemName": "2685-count-the-number-of-complete-components",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-complete-components/",
+      "folderPath": "2685-count-the-number-of-complete-components/",
+      "readmePath": "2685-count-the-number-of-complete-components/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2685-count-the-number-of-complete-components.java",
+          "path": "2685-count-the-number-of-complete-components/2685-count-the-number-of-complete-components.java",
+          "sha": "6c12daf976109905d0a0956adbfc28c0cfdc4d54",
+          "lastSyncedAt": "2026-12-17T11:23:11.585Z"
         }
       ]
     },
