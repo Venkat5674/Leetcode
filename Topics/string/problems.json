@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:41:14.466Z",
+  "updatedAt": "2026-12-17T10:41:33.880Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.js",
           "sha": "c7d0bd66f1a425d0738ee6d13aa7426d19017a0e",
           "lastSyncedAt": "2026-12-17T10:40:22.732Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "921",
+      "title": "Minimum Add to Make Parentheses Valid",
+      "slug": "minimum-add-to-make-parentheses-valid",
+      "problemName": "0921-minimum-add-to-make-parentheses-valid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+      "folderPath": "0921-minimum-add-to-make-parentheses-valid/",
+      "readmePath": "0921-minimum-add-to-make-parentheses-valid/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0921-minimum-add-to-make-parentheses-valid.js",
+          "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.js",
+          "sha": "a5096cfadd04d624f43d813345bf49d9d1a65b58",
+          "lastSyncedAt": "2026-12-17T10:41:33.880Z"
         }
       ]
     },
