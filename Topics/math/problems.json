@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:51:49.513Z",
+  "updatedAt": "2026-12-17T10:52:27.740Z",
   "problems": [
     {
       "frontendId": "7",
@@ -264,6 +264,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
           "sha": "3fba2be27e1de85b45974067d68388f32eb583a4",
           "lastSyncedAt": "2026-12-17T10:51:49.513Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1742",
+      "title": "Maximum Number of Balls in a Box",
+      "slug": "maximum-number-of-balls-in-a-box",
+      "problemName": "1742-maximum-number-of-balls-in-a-box",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-balls-in-a-box/",
+      "folderPath": "1742-maximum-number-of-balls-in-a-box/",
+      "readmePath": "1742-maximum-number-of-balls-in-a-box/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1742-maximum-number-of-balls-in-a-box.js",
+          "path": "1742-maximum-number-of-balls-in-a-box/1742-maximum-number-of-balls-in-a-box.js",
+          "sha": "37d73338e44b627833e86a658d398f8640b34969",
+          "lastSyncedAt": "2026-12-17T10:52:27.740Z"
         }
       ]
     },
