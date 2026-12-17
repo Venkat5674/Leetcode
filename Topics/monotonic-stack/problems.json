@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-17T11:19:52.982Z",
+  "updatedAt": "2026-12-17T11:48:38.375Z",
   "problems": [
     {
       "frontendId": "42",
@@ -104,6 +104,26 @@
           "path": "3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.java",
           "sha": "d5c7d8d0f24e6f7eba0a06e17e0c638501f71885",
           "lastSyncedAt": "2026-12-17T10:26:26.872Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3878",
+      "title": "Count Good Subarrays",
+      "slug": "count-good-subarrays",
+      "problemName": "3878-count-good-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-subarrays/",
+      "folderPath": "3878-count-good-subarrays/",
+      "readmePath": "3878-count-good-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3878-count-good-subarrays.java",
+          "path": "3878-count-good-subarrays/3878-count-good-subarrays.java",
+          "sha": "e3b14196ade341133e0ad1fdddd225accc0f299c",
+          "lastSyncedAt": "2026-12-17T11:48:38.375Z"
         }
       ]
     }
