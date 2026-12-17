@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T10:42:12.714Z",
+  "updatedAt": "2026-12-17T10:44:14.500Z",
   "problems": [
     {
       "frontendId": "88",
@@ -84,6 +84,26 @@
           "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
           "sha": "c4b80d6d72288572236dcfe641caa7517df3f60a",
           "lastSyncedAt": "2026-12-17T10:23:42.211Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0442-find-all-duplicates-in-an-array.js",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.js",
+          "sha": "7ed25e6d31417c45b6892f35ad67f604c492cf35",
+          "lastSyncedAt": "2026-12-17T10:44:14.500Z"
         }
       ]
     },
