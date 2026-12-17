@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-17T11:26:45.054Z",
+  "updatedAt": "2026-12-17T11:27:04.165Z",
   "problems": [
     {
       "frontendId": "2213",
@@ -124,6 +124,26 @@
           "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.js",
           "sha": "dae6769692c6a77445e796946abd332c066cfbba",
           "lastSyncedAt": "2026-12-17T10:49:09.584Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3737",
+      "title": "Count Subarrays With Majority Element I",
+      "slug": "count-subarrays-with-majority-element-i",
+      "problemName": "3737-count-subarrays-with-majority-element-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-majority-element-i/",
+      "folderPath": "3737-count-subarrays-with-majority-element-i/",
+      "readmePath": "3737-count-subarrays-with-majority-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3737-count-subarrays-with-majority-element-i.java",
+          "path": "3737-count-subarrays-with-majority-element-i/3737-count-subarrays-with-majority-element-i.java",
+          "sha": "f2b035fb53549be0cf6867c64f87a34b30e56281",
+          "lastSyncedAt": "2026-12-17T11:27:04.165Z"
         }
       ]
     },
