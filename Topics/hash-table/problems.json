@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:01:13.870Z",
+  "updatedAt": "2026-12-17T11:01:51.242Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1544,6 +1544,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.java",
           "sha": "323b52047ad4ea19400d321aa3e7932bc480f7a1",
           "lastSyncedAt": "2026-12-17T11:00:09.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4033",
+      "title": "Valid K-Unique Subarrays I",
+      "slug": "valid-k-unique-subarrays-i",
+      "problemName": "4033-valid-k-unique-subarrays-i",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-k-unique-subarrays-i/",
+      "folderPath": "4033-valid-k-unique-subarrays-i/",
+      "readmePath": "4033-valid-k-unique-subarrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4033-valid-k-unique-subarrays-i.java",
+          "path": "4033-valid-k-unique-subarrays-i/4033-valid-k-unique-subarrays-i.java",
+          "sha": "3a8587ab4c9c64e3478d23b1398bf5973ae0bf29",
+          "lastSyncedAt": "2026-12-17T11:01:51.242Z"
         }
       ]
     }
