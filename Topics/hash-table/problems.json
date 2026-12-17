@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:50:22.687Z",
+  "updatedAt": "2026-12-17T10:50:48.461Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "0884-uncommon-words-from-two-sentences/0884-uncommon-words-from-two-sentences.js",
           "sha": "1d123e89cc0ce578bac22677788b2c63ef5b8354",
           "lastSyncedAt": "2026-12-17T10:41:14.466Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0904-fruit-into-baskets.js",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
+          "sha": "6bf000cf3992bdc9f2bd9873bd57cc4e92c4537d",
+          "lastSyncedAt": "2026-12-17T10:50:48.461Z"
         }
       ]
     },
