@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-17T10:22:21.091Z",
+  "updatedAt": "2026-12-17T10:41:47.639Z",
   "problems": [
     {
       "frontendId": "912",
@@ -24,6 +24,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "b030f6f1e15ef699ac34a174073224bf558bed33",
           "lastSyncedAt": "2026-12-17T10:22:21.091Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1365",
+      "title": "How Many Numbers Are Smaller Than the Current Number",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "problemName": "1365-how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+      "folderPath": "1365-how-many-numbers-are-smaller-than-the-current-number/",
+      "readmePath": "1365-how-many-numbers-are-smaller-than-the-current-number/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.js",
+          "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.js",
+          "sha": "f90fa0802643c5b6fee65d0989c2872fa16d175e",
+          "lastSyncedAt": "2026-12-17T10:41:47.639Z"
         }
       ]
     }
