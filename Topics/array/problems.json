@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T03:13:30.498Z",
+  "updatedAt": "2026-12-17T06:01:15.553Z",
   "problems": [
     {
       "frontendId": "34",
@@ -344,6 +344,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "52fcff6ae99a6a4d98841ccee846fe988acfd83e",
           "lastSyncedAt": "2026-12-16T03:07:22.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1413",
+      "title": "Minimum Value to Get Positive Step by Step Sum",
+      "slug": "minimum-value-to-get-positive-step-by-step-sum",
+      "problemName": "1413-minimum-value-to-get-positive-step-by-step-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/",
+      "folderPath": "1413-minimum-value-to-get-positive-step-by-step-sum/",
+      "readmePath": "1413-minimum-value-to-get-positive-step-by-step-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1413-minimum-value-to-get-positive-step-by-step-sum.java",
+          "path": "1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.java",
+          "sha": "3978db41c4e55b3a285d3c3cbe4849a2d459dc3c",
+          "lastSyncedAt": "2026-12-17T06:01:15.553Z"
         }
       ]
     },
