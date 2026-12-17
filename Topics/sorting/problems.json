@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:46:05.753Z",
+  "updatedAt": "2026-12-17T11:49:45.252Z",
   "problems": [
     {
       "frontendId": "15",
@@ -1284,6 +1284,26 @@
           "path": "3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.java",
           "sha": "de3777f7e901789c0a9286f7a33a3b35d3a5a9ce",
           "lastSyncedAt": "2026-12-17T10:33:33.942Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3567",
+      "title": "Minimum Absolute Difference in Sliding Submatrix",
+      "slug": "minimum-absolute-difference-in-sliding-submatrix",
+      "problemName": "3567-minimum-absolute-difference-in-sliding-submatrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/",
+      "folderPath": "3567-minimum-absolute-difference-in-sliding-submatrix/",
+      "readmePath": "3567-minimum-absolute-difference-in-sliding-submatrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3567-minimum-absolute-difference-in-sliding-submatrix.java",
+          "path": "3567-minimum-absolute-difference-in-sliding-submatrix/3567-minimum-absolute-difference-in-sliding-submatrix.java",
+          "sha": "f5b5a98a55ab0b3188b32b3c16e052bfb277a609",
+          "lastSyncedAt": "2026-12-17T11:49:45.252Z"
         }
       ]
     },
