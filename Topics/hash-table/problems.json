@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:02:17.817Z",
+  "updatedAt": "2026-12-17T10:03:28.010Z",
   "problems": [
     {
       "frontendId": "76",
@@ -223,7 +223,7 @@
           "filename": "3331-find-subtree-sizes-after-changes.java",
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
-          "lastSyncedAt": "2026-12-16T03:11:39.082Z"
+          "lastSyncedAt": "2026-12-17T10:03:28.010Z"
         }
       ]
     },
