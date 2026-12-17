@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:06:39.075Z",
+  "updatedAt": "2026-12-17T12:06:58.801Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5404,6 +5404,26 @@
           "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
           "sha": "ca91ec30528d721352139558a6cfe556fadfcc20",
           "lastSyncedAt": "2026-12-17T10:32:23.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3651",
+      "title": "Minimum Cost Path with Teleportations",
+      "slug": "minimum-cost-path-with-teleportations",
+      "problemName": "3651-minimum-cost-path-with-teleportations",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-path-with-teleportations/",
+      "folderPath": "3651-minimum-cost-path-with-teleportations/",
+      "readmePath": "3651-minimum-cost-path-with-teleportations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3651-minimum-cost-path-with-teleportations.java",
+          "path": "3651-minimum-cost-path-with-teleportations/3651-minimum-cost-path-with-teleportations.java",
+          "sha": "f8dfb900b21155fa888f8d8b552a6c7634822cb0",
+          "lastSyncedAt": "2026-12-17T12:06:58.801Z"
         }
       ]
     },
