@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:47:25.393Z",
+  "updatedAt": "2026-12-17T11:48:05.301Z",
   "problems": [
     {
       "frontendId": "209",
@@ -364,6 +364,26 @@
           "path": "2615-sum-of-distances/2615-sum-of-distances.java",
           "sha": "507f9b6f51348576a61328345aa654a53208a2b4",
           "lastSyncedAt": "2026-12-17T11:40:47.002Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2906",
+      "title": "Construct Product Matrix",
+      "slug": "construct-product-matrix",
+      "problemName": "2906-construct-product-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-product-matrix/",
+      "folderPath": "2906-construct-product-matrix/",
+      "readmePath": "2906-construct-product-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2906-construct-product-matrix.java",
+          "path": "2906-construct-product-matrix/2906-construct-product-matrix.java",
+          "sha": "fce01150141cb9ea25f60ba18b03900579dc4361",
+          "lastSyncedAt": "2026-12-17T11:48:05.301Z"
         }
       ]
     },
