@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:46:26.444Z",
+  "updatedAt": "2026-12-17T11:47:25.393Z",
   "problems": [
     {
       "frontendId": "209",
@@ -444,6 +444,26 @@
           "path": "3546-equal-sum-grid-partition-i/3546-equal-sum-grid-partition-i.java",
           "sha": "81f06dbc37292a00770b36aea28f438a86a287cf",
           "lastSyncedAt": "2026-12-17T11:46:26.444Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3548",
+      "title": "Equal Sum Grid Partition II",
+      "slug": "equal-sum-grid-partition-ii",
+      "problemName": "3548-equal-sum-grid-partition-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/equal-sum-grid-partition-ii/",
+      "folderPath": "3548-equal-sum-grid-partition-ii/",
+      "readmePath": "3548-equal-sum-grid-partition-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3548-equal-sum-grid-partition-ii.java",
+          "path": "3548-equal-sum-grid-partition-ii/3548-equal-sum-grid-partition-ii.java",
+          "sha": "0e6fc292860b996a35d50875f946f46384316f90",
+          "lastSyncedAt": "2026-12-17T11:47:25.393Z"
         }
       ]
     },
