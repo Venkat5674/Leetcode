@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:54:15.752Z",
+  "updatedAt": "2026-12-17T11:54:28.731Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1464,6 +1464,26 @@
           "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.java",
           "sha": "d4898f8b5f87bad0d6412f03b753654c6296e78e",
           "lastSyncedAt": "2026-12-17T11:17:36.346Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1784",
+      "title": "Check if Binary String Has at Most One Segment of Ones",
+      "slug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+      "problemName": "1784-check-if-binary-string-has-at-most-one-segment-of-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/",
+      "folderPath": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/",
+      "readmePath": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1784-check-if-binary-string-has-at-most-one-segment-of-ones.java",
+          "path": "1784-check-if-binary-string-has-at-most-one-segment-of-ones/1784-check-if-binary-string-has-at-most-one-segment-of-ones.java",
+          "sha": "f38e4acf7577706d405348dd7027d3b6bf33840c",
+          "lastSyncedAt": "2026-12-17T11:54:28.731Z"
         }
       ]
     },
