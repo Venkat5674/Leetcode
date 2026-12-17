@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T10:45:31.553Z",
+  "updatedAt": "2026-12-17T10:45:49.739Z",
   "problems": [
     {
       "frontendId": "88",
@@ -124,6 +124,26 @@
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.js",
           "sha": "7ed25e6d31417c45b6892f35ad67f604c492cf35",
           "lastSyncedAt": "2026-12-17T10:44:14.500Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0451-sort-characters-by-frequency.js",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
+          "sha": "726f4bf1b6ace39f6e77c105f0790b302dd459e5",
+          "lastSyncedAt": "2026-12-17T10:45:49.739Z"
         }
       ]
     },
