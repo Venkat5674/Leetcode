@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:21:25.172Z",
+  "updatedAt": "2026-12-17T11:21:35.703Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.js",
           "sha": "9f0ce342736e057d20047c47eba090518af0d05f",
           "lastSyncedAt": "2026-12-17T11:21:10.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "0168-excel-sheet-column-title/",
+      "readmePath": "0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0168-excel-sheet-column-title.java",
+          "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.java",
+          "sha": "4874a2b13b4f6b5538956d0edd7b19709ccf5e64",
+          "lastSyncedAt": "2026-12-17T11:21:35.703Z"
         }
       ]
     },
