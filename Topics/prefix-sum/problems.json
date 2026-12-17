@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:11:28.347Z",
+  "updatedAt": "2026-12-17T11:20:24.243Z",
   "problems": [
     {
       "frontendId": "209",
@@ -264,6 +264,26 @@
           "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.js",
           "sha": "5cfed43975f86861ae2a71be915a40e0fbce4f94",
           "lastSyncedAt": "2026-12-17T10:42:37.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3312",
+      "title": "Sorted GCD Pair Queries",
+      "slug": "sorted-gcd-pair-queries",
+      "problemName": "3312-sorted-gcd-pair-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sorted-gcd-pair-queries/",
+      "folderPath": "3312-sorted-gcd-pair-queries/",
+      "readmePath": "3312-sorted-gcd-pair-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3312-sorted-gcd-pair-queries.java",
+          "path": "3312-sorted-gcd-pair-queries/3312-sorted-gcd-pair-queries.java",
+          "sha": "cc9d8a413f8aca46758c137746529a7a8a398edb",
+          "lastSyncedAt": "2026-12-17T11:20:24.243Z"
         }
       ]
     },
