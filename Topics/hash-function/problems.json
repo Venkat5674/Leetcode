@@ -5,7 +5,7 @@
     "name": "Hash Function",
     "tagId": "61065"
   },
-  "updatedAt": "2026-12-17T11:01:51.242Z",
+  "updatedAt": "2026-12-17T11:57:35.335Z",
   "problems": [
     {
       "frontendId": "705",
@@ -44,6 +44,26 @@
           "path": "0706-design-hashmap/0706-design-hashmap.java",
           "sha": "e72f06c0ed302265ce29c60434c57c23cd5abcc7",
           "lastSyncedAt": "2026-12-17T10:34:30.128Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1461",
+      "title": "Check If a String Contains All Binary Codes of Size K",
+      "slug": "check-if-a-string-contains-all-binary-codes-of-size-k",
+      "problemName": "1461-check-if-a-string-contains-all-binary-codes-of-size-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+      "folderPath": "1461-check-if-a-string-contains-all-binary-codes-of-size-k/",
+      "readmePath": "1461-check-if-a-string-contains-all-binary-codes-of-size-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1461-check-if-a-string-contains-all-binary-codes-of-size-k.java",
+          "path": "1461-check-if-a-string-contains-all-binary-codes-of-size-k/1461-check-if-a-string-contains-all-binary-codes-of-size-k.java",
+          "sha": "2ba6f5b9da2b3a6ad857d593732e0a93b98192ab",
+          "lastSyncedAt": "2026-12-17T11:57:35.335Z"
         }
       ]
     },
