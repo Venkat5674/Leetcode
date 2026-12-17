@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T10:41:33.880Z",
+  "updatedAt": "2026-12-17T10:42:47.034Z",
   "problems": [
     {
       "frontendId": "225",
@@ -84,6 +84,26 @@
           "path": "0739-daily-temperatures/0739-daily-temperatures.java",
           "sha": "a66a253f37f2f6540d2beb72573a00f50e875326",
           "lastSyncedAt": "2026-12-17T10:25:17.476Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0856-score-of-parentheses.js",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.js",
+          "sha": "6ad7f150034b5aba15676266ece3043f65611683",
+          "lastSyncedAt": "2026-12-17T10:42:47.034Z"
         }
       ]
     },
