@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T10:55:40.867Z",
+  "updatedAt": "2026-12-17T11:04:48.478Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "38a1b7c11783389fea3bfcfd0710ddf9458d9252",
           "lastSyncedAt": "2026-12-17T10:24:10.179Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "227",
+      "title": "Basic Calculator II",
+      "slug": "basic-calculator-ii",
+      "problemName": "0227-basic-calculator-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/basic-calculator-ii/",
+      "folderPath": "0227-basic-calculator-ii/",
+      "readmePath": "0227-basic-calculator-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0227-basic-calculator-ii.java",
+          "path": "0227-basic-calculator-ii/0227-basic-calculator-ii.java",
+          "sha": "8a24a22ca8b51c422208b34ddff0bd4290213766",
+          "lastSyncedAt": "2026-12-17T11:04:48.478Z"
         }
       ]
     },
