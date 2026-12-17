@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:58:15.174Z",
+  "updatedAt": "2026-12-17T10:58:23.582Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
           "sha": "6bf000cf3992bdc9f2bd9873bd57cc4e92c4537d",
           "lastSyncedAt": "2026-12-17T10:50:48.461Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "953",
+      "title": "Verifying an Alien Dictionary",
+      "slug": "verifying-an-alien-dictionary",
+      "problemName": "0953-verifying-an-alien-dictionary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/verifying-an-alien-dictionary/",
+      "folderPath": "0953-verifying-an-alien-dictionary/",
+      "readmePath": "0953-verifying-an-alien-dictionary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0953-verifying-an-alien-dictionary.js",
+          "path": "0953-verifying-an-alien-dictionary/0953-verifying-an-alien-dictionary.js",
+          "sha": "8d29990799867f6e9008f4305aee833871d50dbf",
+          "lastSyncedAt": "2026-12-17T10:58:23.582Z"
         }
       ]
     },
