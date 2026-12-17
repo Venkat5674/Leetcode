@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:52:39.108Z",
+  "updatedAt": "2026-12-17T10:52:51.659Z",
   "problems": [
     {
       "frontendId": "1",
@@ -744,6 +744,26 @@
           "path": "1742-maximum-number-of-balls-in-a-box/1742-maximum-number-of-balls-in-a-box.js",
           "sha": "37d73338e44b627833e86a658d398f8640b34969",
           "lastSyncedAt": "2026-12-17T10:52:27.740Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1748-sum-of-unique-elements.js",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.js",
+          "sha": "b02332aa7165d3ec76b91aa8c0681a951b18b6ef",
+          "lastSyncedAt": "2026-12-17T10:52:51.659Z"
         }
       ]
     },
