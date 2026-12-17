@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:36:56.813Z",
+  "updatedAt": "2026-12-17T11:37:16.335Z",
   "problems": [
     {
       "frontendId": "67",
@@ -104,6 +104,26 @@
           "path": "1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.java",
           "sha": "1239c649f2a4a07115cfab7856fb9f0c73c4231e",
           "lastSyncedAt": "2026-12-17T10:27:12.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1914",
+      "title": "Cyclically Rotating a Grid",
+      "slug": "cyclically-rotating-a-grid",
+      "problemName": "1914-cyclically-rotating-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cyclically-rotating-a-grid/",
+      "folderPath": "1914-cyclically-rotating-a-grid/",
+      "readmePath": "1914-cyclically-rotating-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1914-cyclically-rotating-a-grid.java",
+          "path": "1914-cyclically-rotating-a-grid/1914-cyclically-rotating-a-grid.java",
+          "sha": "159f2a1505852ce41dbff0ba7e504e8afc0ae6cd",
+          "lastSyncedAt": "2026-12-17T11:37:16.335Z"
         }
       ]
     },
