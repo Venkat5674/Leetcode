@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T10:43:21.709Z",
+  "updatedAt": "2026-12-17T10:50:07.533Z",
   "problems": [
     {
       "frontendId": "55",
@@ -184,6 +184,26 @@
           "path": "1481-least-number-of-unique-integers-after-k-removals/1481-least-number-of-unique-integers-after-k-removals.js",
           "sha": "8ea3397c2dfdeb353200caf94c085268ec933825",
           "lastSyncedAt": "2026-12-17T10:39:42.982Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1520",
+      "title": "Maximum Number of Non-Overlapping Substrings",
+      "slug": "maximum-number-of-non-overlapping-substrings",
+      "problemName": "1520-maximum-number-of-non-overlapping-substrings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/",
+      "folderPath": "1520-maximum-number-of-non-overlapping-substrings/",
+      "readmePath": "1520-maximum-number-of-non-overlapping-substrings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1520-maximum-number-of-non-overlapping-substrings.js",
+          "path": "1520-maximum-number-of-non-overlapping-substrings/1520-maximum-number-of-non-overlapping-substrings.js",
+          "sha": "97c0810171f123fdbe7575ffb3d22f8ad93154b4",
+          "lastSyncedAt": "2026-12-17T10:50:07.533Z"
         }
       ]
     },
