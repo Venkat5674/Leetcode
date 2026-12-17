@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T11:25:23.819Z",
+  "updatedAt": "2026-12-17T11:25:40.480Z",
   "problems": [
     {
       "frontendId": "101",
@@ -284,6 +284,26 @@
           "path": "2685-count-the-number-of-complete-components/2685-count-the-number-of-complete-components.java",
           "sha": "6c12daf976109905d0a0956adbfc28c0cfdc4d54",
           "lastSyncedAt": "2026-12-17T11:23:11.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2812",
+      "title": "Find the Safest Path in a Grid",
+      "slug": "find-the-safest-path-in-a-grid",
+      "problemName": "2812-find-the-safest-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-safest-path-in-a-grid/",
+      "folderPath": "2812-find-the-safest-path-in-a-grid/",
+      "readmePath": "2812-find-the-safest-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2812-find-the-safest-path-in-a-grid.java",
+          "path": "2812-find-the-safest-path-in-a-grid/2812-find-the-safest-path-in-a-grid.java",
+          "sha": "e0f58690b9c629fc4a6205ef2ae01cba165bdad3",
+          "lastSyncedAt": "2026-12-17T11:25:40.480Z"
         }
       ]
     },
