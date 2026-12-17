@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:58:04.787Z",
+  "updatedAt": "2026-12-17T10:58:23.582Z",
   "problems": [
     {
       "frontendId": "1",
@@ -864,6 +864,26 @@
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.js",
           "sha": "20a42cf90683408076ad9729b047967950677869",
           "lastSyncedAt": "2026-12-17T10:24:38.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "953",
+      "title": "Verifying an Alien Dictionary",
+      "slug": "verifying-an-alien-dictionary",
+      "problemName": "0953-verifying-an-alien-dictionary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/verifying-an-alien-dictionary/",
+      "folderPath": "0953-verifying-an-alien-dictionary/",
+      "readmePath": "0953-verifying-an-alien-dictionary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0953-verifying-an-alien-dictionary.js",
+          "path": "0953-verifying-an-alien-dictionary/0953-verifying-an-alien-dictionary.js",
+          "sha": "8d29990799867f6e9008f4305aee833871d50dbf",
+          "lastSyncedAt": "2026-12-17T10:58:23.582Z"
         }
       ]
     },
