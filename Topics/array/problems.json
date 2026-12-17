@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:37:40.000Z",
+  "updatedAt": "2026-12-17T10:38:01.667Z",
   "problems": [
     {
       "frontendId": "34",
@@ -224,6 +224,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "3738f5bae25642dca63e9fee8b2944847736ad99",
           "lastSyncedAt": "2026-12-17T10:25:06.450Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "260",
+      "title": "Single Number III",
+      "slug": "single-number-iii",
+      "problemName": "0260-single-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-iii/",
+      "folderPath": "0260-single-number-iii/",
+      "readmePath": "0260-single-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0260-single-number-iii.js",
+          "path": "0260-single-number-iii/0260-single-number-iii.js",
+          "sha": "b660306785544fa7aaab50f75dcd0a12eaa64536",
+          "lastSyncedAt": "2026-12-17T10:38:01.667Z"
         }
       ]
     },
