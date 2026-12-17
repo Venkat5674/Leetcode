@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:01:32.200Z",
+  "updatedAt": "2026-12-17T12:02:43.228Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5104,6 +5104,26 @@
           "path": "3633-earliest-finish-time-for-land-and-water-rides-i/3633-earliest-finish-time-for-land-and-water-rides-i.java",
           "sha": "f14f500e5674c956fab285630ea07585f32bf885",
           "lastSyncedAt": "2026-12-17T11:31:46.199Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3634",
+      "title": "Minimum Removals to Balance Array",
+      "slug": "minimum-removals-to-balance-array",
+      "problemName": "3634-minimum-removals-to-balance-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-removals-to-balance-array/",
+      "folderPath": "3634-minimum-removals-to-balance-array/",
+      "readmePath": "3634-minimum-removals-to-balance-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3634-minimum-removals-to-balance-array.java",
+          "path": "3634-minimum-removals-to-balance-array/3634-minimum-removals-to-balance-array.java",
+          "sha": "3b4573dcc6accef6d9b5977c85614cdd4803fee6",
+          "lastSyncedAt": "2026-12-17T12:02:43.228Z"
         }
       ]
     },
