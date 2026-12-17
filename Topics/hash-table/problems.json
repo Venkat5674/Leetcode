@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:26:45.054Z",
+  "updatedAt": "2026-12-17T11:27:04.165Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1984,6 +1984,26 @@
           "path": "3731-find-missing-elements/3731-find-missing-elements.java",
           "sha": "8c89fda49e147fcc82420c179aacf27b8f1833bb",
           "lastSyncedAt": "2026-12-17T11:10:55.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3737",
+      "title": "Count Subarrays With Majority Element I",
+      "slug": "count-subarrays-with-majority-element-i",
+      "problemName": "3737-count-subarrays-with-majority-element-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-majority-element-i/",
+      "folderPath": "3737-count-subarrays-with-majority-element-i/",
+      "readmePath": "3737-count-subarrays-with-majority-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3737-count-subarrays-with-majority-element-i.java",
+          "path": "3737-count-subarrays-with-majority-element-i/3737-count-subarrays-with-majority-element-i.java",
+          "sha": "f2b035fb53549be0cf6867c64f87a34b30e56281",
+          "lastSyncedAt": "2026-12-17T11:27:04.165Z"
         }
       ]
     },
