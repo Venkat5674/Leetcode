@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:39:22.900Z",
+  "updatedAt": "2026-12-17T11:40:08.529Z",
   "problems": [
     {
       "frontendId": "15",
@@ -1124,6 +1124,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.java",
           "sha": "7aed28c4c143094197e7bad5e07bb357c72c534d",
           "lastSyncedAt": "2026-12-17T10:53:37.127Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3464",
+      "title": "Maximize the Distance Between Points on a Square",
+      "slug": "maximize-the-distance-between-points-on-a-square",
+      "problemName": "3464-maximize-the-distance-between-points-on-a-square",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-the-distance-between-points-on-a-square/",
+      "folderPath": "3464-maximize-the-distance-between-points-on-a-square/",
+      "readmePath": "3464-maximize-the-distance-between-points-on-a-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3464-maximize-the-distance-between-points-on-a-square.java",
+          "path": "3464-maximize-the-distance-between-points-on-a-square/3464-maximize-the-distance-between-points-on-a-square.java",
+          "sha": "607e9253ab49ee5a19de8a15ff46ad278b6718eb",
+          "lastSyncedAt": "2026-12-17T11:40:08.529Z"
         }
       ]
     },
