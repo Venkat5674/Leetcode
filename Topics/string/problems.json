@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T12:00:10.485Z",
+  "updatedAt": "2026-12-17T12:00:32.547Z",
   "problems": [
     {
       "frontendId": "3",
@@ -2744,6 +2744,26 @@
           "path": "3666-minimum-operations-to-equalize-binary-string/3666-minimum-operations-to-equalize-binary-string.java",
           "sha": "37a1937d68489cba9c5bc9d4d0b18ace1cc98511",
           "lastSyncedAt": "2026-12-17T11:56:14.414Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3714",
+      "title": "Longest Balanced Substring II",
+      "slug": "longest-balanced-substring-ii",
+      "problemName": "3714-longest-balanced-substring-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-substring-ii/",
+      "folderPath": "3714-longest-balanced-substring-ii/",
+      "readmePath": "3714-longest-balanced-substring-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3714-longest-balanced-substring-ii.java",
+          "path": "3714-longest-balanced-substring-ii/3714-longest-balanced-substring-ii.java",
+          "sha": "382e06672d03c22e8140896604b6b8b142cbbb25",
+          "lastSyncedAt": "2026-12-17T12:00:32.547Z"
         }
       ]
     },
