@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:29:59.435Z",
+  "updatedAt": "2026-12-17T10:30:08.455Z",
   "problems": [
     {
       "frontendId": "34",
@@ -224,6 +224,26 @@
           "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
           "sha": "c4b80d6d72288572236dcfe641caa7517df3f60a",
           "lastSyncedAt": "2026-12-17T10:23:42.211Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "453",
+      "title": "Minimum Moves to Equal Array Elements",
+      "slug": "minimum-moves-to-equal-array-elements",
+      "problemName": "0453-minimum-moves-to-equal-array-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements/",
+      "folderPath": "0453-minimum-moves-to-equal-array-elements/",
+      "readmePath": "0453-minimum-moves-to-equal-array-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0453-minimum-moves-to-equal-array-elements.js",
+          "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.js",
+          "sha": "519b271563f43bd4a1c6d57a65d50bf28fe2da75",
+          "lastSyncedAt": "2026-12-17T10:30:08.455Z"
         }
       ]
     },
