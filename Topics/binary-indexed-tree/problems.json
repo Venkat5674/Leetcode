@@ -5,8 +5,28 @@
     "name": "Binary Indexed Tree",
     "tagId": "28"
   },
-  "updatedAt": "2026-12-17T10:31:06.155Z",
+  "updatedAt": "2026-12-17T10:33:45.952Z",
   "problems": [
+    {
+      "frontendId": "2916",
+      "title": "Subarrays Distinct Element Sum of Squares II",
+      "slug": "subarrays-distinct-element-sum-of-squares-ii",
+      "problemName": "2916-subarrays-distinct-element-sum-of-squares-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/",
+      "folderPath": "2916-subarrays-distinct-element-sum-of-squares-ii/",
+      "readmePath": "2916-subarrays-distinct-element-sum-of-squares-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2916-subarrays-distinct-element-sum-of-squares-ii.java",
+          "path": "2916-subarrays-distinct-element-sum-of-squares-ii/2916-subarrays-distinct-element-sum-of-squares-ii.java",
+          "sha": "0eb28060c7118efcca2eadd614c48854aab34907",
+          "lastSyncedAt": "2026-12-17T10:33:45.952Z"
+        }
+      ]
+    },
     {
       "frontendId": "3841",
       "title": "Palindromic Path Queries in a Tree",
