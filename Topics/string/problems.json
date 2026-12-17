@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:57:35.335Z",
+  "updatedAt": "2026-12-17T11:58:49.951Z",
   "problems": [
     {
       "frontendId": "3",
@@ -764,6 +764,26 @@
           "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.js",
           "sha": "16162ff981861470804b158a9864a947f2bed798",
           "lastSyncedAt": "2026-12-17T10:51:08.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "696",
+      "title": "Count Binary Substrings",
+      "slug": "count-binary-substrings",
+      "problemName": "0696-count-binary-substrings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-binary-substrings/",
+      "folderPath": "0696-count-binary-substrings/",
+      "readmePath": "0696-count-binary-substrings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0696-count-binary-substrings.java",
+          "path": "0696-count-binary-substrings/0696-count-binary-substrings.java",
+          "sha": "15da7d638341c2d98535dd3a414a96c3e58e5a50",
+          "lastSyncedAt": "2026-12-17T11:58:49.951Z"
         }
       ]
     },
