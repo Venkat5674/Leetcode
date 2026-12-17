@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T10:24:38.293Z",
+  "updatedAt": "2026-12-17T10:25:42.440Z",
   "problems": [
     {
       "frontendId": "5",
@@ -143,7 +143,7 @@
           "filename": "2911-minimum-changes-to-make-k-semi-palindromes.java",
           "path": "2911-minimum-changes-to-make-k-semi-palindromes/2911-minimum-changes-to-make-k-semi-palindromes.java",
           "sha": "e281304226bb203c2f90be2ecaeacf4a242fc13c",
-          "lastSyncedAt": "2026-12-17T10:05:40.756Z"
+          "lastSyncedAt": "2026-12-17T10:25:42.440Z"
         }
       ]
     },
