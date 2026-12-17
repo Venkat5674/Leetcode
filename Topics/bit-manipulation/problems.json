@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T11:53:17.133Z",
+  "updatedAt": "2026-12-17T11:56:02.635Z",
   "problems": [
     {
       "frontendId": "67",
@@ -204,6 +204,26 @@
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.java",
           "sha": "52b8ff86506bd743dcf10febfcd36451d85fe625",
           "lastSyncedAt": "2026-12-17T11:04:01.636Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1680",
+      "title": "Concatenation of Consecutive Binary Numbers",
+      "slug": "concatenation-of-consecutive-binary-numbers",
+      "problemName": "1680-concatenation-of-consecutive-binary-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-consecutive-binary-numbers/",
+      "folderPath": "1680-concatenation-of-consecutive-binary-numbers/",
+      "readmePath": "1680-concatenation-of-consecutive-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1680-concatenation-of-consecutive-binary-numbers.java",
+          "path": "1680-concatenation-of-consecutive-binary-numbers/1680-concatenation-of-consecutive-binary-numbers.java",
+          "sha": "82510be2fdc0dd4db8a62d83ee853e201b9c64b4",
+          "lastSyncedAt": "2026-12-17T11:56:02.635Z"
         }
       ]
     },
