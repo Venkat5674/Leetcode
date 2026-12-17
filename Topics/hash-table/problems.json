@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:10:55.603Z",
+  "updatedAt": "2026-12-17T11:12:24.929Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1524,6 +1524,26 @@
           "path": "3005-count-elements-with-maximum-frequency/3005-count-elements-with-maximum-frequency.js",
           "sha": "5f50ec5bbfe6086ae230217c1f5a31669105ba77",
           "lastSyncedAt": "2026-12-17T10:58:52.289Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3016",
+      "title": "Minimum Number of Pushes to Type Word II",
+      "slug": "minimum-number-of-pushes-to-type-word-ii",
+      "problemName": "3016-minimum-number-of-pushes-to-type-word-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/",
+      "folderPath": "3016-minimum-number-of-pushes-to-type-word-ii/",
+      "readmePath": "3016-minimum-number-of-pushes-to-type-word-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3016-minimum-number-of-pushes-to-type-word-ii.java",
+          "path": "3016-minimum-number-of-pushes-to-type-word-ii/3016-minimum-number-of-pushes-to-type-word-ii.java",
+          "sha": "06ce96dac49f8c7f5da81bb84091eec71eb0c8cb",
+          "lastSyncedAt": "2026-12-17T11:12:24.929Z"
         }
       ]
     },
