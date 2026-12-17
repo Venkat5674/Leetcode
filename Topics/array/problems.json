@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:17:25.090Z",
+  "updatedAt": "2026-12-17T11:17:56.095Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2964,6 +2964,26 @@
           "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.js",
           "sha": "93ef9cae389f56e0d7267f5c6da047931f4bd24f",
           "lastSyncedAt": "2026-12-17T10:53:50.748Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3501",
+      "title": "Maximize Active Section with Trade II",
+      "slug": "maximize-active-section-with-trade-ii",
+      "problemName": "3501-maximize-active-section-with-trade-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-active-section-with-trade-ii/",
+      "folderPath": "3501-maximize-active-section-with-trade-ii/",
+      "readmePath": "3501-maximize-active-section-with-trade-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3501-maximize-active-section-with-trade-ii.java",
+          "path": "3501-maximize-active-section-with-trade-ii/3501-maximize-active-section-with-trade-ii.java",
+          "sha": "8c6a57d45f69a272cdda48ef110921f42245507e",
+          "lastSyncedAt": "2026-12-17T11:17:56.095Z"
         }
       ]
     },
