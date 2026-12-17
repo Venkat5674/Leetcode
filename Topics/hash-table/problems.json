@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:42:12.714Z",
+  "updatedAt": "2026-12-17T10:43:06.802Z",
   "problems": [
     {
       "frontendId": "37",
@@ -64,6 +64,26 @@
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "7df47a9a4cb6c91061165937222fc6a5f7c6dd2e",
           "lastSyncedAt": "2026-12-17T10:25:51.806Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "0128-longest-consecutive-sequence/",
+      "readmePath": "0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0128-longest-consecutive-sequence.js",
+          "path": "0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.js",
+          "sha": "2123fef12c8f3fce55596b3d0fbaa1b2d04d6521",
+          "lastSyncedAt": "2026-12-17T10:43:06.802Z"
         }
       ]
     },
