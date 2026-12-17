@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:12:24.929Z",
+  "updatedAt": "2026-12-17T11:13:07.735Z",
   "problems": [
     {
       "frontendId": "88",
@@ -784,6 +784,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.java",
           "sha": "7aed28c4c143094197e7bad5e07bb357c72c534d",
           "lastSyncedAt": "2026-12-17T10:53:37.127Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3517",
+      "title": "Smallest Palindromic Rearrangement I",
+      "slug": "smallest-palindromic-rearrangement-i",
+      "problemName": "3517-smallest-palindromic-rearrangement-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-i/",
+      "folderPath": "3517-smallest-palindromic-rearrangement-i/",
+      "readmePath": "3517-smallest-palindromic-rearrangement-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3517-smallest-palindromic-rearrangement-i.java",
+          "path": "3517-smallest-palindromic-rearrangement-i/3517-smallest-palindromic-rearrangement-i.java",
+          "sha": "ce1159b1de51815b0975af68a8faa59879d6d0f7",
+          "lastSyncedAt": "2026-12-17T11:13:07.735Z"
         }
       ]
     },
