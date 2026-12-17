@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:20:52.372Z",
+  "updatedAt": "2026-12-17T11:28:42.969Z",
   "problems": [
     {
       "frontendId": "412",
@@ -264,6 +264,26 @@
           "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
           "sha": "74055d8897c45ac93be15293f76c935469b6a5fc",
           "lastSyncedAt": "2026-12-17T10:19:53.219Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3614",
+      "title": "Process String with Special Operations II",
+      "slug": "process-string-with-special-operations-ii",
+      "problemName": "3614-process-string-with-special-operations-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/process-string-with-special-operations-ii/",
+      "folderPath": "3614-process-string-with-special-operations-ii/",
+      "readmePath": "3614-process-string-with-special-operations-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3614-process-string-with-special-operations-ii.java",
+          "path": "3614-process-string-with-special-operations-ii/3614-process-string-with-special-operations-ii.java",
+          "sha": "8ac68562f41a3571039f00d4b0c0943d8f33da4c",
+          "lastSyncedAt": "2026-12-17T11:28:42.969Z"
         }
       ]
     },
