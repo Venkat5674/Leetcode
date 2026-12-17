@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:58:23.582Z",
+  "updatedAt": "2026-12-17T10:58:33.448Z",
   "problems": [
     {
       "frontendId": "3",
@@ -544,6 +544,26 @@
           "path": "0953-verifying-an-alien-dictionary/0953-verifying-an-alien-dictionary.js",
           "sha": "8d29990799867f6e9008f4305aee833871d50dbf",
           "lastSyncedAt": "2026-12-17T10:58:23.582Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "1002-find-common-characters/",
+      "readmePath": "1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1002-find-common-characters.js",
+          "path": "1002-find-common-characters/1002-find-common-characters.js",
+          "sha": "c97f0efe1a4a8434503baa370a95d2429bb7a5d5",
+          "lastSyncedAt": "2026-12-17T10:58:33.448Z"
         }
       ]
     },
