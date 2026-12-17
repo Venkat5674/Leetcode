@@ -5,7 +5,7 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-12-17T11:34:02.505Z",
+  "updatedAt": "2026-12-17T11:40:59.142Z",
   "problems": [
     {
       "frontendId": "692",
@@ -24,6 +24,26 @@
           "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.js",
           "sha": "16162ff981861470804b158a9864a947f2bed798",
           "lastSyncedAt": "2026-12-17T10:51:08.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2452",
+      "title": "Words Within Two Edits of Dictionary",
+      "slug": "words-within-two-edits-of-dictionary",
+      "problemName": "2452-words-within-two-edits-of-dictionary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/words-within-two-edits-of-dictionary/",
+      "folderPath": "2452-words-within-two-edits-of-dictionary/",
+      "readmePath": "2452-words-within-two-edits-of-dictionary/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2452-words-within-two-edits-of-dictionary.java",
+          "path": "2452-words-within-two-edits-of-dictionary/2452-words-within-two-edits-of-dictionary.java",
+          "sha": "d4c5400efd9d86aa7a15214d6f8b01adca268d9b",
+          "lastSyncedAt": "2026-12-17T11:40:59.142Z"
         }
       ]
     },
