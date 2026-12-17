@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:32:01.494Z",
+  "updatedAt": "2026-12-17T10:32:23.545Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1084,6 +1084,26 @@
           "path": "3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.java",
           "sha": "4aefafe9bd3944ca6b284d24c07b69c3e2a5c587",
           "lastSyncedAt": "2026-12-17T10:31:46.881Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3644",
+      "title": "Maximum K to Sort a Permutation",
+      "slug": "maximum-k-to-sort-a-permutation",
+      "problemName": "3644-maximum-k-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-k-to-sort-a-permutation/",
+      "folderPath": "3644-maximum-k-to-sort-a-permutation/",
+      "readmePath": "3644-maximum-k-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3644-maximum-k-to-sort-a-permutation.java",
+          "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
+          "sha": "ca91ec30528d721352139558a6cfe556fadfcc20",
+          "lastSyncedAt": "2026-12-17T10:32:23.545Z"
         }
       ]
     },
