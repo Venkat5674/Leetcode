@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:50:48.731Z",
+  "updatedAt": "2026-12-17T11:51:04.125Z",
   "problems": [
     {
       "frontendId": "15",
@@ -844,6 +844,26 @@
           "path": "1846-maximum-element-after-decreasing-and-rearranging/1846-maximum-element-after-decreasing-and-rearranging.java",
           "sha": "9d7f85a20d6a4607c05c556a3a8fb01a2ecb362e",
           "lastSyncedAt": "2026-12-17T11:26:20.897Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1878",
+      "title": "Get Biggest Three Rhombus Sums in a Grid",
+      "slug": "get-biggest-three-rhombus-sums-in-a-grid",
+      "problemName": "1878-get-biggest-three-rhombus-sums-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/",
+      "folderPath": "1878-get-biggest-three-rhombus-sums-in-a-grid/",
+      "readmePath": "1878-get-biggest-three-rhombus-sums-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1878-get-biggest-three-rhombus-sums-in-a-grid.java",
+          "path": "1878-get-biggest-three-rhombus-sums-in-a-grid/1878-get-biggest-three-rhombus-sums-in-a-grid.java",
+          "sha": "a9d9fbf24ef743c1389feb3a8ba72eef67a6583d",
+          "lastSyncedAt": "2026-12-17T11:51:04.125Z"
         }
       ]
     },
