@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:01:28.186Z",
+  "updatedAt": "2026-12-17T11:01:38.575Z",
   "problems": [
     {
       "frontendId": "7",
@@ -424,6 +424,26 @@
           "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.js",
           "sha": "b32b96919e5ae4e87095735eadc5962420de851d",
           "lastSyncedAt": "2026-12-17T10:38:21.854Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1927",
+      "title": "Sum Game",
+      "slug": "sum-game",
+      "problemName": "1927-sum-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-game/",
+      "folderPath": "1927-sum-game/",
+      "readmePath": "1927-sum-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1927-sum-game.java",
+          "path": "1927-sum-game/1927-sum-game.java",
+          "sha": "53f434a3e82699aa477137ea45e38e7a9283dcb8",
+          "lastSyncedAt": "2026-12-17T11:01:38.575Z"
         }
       ]
     },
