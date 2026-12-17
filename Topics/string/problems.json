@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:40:00.307Z",
+  "updatedAt": "2026-12-17T10:40:11.025Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "0925-long-pressed-name/0925-long-pressed-name.java",
           "sha": "cb01bbee9f097681d3de3d9dbdb4008af806e1fb",
           "lastSyncedAt": "2026-12-17T10:36:43.718Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "1021-remove-outermost-parentheses/",
+      "readmePath": "1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1021-remove-outermost-parentheses.js",
+          "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.js",
+          "sha": "a504ae37ee9426972ae6861c684e7227b428437c",
+          "lastSyncedAt": "2026-12-17T10:40:11.025Z"
         }
       ]
     },
