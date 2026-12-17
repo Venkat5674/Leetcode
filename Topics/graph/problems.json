@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-17T11:23:26.935Z",
+  "updatedAt": "2026-12-17T11:23:52.269Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -124,6 +124,26 @@
           "path": "3310-remove-methods-from-project/3310-remove-methods-from-project.java",
           "sha": "50c9b5103d473015536c6147b3f6777d8e5255c4",
           "lastSyncedAt": "2026-12-17T11:10:31.939Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3532",
+      "title": "Path Existence Queries in a Graph I",
+      "slug": "path-existence-queries-in-a-graph-i",
+      "problemName": "3532-path-existence-queries-in-a-graph-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-i/",
+      "folderPath": "3532-path-existence-queries-in-a-graph-i/",
+      "readmePath": "3532-path-existence-queries-in-a-graph-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3532-path-existence-queries-in-a-graph-i.java",
+          "path": "3532-path-existence-queries-in-a-graph-i/3532-path-existence-queries-in-a-graph-i.java",
+          "sha": "06b7217b3f32f4343ae758a4df10b62d5b01e9e4",
+          "lastSyncedAt": "2026-12-17T11:23:52.269Z"
         }
       ]
     },
