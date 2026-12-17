@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:06:32.280Z",
+  "updatedAt": "2026-12-17T11:07:32.983Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.java",
           "sha": "da514f03e188e849d3620de762389cea1781c281",
           "lastSyncedAt": "2026-12-17T10:21:25.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "problemName": "0844-backspace-string-compare",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+      "folderPath": "0844-backspace-string-compare/",
+      "readmePath": "0844-backspace-string-compare/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0844-backspace-string-compare.java",
+          "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
+          "sha": "848974f228fd591542d0c761520822b3fc4d02b7",
+          "lastSyncedAt": "2026-12-17T11:07:32.983Z"
         }
       ]
     },
