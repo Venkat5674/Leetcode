@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:06:02.580Z",
+  "updatedAt": "2026-12-17T10:06:13.363Z",
   "problems": [
     {
       "frontendId": "34",
@@ -803,7 +803,7 @@
           "filename": "3364-minimum-positive-sum-subarray.java",
           "path": "3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
           "sha": "ba781cf7b5ded7056555081ac3870145dafea734",
-          "lastSyncedAt": "2026-12-16T03:05:00.348Z"
+          "lastSyncedAt": "2026-12-17T10:06:13.363Z"
         }
       ]
     },
