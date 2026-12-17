@@ -5,7 +5,7 @@
     "name": "Topological Sort",
     "tagId": "26"
   },
-  "updatedAt": "2026-12-16T03:08:49.993Z",
+  "updatedAt": "2026-12-17T06:04:54.153Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -23,7 +23,7 @@
           "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "bc679088d3f9d8b05d400ba3e5d890c34e4da26b",
-          "lastSyncedAt": "2026-12-16T03:08:49.993Z"
+          "lastSyncedAt": "2026-12-17T06:04:54.153Z"
         }
       ]
     }
