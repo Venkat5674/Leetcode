@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T11:45:28.146Z",
+  "updatedAt": "2026-12-17T11:48:38.375Z",
   "problems": [
     {
       "frontendId": "20",
@@ -704,6 +704,26 @@
           "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
           "sha": "74055d8897c45ac93be15293f76c935469b6a5fc",
           "lastSyncedAt": "2026-12-17T10:19:53.219Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3878",
+      "title": "Count Good Subarrays",
+      "slug": "count-good-subarrays",
+      "problemName": "3878-count-good-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-subarrays/",
+      "folderPath": "3878-count-good-subarrays/",
+      "readmePath": "3878-count-good-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3878-count-good-subarrays.java",
+          "path": "3878-count-good-subarrays/3878-count-good-subarrays.java",
+          "sha": "e3b14196ade341133e0ad1fdddd225accc0f299c",
+          "lastSyncedAt": "2026-12-17T11:48:38.375Z"
         }
       ]
     }
