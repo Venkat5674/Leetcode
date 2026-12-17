@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:56:02.635Z",
+  "updatedAt": "2026-12-17T11:56:14.414Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1444,6 +1444,26 @@
           "path": "3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
           "sha": "effaa5bb8e2a75f2b5bf5797f8e648ba4119db7b",
           "lastSyncedAt": "2026-12-17T11:21:43.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3666",
+      "title": "Minimum Operations to Equalize Binary String",
+      "slug": "minimum-operations-to-equalize-binary-string",
+      "problemName": "3666-minimum-operations-to-equalize-binary-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/",
+      "folderPath": "3666-minimum-operations-to-equalize-binary-string/",
+      "readmePath": "3666-minimum-operations-to-equalize-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3666-minimum-operations-to-equalize-binary-string.java",
+          "path": "3666-minimum-operations-to-equalize-binary-string/3666-minimum-operations-to-equalize-binary-string.java",
+          "sha": "37a1937d68489cba9c5bc9d4d0b18ace1cc98511",
+          "lastSyncedAt": "2026-12-17T11:56:14.414Z"
         }
       ]
     },
