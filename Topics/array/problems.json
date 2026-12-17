@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:05:58.844Z",
+  "updatedAt": "2026-12-17T12:06:24.957Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4184,6 +4184,26 @@
           "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.java",
           "sha": "792362af5498fa58d8cb211ca3ae156012a1fc1e",
           "lastSyncedAt": "2026-12-17T11:08:08.599Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2976",
+      "title": "Minimum Cost to Convert String I",
+      "slug": "minimum-cost-to-convert-string-i",
+      "problemName": "2976-minimum-cost-to-convert-string-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-convert-string-i/",
+      "folderPath": "2976-minimum-cost-to-convert-string-i/",
+      "readmePath": "2976-minimum-cost-to-convert-string-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2976-minimum-cost-to-convert-string-i.java",
+          "path": "2976-minimum-cost-to-convert-string-i/2976-minimum-cost-to-convert-string-i.java",
+          "sha": "612002dae2306f9d1cd0400307a74b6afdaad1ae",
+          "lastSyncedAt": "2026-12-17T12:06:24.957Z"
         }
       ]
     },
