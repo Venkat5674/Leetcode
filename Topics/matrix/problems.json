@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:38:16.333Z",
+  "updatedAt": "2026-12-17T11:38:57.743Z",
   "problems": [
     {
       "frontendId": "37",
@@ -364,6 +364,26 @@
           "path": "3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.java",
           "sha": "af68bac6ec01c6b31d417751631e9963d940ddd8",
           "lastSyncedAt": "2026-12-17T10:30:17.433Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3742",
+      "title": "Maximum Path Score in a Grid",
+      "slug": "maximum-path-score-in-a-grid",
+      "problemName": "3742-maximum-path-score-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-path-score-in-a-grid/",
+      "folderPath": "3742-maximum-path-score-in-a-grid/",
+      "readmePath": "3742-maximum-path-score-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3742-maximum-path-score-in-a-grid.java",
+          "path": "3742-maximum-path-score-in-a-grid/3742-maximum-path-score-in-a-grid.java",
+          "sha": "8d58f89be292afd3a4da89428d03afda3c60a51d",
+          "lastSyncedAt": "2026-12-17T11:38:57.743Z"
         }
       ]
     },
