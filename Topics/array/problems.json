@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:56:49.580Z",
+  "updatedAt": "2026-12-17T10:56:59.250Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2444,6 +2444,26 @@
           "path": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.java",
           "sha": "c60591d0558f54c4828ea472788c1f161870ece0",
           "lastSyncedAt": "2026-12-17T10:17:20.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3875",
+      "title": "Construct Uniform Parity Array I",
+      "slug": "construct-uniform-parity-array-i",
+      "problemName": "3875-construct-uniform-parity-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-i/",
+      "folderPath": "3875-construct-uniform-parity-array-i/",
+      "readmePath": "3875-construct-uniform-parity-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3875-construct-uniform-parity-array-i.java",
+          "path": "3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.java",
+          "sha": "42d079d88dc4fbd3a8bad53671d78615ee96b051",
+          "lastSyncedAt": "2026-12-17T10:56:59.250Z"
         }
       ]
     },
