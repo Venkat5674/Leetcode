@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:34:47.797Z",
+  "updatedAt": "2026-12-17T11:35:01.051Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1644,6 +1644,26 @@
           "path": "1301-number-of-paths-with-max-score/1301-number-of-paths-with-max-score.java",
           "sha": "3b27d2eea01e4a885fd47d9eb98d199c65316b61",
           "lastSyncedAt": "2026-12-17T11:25:10.682Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1306",
+      "title": "Jump Game III",
+      "slug": "jump-game-iii",
+      "problemName": "1306-jump-game-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-iii/",
+      "folderPath": "1306-jump-game-iii/",
+      "readmePath": "1306-jump-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1306-jump-game-iii.java",
+          "path": "1306-jump-game-iii/1306-jump-game-iii.java",
+          "sha": "96862e8af33ce377636df642f7a111f53cd095a4",
+          "lastSyncedAt": "2026-12-17T11:35:01.051Z"
         }
       ]
     },
