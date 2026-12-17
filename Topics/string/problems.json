@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:32:42.203Z",
+  "updatedAt": "2026-12-17T11:32:55.984Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1904,6 +1904,26 @@
           "path": "3093-longest-common-suffix-queries/3093-longest-common-suffix-queries.java",
           "sha": "aad670827b258da512e16f435444f7410a2329a5",
           "lastSyncedAt": "2026-12-17T11:32:42.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3121",
+      "title": "Count the Number of Special Characters II",
+      "slug": "count-the-number-of-special-characters-ii",
+      "problemName": "3121-count-the-number-of-special-characters-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-special-characters-ii/",
+      "folderPath": "3121-count-the-number-of-special-characters-ii/",
+      "readmePath": "3121-count-the-number-of-special-characters-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3121-count-the-number-of-special-characters-ii.java",
+          "path": "3121-count-the-number-of-special-characters-ii/3121-count-the-number-of-special-characters-ii.java",
+          "sha": "bacc30cb33c8a288b241c1a7176778a82f216604",
+          "lastSyncedAt": "2026-12-17T11:32:55.984Z"
         }
       ]
     },
