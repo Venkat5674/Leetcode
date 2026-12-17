@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-17T10:01:13.325Z",
+  "updatedAt": "2026-12-17T10:04:13.923Z",
   "problems": [
     {
       "frontendId": "225",
@@ -23,7 +23,7 @@
           "filename": "0225-implement-stack-using-queues.java",
           "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.java",
           "sha": "38a1b7c11783389fea3bfcfd0710ddf9458d9252",
-          "lastSyncedAt": "2026-12-16T03:12:29.435Z"
+          "lastSyncedAt": "2026-12-17T10:04:13.923Z"
         }
       ]
     },
