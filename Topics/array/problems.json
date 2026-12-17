@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:34:19.679Z",
+  "updatedAt": "2026-12-17T11:34:31.666Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2904,6 +2904,26 @@
           "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
           "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
           "lastSyncedAt": "2026-12-17T10:35:44.850Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2540",
+      "title": "Minimum Common Value",
+      "slug": "minimum-common-value",
+      "problemName": "2540-minimum-common-value",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-common-value/",
+      "folderPath": "2540-minimum-common-value/",
+      "readmePath": "2540-minimum-common-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2540-minimum-common-value.java",
+          "path": "2540-minimum-common-value/2540-minimum-common-value.java",
+          "sha": "3678518fc2e650b18c7841bdfebc4127ce35d7f9",
+          "lastSyncedAt": "2026-12-17T11:34:31.666Z"
         }
       ]
     },
