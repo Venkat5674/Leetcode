@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:05:26.485Z",
+  "updatedAt": "2026-12-17T11:07:16.639Z",
   "problems": [
     {
       "frontendId": "7",
@@ -44,6 +44,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.java",
           "sha": "1be1237d746b2d5d5bba76c4a517431e228f0c3a",
           "lastSyncedAt": "2026-12-17T10:48:00.861Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "0050-powx-n/",
+      "readmePath": "0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "0050-powx-n/0050-powx-n.java",
+          "sha": "9e21927c125c75fc659975b14c9a706ba7fa632c",
+          "lastSyncedAt": "2026-12-17T11:07:16.639Z"
         }
       ]
     },
