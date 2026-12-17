@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:35:22.376Z",
+  "updatedAt": "2026-12-17T10:35:34.213Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1124,6 +1124,26 @@
           "path": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.java",
           "sha": "b85bcb255ac89c3459348dbf70204f9761e01934",
           "lastSyncedAt": "2026-12-17T10:26:45.105Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3184",
+      "title": "Count Pairs That Form a Complete Day I",
+      "slug": "count-pairs-that-form-a-complete-day-i",
+      "problemName": "3184-count-pairs-that-form-a-complete-day-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-that-form-a-complete-day-i/",
+      "folderPath": "3184-count-pairs-that-form-a-complete-day-i/",
+      "readmePath": "3184-count-pairs-that-form-a-complete-day-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3184-count-pairs-that-form-a-complete-day-i.java",
+          "path": "3184-count-pairs-that-form-a-complete-day-i/3184-count-pairs-that-form-a-complete-day-i.java",
+          "sha": "dd6107d41e531ddfb970f9373ef66bed03dcab96",
+          "lastSyncedAt": "2026-12-17T10:35:34.213Z"
         }
       ]
     },
