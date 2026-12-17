@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:17:25.090Z",
+  "updatedAt": "2026-12-17T11:17:36.346Z",
   "problems": [
     {
       "frontendId": "5",
@@ -564,6 +564,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "52fcff6ae99a6a4d98841ccee846fe988acfd83e",
           "lastSyncedAt": "2026-12-17T10:28:17.074Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "1768-merge-strings-alternately/",
+      "readmePath": "1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1768-merge-strings-alternately.java",
+          "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.java",
+          "sha": "d4898f8b5f87bad0d6412f03b753654c6296e78e",
+          "lastSyncedAt": "2026-12-17T11:17:36.346Z"
         }
       ]
     },
