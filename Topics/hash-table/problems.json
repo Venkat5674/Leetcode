@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:01:51.242Z",
+  "updatedAt": "2026-12-17T11:02:16.582Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1544,6 +1544,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.java",
           "sha": "323b52047ad4ea19400d321aa3e7932bc480f7a1",
           "lastSyncedAt": "2026-12-17T11:00:09.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4032",
+      "title": "Longest Subarray With at Most K Distinct Prime Factors",
+      "slug": "longest-subarray-with-at-most-k-distinct-prime-factors",
+      "problemName": "4032-longest-subarray-with-at-most-k-distinct-prime-factors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subarray-with-at-most-k-distinct-prime-factors/",
+      "folderPath": "4032-longest-subarray-with-at-most-k-distinct-prime-factors/",
+      "readmePath": "4032-longest-subarray-with-at-most-k-distinct-prime-factors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4032-longest-subarray-with-at-most-k-distinct-prime-factors.java",
+          "path": "4032-longest-subarray-with-at-most-k-distinct-prime-factors/4032-longest-subarray-with-at-most-k-distinct-prime-factors.java",
+          "sha": "814c870ade7aa95d6e3d5e011676913f885023cd",
+          "lastSyncedAt": "2026-12-17T11:02:16.582Z"
         }
       ]
     },
