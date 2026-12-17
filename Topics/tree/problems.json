@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T11:29:34.673Z",
+  "updatedAt": "2026-12-17T11:29:55.481Z",
   "problems": [
     {
       "frontendId": "101",
@@ -164,6 +164,26 @@
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
           "lastSyncedAt": "2026-12-17T10:23:19.648Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3558",
+      "title": "Number of Ways to Assign Edge Weights I",
+      "slug": "number-of-ways-to-assign-edge-weights-i",
+      "problemName": "3558-number-of-ways-to-assign-edge-weights-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/",
+      "folderPath": "3558-number-of-ways-to-assign-edge-weights-i/",
+      "readmePath": "3558-number-of-ways-to-assign-edge-weights-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3558-number-of-ways-to-assign-edge-weights-i.java",
+          "path": "3558-number-of-ways-to-assign-edge-weights-i/3558-number-of-ways-to-assign-edge-weights-i.java",
+          "sha": "681d0877e5b34116f0eaeb374048e217538f5a7f",
+          "lastSyncedAt": "2026-12-17T11:29:55.481Z"
         }
       ]
     },
