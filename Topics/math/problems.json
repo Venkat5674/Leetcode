@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:53:19.635Z",
+  "updatedAt": "2026-12-17T10:54:35.253Z",
   "problems": [
     {
       "frontendId": "7",
@@ -544,6 +544,26 @@
           "path": "3789-minimum-cost-to-acquire-required-items/3789-minimum-cost-to-acquire-required-items.java",
           "sha": "4956649cdfac7043ba1b9491657014a4907166d7",
           "lastSyncedAt": "2026-12-17T10:26:49.482Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3871",
+      "title": "Count Commas in Range II",
+      "slug": "count-commas-in-range-ii",
+      "problemName": "3871-count-commas-in-range-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range-ii/",
+      "folderPath": "3871-count-commas-in-range-ii/",
+      "readmePath": "3871-count-commas-in-range-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3871-count-commas-in-range-ii.js",
+          "path": "3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.js",
+          "sha": "8bc36ed904ea6f41b83d39018c1791843374ee4d",
+          "lastSyncedAt": "2026-12-17T10:54:35.253Z"
         }
       ]
     },
