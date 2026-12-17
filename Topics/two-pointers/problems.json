@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:13:41.038Z",
+  "updatedAt": "2026-12-17T11:13:51.471Z",
   "problems": [
     {
       "frontendId": "5",
@@ -144,6 +144,26 @@
           "path": "0189-rotate-array/0189-rotate-array.java",
           "sha": "41e93d822cc265bbe309230b890aa3d8ef7fb6f3",
           "lastSyncedAt": "2026-12-17T10:29:29.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0287-find-the-duplicate-number.java",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
+          "sha": "d993695cf5eb1dab2fc20a15a7b67b3541f1450f",
+          "lastSyncedAt": "2026-12-17T11:13:51.471Z"
         }
       ]
     },
