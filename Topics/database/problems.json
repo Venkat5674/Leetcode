@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-17T10:37:20.561Z",
+  "updatedAt": "2026-12-17T11:36:44.441Z",
   "problems": [
+    {
+      "frontendId": "183",
+      "title": "Customers Who Never Order",
+      "slug": "customers-who-never-order",
+      "problemName": "0183-customers-who-never-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customers-who-never-order/",
+      "folderPath": "0183-customers-who-never-order/",
+      "readmePath": "0183-customers-who-never-order/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0183-customers-who-never-order.sql",
+          "path": "0183-customers-who-never-order/0183-customers-who-never-order.sql",
+          "sha": "13f3c34ec3524d180426fbbef98c44be7bd3929e",
+          "lastSyncedAt": "2026-12-17T11:36:44.441Z"
+        }
+      ]
+    },
     {
       "frontendId": "584",
       "title": "Find Customer Referee",
