@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:39:42.982Z",
+  "updatedAt": "2026-12-17T10:40:00.307Z",
   "problems": [
     {
       "frontendId": "37",
@@ -404,6 +404,26 @@
           "path": "1941-check-if-all-characters-have-equal-number-of-occurrences/1941-check-if-all-characters-have-equal-number-of-occurrences.js",
           "sha": "1a23615623abe1553488715190cd02bb635cd933",
           "lastSyncedAt": "2026-12-17T10:38:09.582Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2068",
+      "title": "Check Whether Two Strings are Almost Equivalent",
+      "slug": "check-whether-two-strings-are-almost-equivalent",
+      "problemName": "2068-check-whether-two-strings-are-almost-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-whether-two-strings-are-almost-equivalent/",
+      "folderPath": "2068-check-whether-two-strings-are-almost-equivalent/",
+      "readmePath": "2068-check-whether-two-strings-are-almost-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2068-check-whether-two-strings-are-almost-equivalent.js",
+          "path": "2068-check-whether-two-strings-are-almost-equivalent/2068-check-whether-two-strings-are-almost-equivalent.js",
+          "sha": "4fa336baac7ae04e54f4da71d5eed7d67e0ae388",
+          "lastSyncedAt": "2026-12-17T10:40:00.307Z"
         }
       ]
     },
