@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:40:36.674Z",
+  "updatedAt": "2026-12-17T11:40:47.002Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3284,6 +3284,26 @@
           "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.js",
           "sha": "5cfed43975f86861ae2a71be915a40e0fbce4f94",
           "lastSyncedAt": "2026-12-17T10:42:37.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2615",
+      "title": "Sum of Distances",
+      "slug": "sum-of-distances",
+      "problemName": "2615-sum-of-distances",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-distances/",
+      "folderPath": "2615-sum-of-distances/",
+      "readmePath": "2615-sum-of-distances/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2615-sum-of-distances.java",
+          "path": "2615-sum-of-distances/2615-sum-of-distances.java",
+          "sha": "507f9b6f51348576a61328345aa654a53208a2b4",
+          "lastSyncedAt": "2026-12-17T11:40:47.002Z"
         }
       ]
     },
