@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T11:12:24.929Z",
+  "updatedAt": "2026-12-17T11:12:52.957Z",
   "problems": [
     {
       "frontendId": "229",
@@ -524,6 +524,26 @@
           "path": "3184-count-pairs-that-form-a-complete-day-i/3184-count-pairs-that-form-a-complete-day-i.java",
           "sha": "dd6107d41e531ddfb970f9373ef66bed03dcab96",
           "lastSyncedAt": "2026-12-17T10:35:34.213Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3518",
+      "title": "Smallest Palindromic Rearrangement II",
+      "slug": "smallest-palindromic-rearrangement-ii",
+      "problemName": "3518-smallest-palindromic-rearrangement-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/",
+      "folderPath": "3518-smallest-palindromic-rearrangement-ii/",
+      "readmePath": "3518-smallest-palindromic-rearrangement-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3518-smallest-palindromic-rearrangement-ii.java",
+          "path": "3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
+          "sha": "689815d09ebe6deb8bacaf7c268be93b38487124",
+          "lastSyncedAt": "2026-12-17T11:12:52.957Z"
         }
       ]
     },
