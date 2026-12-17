@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:46:55.851Z",
+  "updatedAt": "2026-12-17T10:47:07.002Z",
   "problems": [
     {
       "frontendId": "5",
@@ -424,6 +424,26 @@
           "path": "1160-find-words-that-can-be-formed-by-characters/1160-find-words-that-can-be-formed-by-characters.java",
           "sha": "02a60819e0dd3c0aa564cafc5f3143ecc3adfb85",
           "lastSyncedAt": "2026-12-17T10:34:44.166Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1190",
+      "title": "Reverse Substrings Between Each Pair of Parentheses",
+      "slug": "reverse-substrings-between-each-pair-of-parentheses",
+      "problemName": "1190-reverse-substrings-between-each-pair-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/",
+      "folderPath": "1190-reverse-substrings-between-each-pair-of-parentheses/",
+      "readmePath": "1190-reverse-substrings-between-each-pair-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1190-reverse-substrings-between-each-pair-of-parentheses.js",
+          "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.js",
+          "sha": "de796d153d260612e96ee9009cc26a1b9f3d2ab3",
+          "lastSyncedAt": "2026-12-17T10:47:07.002Z"
         }
       ]
     },
