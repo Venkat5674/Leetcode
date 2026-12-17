@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T11:43:34.927Z",
+  "updatedAt": "2026-12-17T11:43:48.039Z",
   "problems": [
     {
       "frontendId": "4",
@@ -164,6 +164,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
           "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
           "lastSyncedAt": "2026-12-17T10:39:26.936Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3653",
+      "title": "XOR After Range Multiplication Queries I",
+      "slug": "xor-after-range-multiplication-queries-i",
+      "problemName": "3653-xor-after-range-multiplication-queries-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-after-range-multiplication-queries-i/",
+      "folderPath": "3653-xor-after-range-multiplication-queries-i/",
+      "readmePath": "3653-xor-after-range-multiplication-queries-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3653-xor-after-range-multiplication-queries-i.java",
+          "path": "3653-xor-after-range-multiplication-queries-i/3653-xor-after-range-multiplication-queries-i.java",
+          "sha": "a464fe465f842079d5520f8967a557f16a6695c4",
+          "lastSyncedAt": "2026-12-17T11:43:48.039Z"
         }
       ]
     },
