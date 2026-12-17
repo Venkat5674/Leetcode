@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T06:01:26.228Z",
+  "updatedAt": "2026-12-17T06:01:35.458Z",
   "problems": [
     {
       "frontendId": "34",
@@ -864,6 +864,26 @@
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "c4fd36f8f722d04077b5892333949d81e0ae89a2",
           "lastSyncedAt": "2026-12-16T03:07:30.116Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
+          "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
+          "sha": "618f98490db55a934ad0f053d8a394fc0c87696f",
+          "lastSyncedAt": "2026-12-17T06:01:35.458Z"
         }
       ]
     },
