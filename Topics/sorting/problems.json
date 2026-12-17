@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T09:58:47.346Z",
+  "updatedAt": "2026-12-17T10:00:27.212Z",
   "problems": [
     {
       "frontendId": "435",
@@ -103,7 +103,7 @@
           "filename": "1202-smallest-string-with-swaps.java",
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
-          "lastSyncedAt": "2026-12-16T03:09:01.064Z"
+          "lastSyncedAt": "2026-12-17T10:00:27.212Z"
         }
       ]
     },
