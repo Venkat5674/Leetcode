@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:36:11.811Z",
+  "updatedAt": "2026-12-17T11:36:56.813Z",
   "problems": [
     {
       "frontendId": "67",
@@ -204,6 +204,26 @@
           "path": "2390-removing-stars-from-a-string/2390-removing-stars-from-a-string.js",
           "sha": "6524b73c98a80024355243839640438054ba5a4e",
           "lastSyncedAt": "2026-12-17T10:37:27.043Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2553",
+      "title": "Separate the Digits in an Array",
+      "slug": "separate-the-digits-in-an-array",
+      "problemName": "2553-separate-the-digits-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/separate-the-digits-in-an-array/",
+      "folderPath": "2553-separate-the-digits-in-an-array/",
+      "readmePath": "2553-separate-the-digits-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2553-separate-the-digits-in-an-array.java",
+          "path": "2553-separate-the-digits-in-an-array/2553-separate-the-digits-in-an-array.java",
+          "sha": "2fa8d9528ceb0e03d867d8168d1b1a9adc765629",
+          "lastSyncedAt": "2026-12-17T11:36:56.813Z"
         }
       ]
     },
