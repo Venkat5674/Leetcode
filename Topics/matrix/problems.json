@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:45:02.335Z",
+  "updatedAt": "2026-12-17T11:46:26.444Z",
   "problems": [
     {
       "frontendId": "37",
@@ -404,6 +404,26 @@
           "path": "3418-maximum-amount-of-money-robot-can-earn/3418-maximum-amount-of-money-robot-can-earn.java",
           "sha": "7096358bb387d5a099ea8d0f9c14a6f6916f37d4",
           "lastSyncedAt": "2026-12-17T11:45:02.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3546",
+      "title": "Equal Sum Grid Partition I",
+      "slug": "equal-sum-grid-partition-i",
+      "problemName": "3546-equal-sum-grid-partition-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/equal-sum-grid-partition-i/",
+      "folderPath": "3546-equal-sum-grid-partition-i/",
+      "readmePath": "3546-equal-sum-grid-partition-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3546-equal-sum-grid-partition-i.java",
+          "path": "3546-equal-sum-grid-partition-i/3546-equal-sum-grid-partition-i.java",
+          "sha": "81f06dbc37292a00770b36aea28f438a86a287cf",
+          "lastSyncedAt": "2026-12-17T11:46:26.444Z"
         }
       ]
     },
