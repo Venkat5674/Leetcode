@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:05:26.485Z",
+  "updatedAt": "2026-12-17T11:05:51.349Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2724,6 +2724,26 @@
           "path": "3693-climbing-stairs-ii/3693-climbing-stairs-ii.java",
           "sha": "570214e8855d616556b058e89eced81f547dedfd",
           "lastSyncedAt": "2026-12-17T10:26:56.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3702",
+      "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+      "problemName": "3702-longest-subsequence-with-non-zero-bitwise-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/",
+      "folderPath": "3702-longest-subsequence-with-non-zero-bitwise-xor/",
+      "readmePath": "3702-longest-subsequence-with-non-zero-bitwise-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "path": "3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.java",
+          "sha": "12ecc5183c7f72b115edcdde1bedde5f763e82d5",
+          "lastSyncedAt": "2026-12-17T11:05:51.349Z"
         }
       ]
     },
