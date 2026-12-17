@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T10:25:59.886Z",
+  "updatedAt": "2026-12-17T10:27:03.861Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -43,7 +43,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.java",
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
           "sha": "d1c7b92f3a827e16a4012c6b0c599f0a70ae88ad",
-          "lastSyncedAt": "2026-12-17T10:06:56.332Z"
+          "lastSyncedAt": "2026-12-17T10:27:03.861Z"
         }
       ]
     },
