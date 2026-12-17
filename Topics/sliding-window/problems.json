@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T10:39:26.936Z",
+  "updatedAt": "2026-12-17T10:44:41.477Z",
   "problems": [
     {
       "frontendId": "76",
@@ -104,6 +104,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "dfce6eeafa06354e3069439dbe64cd99feef531a",
           "lastSyncedAt": "2026-12-17T10:27:25.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2090",
+      "title": "K Radius Subarray Averages",
+      "slug": "k-radius-subarray-averages",
+      "problemName": "2090-k-radius-subarray-averages",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-radius-subarray-averages/",
+      "folderPath": "2090-k-radius-subarray-averages/",
+      "readmePath": "2090-k-radius-subarray-averages/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2090-k-radius-subarray-averages.js",
+          "path": "2090-k-radius-subarray-averages/2090-k-radius-subarray-averages.js",
+          "sha": "a8111e27a08a06380794c58bc4bde84172def2e8",
+          "lastSyncedAt": "2026-12-17T10:44:41.477Z"
         }
       ]
     },
