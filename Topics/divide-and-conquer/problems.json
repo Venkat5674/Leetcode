@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T11:59:58.218Z",
+  "updatedAt": "2026-12-17T12:01:11.956Z",
   "problems": [
     {
       "frontendId": "4",
@@ -224,6 +224,26 @@
           "path": "3655-xor-after-range-multiplication-queries-ii/3655-xor-after-range-multiplication-queries-ii.java",
           "sha": "5ea82bacbddbf0b2b08d840d090c6afec4ee1051",
           "lastSyncedAt": "2026-12-17T11:43:34.927Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3721",
+      "title": "Longest Balanced Subarray II",
+      "slug": "longest-balanced-subarray-ii",
+      "problemName": "3721-longest-balanced-subarray-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-ii/",
+      "folderPath": "3721-longest-balanced-subarray-ii/",
+      "readmePath": "3721-longest-balanced-subarray-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3721-longest-balanced-subarray-ii.java",
+          "path": "3721-longest-balanced-subarray-ii/3721-longest-balanced-subarray-ii.java",
+          "sha": "0ddcfd964fa20edbb905f4fc55fdb362d6f443c2",
+          "lastSyncedAt": "2026-12-17T12:01:11.956Z"
         }
       ]
     },
