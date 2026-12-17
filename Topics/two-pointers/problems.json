@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:21:10.515Z",
+  "updatedAt": "2026-12-17T11:23:26.935Z",
   "problems": [
     {
       "frontendId": "5",
@@ -864,6 +864,26 @@
           "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.java",
           "sha": "99186c6b0fe2fc87ae35cfed31da1ac25ae20eb4",
           "lastSyncedAt": "2026-12-17T11:09:16.789Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3534",
+      "title": "Path Existence Queries in a Graph II",
+      "slug": "path-existence-queries-in-a-graph-ii",
+      "problemName": "3534-path-existence-queries-in-a-graph-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-ii/",
+      "folderPath": "3534-path-existence-queries-in-a-graph-ii/",
+      "readmePath": "3534-path-existence-queries-in-a-graph-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3534-path-existence-queries-in-a-graph-ii.java",
+          "path": "3534-path-existence-queries-in-a-graph-ii/3534-path-existence-queries-in-a-graph-ii.java",
+          "sha": "542dce5f941406c7707fc436c225ff84650a3323",
+          "lastSyncedAt": "2026-12-17T11:23:26.935Z"
         }
       ]
     },
