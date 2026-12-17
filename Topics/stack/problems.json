@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T11:48:38.375Z",
+  "updatedAt": "2026-12-17T11:49:58.857Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "0143-reorder-list/0143-reorder-list.java",
           "sha": "f929c0f6745c82180c1a6b9d61556fcafd82b42e",
           "lastSyncedAt": "2026-12-17T11:14:12.316Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "144",
+      "title": "Binary Tree Preorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "problemName": "0144-binary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+      "folderPath": "0144-binary-tree-preorder-traversal/",
+      "readmePath": "0144-binary-tree-preorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0144-binary-tree-preorder-traversal.java",
+          "path": "0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.java",
+          "sha": "41ab0ed69f35fb987a557f59ee1da377b7cfc023",
+          "lastSyncedAt": "2026-12-17T11:49:58.857Z"
         }
       ]
     },
