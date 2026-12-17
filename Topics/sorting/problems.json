@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:26:20.897Z",
+  "updatedAt": "2026-12-17T11:27:59.250Z",
   "problems": [
     {
       "frontendId": "15",
@@ -704,6 +704,26 @@
           "path": "1520-maximum-number-of-non-overlapping-substrings/1520-maximum-number-of-non-overlapping-substrings.js",
           "sha": "97c0810171f123fdbe7575ffb3d22f8ad93154b4",
           "lastSyncedAt": "2026-12-17T10:50:07.533Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1833",
+      "title": "Maximum Ice Cream Bars",
+      "slug": "maximum-ice-cream-bars",
+      "problemName": "1833-maximum-ice-cream-bars",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-ice-cream-bars/",
+      "folderPath": "1833-maximum-ice-cream-bars/",
+      "readmePath": "1833-maximum-ice-cream-bars/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1833-maximum-ice-cream-bars.java",
+          "path": "1833-maximum-ice-cream-bars/1833-maximum-ice-cream-bars.java",
+          "sha": "b2a68057f93bc2cc995dcdebe9344d5904f55e1f",
+          "lastSyncedAt": "2026-12-17T11:27:59.250Z"
         }
       ]
     },
