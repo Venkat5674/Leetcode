@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:40:22.732Z",
+  "updatedAt": "2026-12-17T10:41:02.084Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.js",
           "sha": "4b4b424c44e1b59a68613bc47e36c670026d32bb",
           "lastSyncedAt": "2026-12-17T10:39:00.710Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "301",
+      "title": "Remove Invalid Parentheses",
+      "slug": "remove-invalid-parentheses",
+      "problemName": "0301-remove-invalid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-invalid-parentheses/",
+      "folderPath": "0301-remove-invalid-parentheses/",
+      "readmePath": "0301-remove-invalid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0301-remove-invalid-parentheses.js",
+          "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
+          "sha": "633ca2dc6b0e8429b24f296ef223eec370bc7212",
+          "lastSyncedAt": "2026-12-17T10:41:02.084Z"
         }
       ]
     },
