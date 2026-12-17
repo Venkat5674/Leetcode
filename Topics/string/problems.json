@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:40:59.142Z",
+  "updatedAt": "2026-12-17T11:42:20.815Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1824,6 +1824,26 @@
           "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
           "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
           "lastSyncedAt": "2026-12-17T10:35:44.850Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2515",
+      "title": "Shortest Distance to Target String in a Circular Array",
+      "slug": "shortest-distance-to-target-string-in-a-circular-array",
+      "problemName": "2515-shortest-distance-to-target-string-in-a-circular-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/",
+      "folderPath": "2515-shortest-distance-to-target-string-in-a-circular-array/",
+      "readmePath": "2515-shortest-distance-to-target-string-in-a-circular-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2515-shortest-distance-to-target-string-in-a-circular-array.java",
+          "path": "2515-shortest-distance-to-target-string-in-a-circular-array/2515-shortest-distance-to-target-string-in-a-circular-array.java",
+          "sha": "78fd9e2dbeb6a3007c002103577adc34c02bf1aa",
+          "lastSyncedAt": "2026-12-17T11:42:20.815Z"
         }
       ]
     },
