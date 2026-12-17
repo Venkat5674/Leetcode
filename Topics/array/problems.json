@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:26:11.625Z",
+  "updatedAt": "2026-12-17T11:26:20.897Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2184,6 +2184,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.js",
           "sha": "1f0bc6c5844af472eb0d92c8d77eb2c0382c3deb",
           "lastSyncedAt": "2026-12-17T10:47:39.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1846",
+      "title": "Maximum Element After Decreasing and Rearranging",
+      "slug": "maximum-element-after-decreasing-and-rearranging",
+      "problemName": "1846-maximum-element-after-decreasing-and-rearranging",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/",
+      "folderPath": "1846-maximum-element-after-decreasing-and-rearranging/",
+      "readmePath": "1846-maximum-element-after-decreasing-and-rearranging/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1846-maximum-element-after-decreasing-and-rearranging.java",
+          "path": "1846-maximum-element-after-decreasing-and-rearranging/1846-maximum-element-after-decreasing-and-rearranging.java",
+          "sha": "9d7f85a20d6a4607c05c556a3a8fb01a2ecb362e",
+          "lastSyncedAt": "2026-12-17T11:26:20.897Z"
         }
       ]
     },
