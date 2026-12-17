@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:32:26.043Z",
+  "updatedAt": "2026-12-17T11:34:31.666Z",
   "problems": [
     {
       "frontendId": "4",
@@ -444,6 +444,26 @@
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.java",
           "sha": "0552236dea990a58d7224781743872ceb517cedc",
           "lastSyncedAt": "2026-12-17T10:38:42.860Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2540",
+      "title": "Minimum Common Value",
+      "slug": "minimum-common-value",
+      "problemName": "2540-minimum-common-value",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-common-value/",
+      "folderPath": "2540-minimum-common-value/",
+      "readmePath": "2540-minimum-common-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2540-minimum-common-value.java",
+          "path": "2540-minimum-common-value/2540-minimum-common-value.java",
+          "sha": "3678518fc2e650b18c7841bdfebc4127ce35d7f9",
+          "lastSyncedAt": "2026-12-17T11:34:31.666Z"
         }
       ]
     },
