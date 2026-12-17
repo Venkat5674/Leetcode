@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:36:37.554Z",
+  "updatedAt": "2026-12-17T10:36:43.718Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.java",
           "sha": "dde951626aa44f15d84f79ccfa32c43d19cb17fc",
           "lastSyncedAt": "2026-12-17T10:36:37.554Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "925",
+      "title": "Long Pressed Name",
+      "slug": "long-pressed-name",
+      "problemName": "0925-long-pressed-name",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/long-pressed-name/",
+      "folderPath": "0925-long-pressed-name/",
+      "readmePath": "0925-long-pressed-name/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0925-long-pressed-name.java",
+          "path": "0925-long-pressed-name/0925-long-pressed-name.java",
+          "sha": "cb01bbee9f097681d3de3d9dbdb4008af806e1fb",
+          "lastSyncedAt": "2026-12-17T10:36:43.718Z"
         }
       ]
     },
