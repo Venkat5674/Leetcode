@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:28:52.911Z",
+  "updatedAt": "2026-12-17T11:29:23.696Z",
   "problems": [
     {
       "frontendId": "3",
@@ -2164,6 +2164,26 @@
           "path": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.java",
           "sha": "733122e0cabdafd33fd3fcf7a2e97f56e9bf8339",
           "lastSyncedAt": "2026-12-17T11:24:06.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3838",
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "problemName": "3838-weighted-word-mapping",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/weighted-word-mapping/",
+      "folderPath": "3838-weighted-word-mapping/",
+      "readmePath": "3838-weighted-word-mapping/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3838-weighted-word-mapping.java",
+          "path": "3838-weighted-word-mapping/3838-weighted-word-mapping.java",
+          "sha": "793d8d4548ef649d6d5d2fbddd7cc9b7397db4f4",
+          "lastSyncedAt": "2026-12-17T11:29:23.696Z"
         }
       ]
     },
