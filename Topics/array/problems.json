@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:30:34.795Z",
+  "updatedAt": "2026-12-17T11:30:49.856Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2584,6 +2584,26 @@
           "path": "2190-most-frequent-number-following-key-in-an-array/2190-most-frequent-number-following-key-in-an-array.js",
           "sha": "a0f454ebcb4011347dda24ebba81db8c22b5121a",
           "lastSyncedAt": "2026-12-17T10:34:00.247Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2196",
+      "title": "Create Binary Tree From Descriptions",
+      "slug": "create-binary-tree-from-descriptions",
+      "problemName": "2196-create-binary-tree-from-descriptions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/create-binary-tree-from-descriptions/",
+      "folderPath": "2196-create-binary-tree-from-descriptions/",
+      "readmePath": "2196-create-binary-tree-from-descriptions/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2196-create-binary-tree-from-descriptions.java",
+          "path": "2196-create-binary-tree-from-descriptions/2196-create-binary-tree-from-descriptions.java",
+          "sha": "1f275ba979999fd2a21a8c6256eb283ab31388b0",
+          "lastSyncedAt": "2026-12-17T11:30:49.856Z"
         }
       ]
     },
