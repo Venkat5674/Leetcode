@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:21:51.386Z",
+  "updatedAt": "2026-12-17T11:22:37.791Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1524,6 +1524,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.java",
           "sha": "c6543a4b3f7b30390760f6ae54963cffce122a55",
           "lastSyncedAt": "2026-12-17T10:25:59.886Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2269",
+      "title": "Find the K-Beauty of a Number",
+      "slug": "find-the-k-beauty-of-a-number",
+      "problemName": "2269-find-the-k-beauty-of-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-k-beauty-of-a-number/",
+      "folderPath": "2269-find-the-k-beauty-of-a-number/",
+      "readmePath": "2269-find-the-k-beauty-of-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2269-find-the-k-beauty-of-a-number.java",
+          "path": "2269-find-the-k-beauty-of-a-number/2269-find-the-k-beauty-of-a-number.java",
+          "sha": "a604e30e75131c8fc8aeb43f4e5fb2180a92bf7f",
+          "lastSyncedAt": "2026-12-17T11:22:37.791Z"
         }
       ]
     },
