@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T10:02:53.822Z",
+  "updatedAt": "2026-12-17T10:03:08.812Z",
   "problems": [
     {
       "frontendId": "76",
@@ -143,7 +143,7 @@
           "filename": "3206-alternating-groups-i.java",
           "path": "3206-alternating-groups-i/3206-alternating-groups-i.java",
           "sha": "4f935f9a7cdb8588417bcb5684ee2dbd77c28901",
-          "lastSyncedAt": "2026-12-16T03:11:22.177Z"
+          "lastSyncedAt": "2026-12-17T10:03:08.812Z"
         }
       ]
     },
