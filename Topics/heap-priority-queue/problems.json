@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-17T11:24:48.977Z",
+  "updatedAt": "2026-12-17T11:25:23.819Z",
   "problems": [
     {
       "frontendId": "215",
@@ -204,6 +204,26 @@
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.java",
           "sha": "0552236dea990a58d7224781743872ceb517cedc",
           "lastSyncedAt": "2026-12-17T10:38:42.860Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3286",
+      "title": "Find a Safe Walk Through a Grid",
+      "slug": "find-a-safe-walk-through-a-grid",
+      "problemName": "3286-find-a-safe-walk-through-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-a-safe-walk-through-a-grid/",
+      "folderPath": "3286-find-a-safe-walk-through-a-grid/",
+      "readmePath": "3286-find-a-safe-walk-through-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3286-find-a-safe-walk-through-a-grid.java",
+          "path": "3286-find-a-safe-walk-through-a-grid/3286-find-a-safe-walk-through-a-grid.java",
+          "sha": "d0e18d886b8412d255289e6b90d6d40c82376eb9",
+          "lastSyncedAt": "2026-12-17T11:25:23.819Z"
         }
       ]
     },
