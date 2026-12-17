@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:00:47.369Z",
+  "updatedAt": "2026-12-17T11:01:13.870Z",
   "problems": [
     {
       "frontendId": "209",
@@ -64,6 +64,26 @@
           "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.js",
           "sha": "df386eddd34d3b96dee255dfa42db842c3bef5ef",
           "lastSyncedAt": "2026-12-17T10:50:33.825Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "problemName": "1248-count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "folderPath": "1248-count-number-of-nice-subarrays/",
+      "readmePath": "1248-count-number-of-nice-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1248-count-number-of-nice-subarrays.java",
+          "path": "1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
+          "sha": "61f5968c4b9cd48b523d3fef6dd0187fdf27d1db",
+          "lastSyncedAt": "2026-12-17T11:01:13.870Z"
         }
       ]
     },
