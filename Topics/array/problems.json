@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:37:46.655Z",
+  "updatedAt": "2026-12-17T11:37:57.116Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2424,6 +2424,26 @@
           "path": "1846-maximum-element-after-decreasing-and-rearranging/1846-maximum-element-after-decreasing-and-rearranging.java",
           "sha": "9d7f85a20d6a4607c05c556a3a8fb01a2ecb362e",
           "lastSyncedAt": "2026-12-17T11:26:20.897Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1861",
+      "title": "Rotating the Box",
+      "slug": "rotating-the-box",
+      "problemName": "1861-rotating-the-box",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotating-the-box/",
+      "folderPath": "1861-rotating-the-box/",
+      "readmePath": "1861-rotating-the-box/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1861-rotating-the-box.java",
+          "path": "1861-rotating-the-box/1861-rotating-the-box.java",
+          "sha": "472a1621d89a7c86a95aa76e45d3c17ab4adece9",
+          "lastSyncedAt": "2026-12-17T11:37:57.116Z"
         }
       ]
     },
