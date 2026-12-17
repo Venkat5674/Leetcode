@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:32:26.043Z",
+  "updatedAt": "2026-12-17T11:32:42.203Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3204,6 +3204,26 @@
           "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.java",
           "sha": "f323f743db74253b1bca7558ed39b8446e0b35f2",
           "lastSyncedAt": "2026-12-17T11:03:31.660Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3093",
+      "title": "Longest Common Suffix Queries",
+      "slug": "longest-common-suffix-queries",
+      "problemName": "3093-longest-common-suffix-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-suffix-queries/",
+      "folderPath": "3093-longest-common-suffix-queries/",
+      "readmePath": "3093-longest-common-suffix-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3093-longest-common-suffix-queries.java",
+          "path": "3093-longest-common-suffix-queries/3093-longest-common-suffix-queries.java",
+          "sha": "aad670827b258da512e16f435444f7410a2329a5",
+          "lastSyncedAt": "2026-12-17T11:32:42.203Z"
         }
       ]
     },
