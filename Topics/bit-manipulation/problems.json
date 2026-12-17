@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T11:57:35.335Z",
+  "updatedAt": "2026-12-17T11:58:04.096Z",
   "problems": [
     {
       "frontendId": "67",
@@ -164,6 +164,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.js",
           "sha": "9026271cbcc44f3b35fe50957bd15e62a2687c8f",
           "lastSyncedAt": "2026-12-17T10:44:27.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "868",
+      "title": "Binary Gap",
+      "slug": "binary-gap",
+      "problemName": "0868-binary-gap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-gap/",
+      "folderPath": "0868-binary-gap/",
+      "readmePath": "0868-binary-gap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0868-binary-gap.java",
+          "path": "0868-binary-gap/0868-binary-gap.java",
+          "sha": "f097a4dcbabc67cc52c9dd83e7e86e94c230804e",
+          "lastSyncedAt": "2026-12-17T11:58:04.096Z"
         }
       ]
     },
