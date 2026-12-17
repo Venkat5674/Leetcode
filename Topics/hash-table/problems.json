@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:20:24.243Z",
+  "updatedAt": "2026-12-17T11:21:25.172Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0202-happy-number/0202-happy-number.java",
           "sha": "f5dab00114b5cb9e6721e876228c17ef91f97b98",
           "lastSyncedAt": "2026-12-17T11:14:24.755Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "0205-isomorphic-strings/",
+      "readmePath": "0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0205-isomorphic-strings.js",
+          "path": "0205-isomorphic-strings/0205-isomorphic-strings.js",
+          "sha": "dd98082fbfd0cf951c4ac695f2c359047f7bbd04",
+          "lastSyncedAt": "2026-12-17T11:21:25.172Z"
         }
       ]
     },
