@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T09:58:21.580Z",
+  "updatedAt": "2026-12-17T09:59:35.144Z",
   "problems": [
     {
       "frontendId": "5",
@@ -103,7 +103,7 @@
           "filename": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "28c20db802263155958ec4ab651a601a051e7cb7",
-          "lastSyncedAt": "2026-12-17T06:04:12.718Z"
+          "lastSyncedAt": "2026-12-17T09:59:35.144Z"
         }
       ]
     },
