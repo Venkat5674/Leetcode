@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:01:38.575Z",
+  "updatedAt": "2026-12-17T11:02:43.726Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1524,6 +1524,26 @@
           "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
           "sha": "97b4362c4d21204f76030a3ac7e043223b2f6182",
           "lastSyncedAt": "2026-12-17T10:18:40.405Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4030",
+      "title": "Check ASCII Palindromic",
+      "slug": "check-ascii-palindromic",
+      "problemName": "4030-check-ascii-palindromic",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-ascii-palindromic/",
+      "folderPath": "4030-check-ascii-palindromic/",
+      "readmePath": "4030-check-ascii-palindromic/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4030-check-ascii-palindromic.java",
+          "path": "4030-check-ascii-palindromic/4030-check-ascii-palindromic.java",
+          "sha": "664a1f31db17d01a315e2a9ac1a08fb3237de178",
+          "lastSyncedAt": "2026-12-17T11:02:43.726Z"
         }
       ]
     }
