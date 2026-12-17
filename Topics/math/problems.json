@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:32:57.426Z",
+  "updatedAt": "2026-12-17T10:36:00.367Z",
   "problems": [
     {
       "frontendId": "7",
@@ -124,6 +124,26 @@
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "ee42d3e8ab4f69cd8b299ad37f1d72b5b6f6ad5e",
           "lastSyncedAt": "2026-12-17T10:20:47.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "1512-number-of-good-pairs/",
+      "readmePath": "1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1512-number-of-good-pairs.js",
+          "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.js",
+          "sha": "a771d97f87f4f305134a1c898487dd0aa3d3098a",
+          "lastSyncedAt": "2026-12-17T10:36:00.367Z"
         }
       ]
     },
