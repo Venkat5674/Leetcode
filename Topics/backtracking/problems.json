@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T10:28:52.408Z",
+  "updatedAt": "2026-12-17T10:41:02.084Z",
   "problems": [
     {
       "frontendId": "37",
@@ -64,6 +64,26 @@
           "path": "0078-subsets/0078-subsets.java",
           "sha": "075941b985fb3612e0650aaa538492c6df8e172b",
           "lastSyncedAt": "2026-12-17T10:17:26.802Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "301",
+      "title": "Remove Invalid Parentheses",
+      "slug": "remove-invalid-parentheses",
+      "problemName": "0301-remove-invalid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-invalid-parentheses/",
+      "folderPath": "0301-remove-invalid-parentheses/",
+      "readmePath": "0301-remove-invalid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0301-remove-invalid-parentheses.js",
+          "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
+          "sha": "633ca2dc6b0e8429b24f296ef223eec370bc7212",
+          "lastSyncedAt": "2026-12-17T10:41:02.084Z"
         }
       ]
     }
