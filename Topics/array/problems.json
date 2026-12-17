@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:36:56.813Z",
+  "updatedAt": "2026-12-17T11:37:06.436Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3184,6 +3184,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
           "sha": "49ed3f7c06aa262dabe80d53d3cb14437c84ade3",
           "lastSyncedAt": "2026-12-17T10:28:00.387Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2770",
+      "title": "Maximum Number of Jumps to Reach the Last Index",
+      "slug": "maximum-number-of-jumps-to-reach-the-last-index",
+      "problemName": "2770-maximum-number-of-jumps-to-reach-the-last-index",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/",
+      "folderPath": "2770-maximum-number-of-jumps-to-reach-the-last-index/",
+      "readmePath": "2770-maximum-number-of-jumps-to-reach-the-last-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2770-maximum-number-of-jumps-to-reach-the-last-index.java",
+          "path": "2770-maximum-number-of-jumps-to-reach-the-last-index/2770-maximum-number-of-jumps-to-reach-the-last-index.java",
+          "sha": "e471050278437aae9445604e433714602805de88",
+          "lastSyncedAt": "2026-12-17T11:37:06.436Z"
         }
       ]
     },
