@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:08:43.835Z",
+  "updatedAt": "2026-12-17T10:17:35.800Z",
   "problems": [
     {
       "frontendId": "37",
@@ -83,7 +83,7 @@
           "filename": "0560-subarray-sum-equals-k.java",
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "5f8236886d216282d88b8e88bdaccb3fed4d53c6",
-          "lastSyncedAt": "2026-12-17T09:57:59.333Z"
+          "lastSyncedAt": "2026-12-17T10:17:35.800Z"
         }
       ]
     },
