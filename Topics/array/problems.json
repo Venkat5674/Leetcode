@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:57:07.851Z",
+  "updatedAt": "2026-12-17T10:57:47.243Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.js",
           "sha": "c1b2ab7bcb2b2531aedc8a1e64ee12019767c603",
           "lastSyncedAt": "2026-12-17T10:46:20.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0350-intersection-of-two-arrays-ii.js",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
+          "sha": "9f30b1433d8d064e47ee3e67e8442f86bc4d1dc9",
+          "lastSyncedAt": "2026-12-17T10:57:47.243Z"
         }
       ]
     },
