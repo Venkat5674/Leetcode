@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:44:14.134Z",
+  "updatedAt": "2026-12-17T11:44:25.983Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.js",
           "sha": "2cb100fa68f70e82fbdc5d88bc06b1ab676a83a2",
           "lastSyncedAt": "2026-12-17T11:01:28.186Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "657",
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "problemName": "0657-robot-return-to-origin",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-return-to-origin/",
+      "folderPath": "0657-robot-return-to-origin/",
+      "readmePath": "0657-robot-return-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0657-robot-return-to-origin.java",
+          "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.java",
+          "sha": "9ad6a4eadb16f030f2bcb65419491ab52db211af",
+          "lastSyncedAt": "2026-12-17T11:44:25.983Z"
         }
       ]
     },
