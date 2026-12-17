@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T11:10:31.939Z",
+  "updatedAt": "2026-12-17T11:23:11.585Z",
   "problems": [
     {
       "frontendId": "101",
@@ -244,6 +244,26 @@
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
           "lastSyncedAt": "2026-12-17T10:17:48.224Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2685",
+      "title": "Count the Number of Complete Components",
+      "slug": "count-the-number-of-complete-components",
+      "problemName": "2685-count-the-number-of-complete-components",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-complete-components/",
+      "folderPath": "2685-count-the-number-of-complete-components/",
+      "readmePath": "2685-count-the-number-of-complete-components/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2685-count-the-number-of-complete-components.java",
+          "path": "2685-count-the-number-of-complete-components/2685-count-the-number-of-complete-components.java",
+          "sha": "6c12daf976109905d0a0956adbfc28c0cfdc4d54",
+          "lastSyncedAt": "2026-12-17T11:23:11.585Z"
         }
       ]
     },
