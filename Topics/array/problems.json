@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:37:16.335Z",
+  "updatedAt": "2026-12-17T11:37:28.627Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4104,6 +4104,26 @@
           "path": "3620-network-recovery-pathways/3620-network-recovery-pathways.java",
           "sha": "c5340f8b653045216159ea2d8dc6403413aaca40",
           "lastSyncedAt": "2026-12-17T11:24:48.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3629",
+      "title": "Minimum Jumps to Reach End via Prime Teleportation",
+      "slug": "minimum-jumps-to-reach-end-via-prime-teleportation",
+      "problemName": "3629-minimum-jumps-to-reach-end-via-prime-teleportation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/",
+      "folderPath": "3629-minimum-jumps-to-reach-end-via-prime-teleportation/",
+      "readmePath": "3629-minimum-jumps-to-reach-end-via-prime-teleportation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3629-minimum-jumps-to-reach-end-via-prime-teleportation.java",
+          "path": "3629-minimum-jumps-to-reach-end-via-prime-teleportation/3629-minimum-jumps-to-reach-end-via-prime-teleportation.java",
+          "sha": "1209e250b7340629da457485b246da02d6d10d91",
+          "lastSyncedAt": "2026-12-17T11:37:28.627Z"
         }
       ]
     },
