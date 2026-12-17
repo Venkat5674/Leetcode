@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:35:34.213Z",
+  "updatedAt": "2026-12-17T10:35:44.850Z",
   "problems": [
     {
       "frontendId": "1160",
@@ -104,6 +104,26 @@
           "path": "2190-most-frequent-number-following-key-in-an-array/2190-most-frequent-number-following-key-in-an-array.js",
           "sha": "a0f454ebcb4011347dda24ebba81db8c22b5121a",
           "lastSyncedAt": "2026-12-17T10:34:00.247Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2506",
+      "title": "Count Pairs Of Similar Strings",
+      "slug": "count-pairs-of-similar-strings",
+      "problemName": "2506-count-pairs-of-similar-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-of-similar-strings/",
+      "folderPath": "2506-count-pairs-of-similar-strings/",
+      "readmePath": "2506-count-pairs-of-similar-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2506-count-pairs-of-similar-strings.js",
+          "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
+          "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
+          "lastSyncedAt": "2026-12-17T10:35:44.850Z"
         }
       ]
     },
