@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:39:37.193Z",
+  "updatedAt": "2026-12-17T11:39:52.498Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2184,6 +2184,26 @@
           "path": "1534-count-good-triplets/1534-count-good-triplets.java",
           "sha": "c65d1b334c99b8842ec8757f3e653215152a5e40",
           "lastSyncedAt": "2026-12-17T10:29:59.435Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1559",
+      "title": "Detect Cycles in 2D Grid",
+      "slug": "detect-cycles-in-2d-grid",
+      "problemName": "1559-detect-cycles-in-2d-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/detect-cycles-in-2d-grid/",
+      "folderPath": "1559-detect-cycles-in-2d-grid/",
+      "readmePath": "1559-detect-cycles-in-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1559-detect-cycles-in-2d-grid.java",
+          "path": "1559-detect-cycles-in-2d-grid/1559-detect-cycles-in-2d-grid.java",
+          "sha": "96198d9350300fa8c2b85fdc348da367df576ea1",
+          "lastSyncedAt": "2026-12-17T11:39:52.498Z"
         }
       ]
     },
