@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:48:00.861Z",
+  "updatedAt": "2026-12-17T10:48:17.547Z",
   "problems": [
     {
       "frontendId": "7",
@@ -84,6 +84,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "7dcf9805a5d7ae76a163b98a132262abfda3e678",
           "lastSyncedAt": "2026-12-17T10:18:07.304Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "0367-valid-perfect-square/",
+      "readmePath": "0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0367-valid-perfect-square.js",
+          "path": "0367-valid-perfect-square/0367-valid-perfect-square.js",
+          "sha": "c65dd8c73ae0a8dfb3c37ccdcbcc3fce83d83fd7",
+          "lastSyncedAt": "2026-12-17T10:48:17.547Z"
         }
       ]
     },
