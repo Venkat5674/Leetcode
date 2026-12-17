@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:22:57.905Z",
+  "updatedAt": "2026-12-17T11:23:52.269Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1824,6 +1824,26 @@
           "path": "3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
           "sha": "689815d09ebe6deb8bacaf7c268be93b38487124",
           "lastSyncedAt": "2026-12-17T11:12:52.957Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3532",
+      "title": "Path Existence Queries in a Graph I",
+      "slug": "path-existence-queries-in-a-graph-i",
+      "problemName": "3532-path-existence-queries-in-a-graph-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-i/",
+      "folderPath": "3532-path-existence-queries-in-a-graph-i/",
+      "readmePath": "3532-path-existence-queries-in-a-graph-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3532-path-existence-queries-in-a-graph-i.java",
+          "path": "3532-path-existence-queries-in-a-graph-i/3532-path-existence-queries-in-a-graph-i.java",
+          "sha": "06b7217b3f32f4343ae758a4df10b62d5b01e9e4",
+          "lastSyncedAt": "2026-12-17T11:23:52.269Z"
         }
       ]
     },
