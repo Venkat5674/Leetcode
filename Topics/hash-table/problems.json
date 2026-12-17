@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:33:45.952Z",
+  "updatedAt": "2026-12-17T10:34:00.247Z",
   "problems": [
     {
       "frontendId": "37",
@@ -184,6 +184,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "dfce6eeafa06354e3069439dbe64cd99feef531a",
           "lastSyncedAt": "2026-12-17T10:27:25.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2190",
+      "title": "Most Frequent Number Following Key In an Array",
+      "slug": "most-frequent-number-following-key-in-an-array",
+      "problemName": "2190-most-frequent-number-following-key-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/",
+      "folderPath": "2190-most-frequent-number-following-key-in-an-array/",
+      "readmePath": "2190-most-frequent-number-following-key-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2190-most-frequent-number-following-key-in-an-array.js",
+          "path": "2190-most-frequent-number-following-key-in-an-array/2190-most-frequent-number-following-key-in-an-array.js",
+          "sha": "a0f454ebcb4011347dda24ebba81db8c22b5121a",
+          "lastSyncedAt": "2026-12-17T10:34:00.247Z"
         }
       ]
     },
