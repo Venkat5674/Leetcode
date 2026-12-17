@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:43:23.897Z",
+  "updatedAt": "2026-12-17T11:43:34.927Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4564,6 +4564,26 @@
           "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
           "sha": "ca91ec30528d721352139558a6cfe556fadfcc20",
           "lastSyncedAt": "2026-12-17T10:32:23.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3655",
+      "title": "XOR After Range Multiplication Queries II",
+      "slug": "xor-after-range-multiplication-queries-ii",
+      "problemName": "3655-xor-after-range-multiplication-queries-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/",
+      "folderPath": "3655-xor-after-range-multiplication-queries-ii/",
+      "readmePath": "3655-xor-after-range-multiplication-queries-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3655-xor-after-range-multiplication-queries-ii.java",
+          "path": "3655-xor-after-range-multiplication-queries-ii/3655-xor-after-range-multiplication-queries-ii.java",
+          "sha": "5ea82bacbddbf0b2b08d840d090c6afec4ee1051",
+          "lastSyncedAt": "2026-12-17T11:43:34.927Z"
         }
       ]
     },
