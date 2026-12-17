@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:54:59.032Z",
+  "updatedAt": "2026-12-17T10:55:08.575Z",
   "problems": [
     {
       "frontendId": "3",
@@ -124,6 +124,26 @@
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "7df47a9a4cb6c91061165937222fc6a5f7c6dd2e",
           "lastSyncedAt": "2026-12-17T10:25:51.806Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "115",
+      "title": "Distinct Subsequences",
+      "slug": "distinct-subsequences",
+      "problemName": "0115-distinct-subsequences",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/",
+      "folderPath": "0115-distinct-subsequences/",
+      "readmePath": "0115-distinct-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0115-distinct-subsequences.java",
+          "path": "0115-distinct-subsequences/0115-distinct-subsequences.java",
+          "sha": "13e6f133fc2238296bd7f0bc5e2d42d0853640b7",
+          "lastSyncedAt": "2026-12-17T10:55:08.575Z"
         }
       ]
     },
