@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:32:02.587Z",
+  "updatedAt": "2026-12-17T11:32:14.345Z",
   "problems": [
     {
       "frontendId": "15",
@@ -784,6 +784,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "491ad1eb47d8bdba1794fcb35369890ddcf0b56d",
           "lastSyncedAt": "2026-12-17T10:29:48.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2126",
+      "title": "Destroying Asteroids",
+      "slug": "destroying-asteroids",
+      "problemName": "2126-destroying-asteroids",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/destroying-asteroids/",
+      "folderPath": "2126-destroying-asteroids/",
+      "readmePath": "2126-destroying-asteroids/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2126-destroying-asteroids.java",
+          "path": "2126-destroying-asteroids/2126-destroying-asteroids.java",
+          "sha": "3d5c6e07fd3774167007a84488d74ec75f442d22",
+          "lastSyncedAt": "2026-12-17T11:32:14.345Z"
         }
       ]
     },
