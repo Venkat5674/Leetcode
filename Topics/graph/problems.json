@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-17T12:06:24.957Z",
+  "updatedAt": "2026-12-17T12:07:52.586Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -284,6 +284,26 @@
           "path": "3620-network-recovery-pathways/3620-network-recovery-pathways.java",
           "sha": "c5340f8b653045216159ea2d8dc6403413aaca40",
           "lastSyncedAt": "2026-12-17T11:24:48.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3650",
+      "title": "Minimum Cost Path with Edge Reversals",
+      "slug": "minimum-cost-path-with-edge-reversals",
+      "problemName": "3650-minimum-cost-path-with-edge-reversals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/",
+      "folderPath": "3650-minimum-cost-path-with-edge-reversals/",
+      "readmePath": "3650-minimum-cost-path-with-edge-reversals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3650-minimum-cost-path-with-edge-reversals.java",
+          "path": "3650-minimum-cost-path-with-edge-reversals/3650-minimum-cost-path-with-edge-reversals.java",
+          "sha": "7daaeb9379d1640b64b20c93efb81b2d1f5d6a59",
+          "lastSyncedAt": "2026-12-17T12:07:52.586Z"
         }
       ]
     },
