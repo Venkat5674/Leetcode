@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:58:04.787Z",
+  "updatedAt": "2026-12-17T10:58:15.174Z",
   "problems": [
     {
       "frontendId": "3",
@@ -404,6 +404,26 @@
           "path": "0856-score-of-parentheses/0856-score-of-parentheses.js",
           "sha": "6ad7f150034b5aba15676266ece3043f65611683",
           "lastSyncedAt": "2026-12-17T10:42:47.034Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "859",
+      "title": "Buddy Strings",
+      "slug": "buddy-strings",
+      "problemName": "0859-buddy-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/buddy-strings/",
+      "folderPath": "0859-buddy-strings/",
+      "readmePath": "0859-buddy-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0859-buddy-strings.js",
+          "path": "0859-buddy-strings/0859-buddy-strings.js",
+          "sha": "21bd413eaa9ee2fb694c3c0318e74ab795adf15c",
+          "lastSyncedAt": "2026-12-17T10:58:15.174Z"
         }
       ]
     },
