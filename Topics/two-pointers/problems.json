@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:31:46.199Z",
+  "updatedAt": "2026-12-17T11:34:31.666Z",
   "problems": [
     {
       "frontendId": "5",
@@ -844,6 +844,26 @@
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.js",
           "sha": "0f32b404359c74bf6a7b129b5e9bb457b524d562",
           "lastSyncedAt": "2026-12-17T10:52:13.400Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2540",
+      "title": "Minimum Common Value",
+      "slug": "minimum-common-value",
+      "problemName": "2540-minimum-common-value",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-common-value/",
+      "folderPath": "2540-minimum-common-value/",
+      "readmePath": "2540-minimum-common-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2540-minimum-common-value.java",
+          "path": "2540-minimum-common-value/2540-minimum-common-value.java",
+          "sha": "3678518fc2e650b18c7841bdfebc4127ce35d7f9",
+          "lastSyncedAt": "2026-12-17T11:34:31.666Z"
         }
       ]
     },
