@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T10:50:33.825Z",
+  "updatedAt": "2026-12-17T10:50:48.461Z",
   "problems": [
     {
       "frontendId": "76",
@@ -84,6 +84,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
           "lastSyncedAt": "2026-12-17T10:20:40.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0904-fruit-into-baskets.js",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
+          "sha": "6bf000cf3992bdc9f2bd9873bd57cc4e92c4537d",
+          "lastSyncedAt": "2026-12-17T10:50:48.461Z"
         }
       ]
     },
