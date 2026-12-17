@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-17T10:30:28.802Z",
+  "updatedAt": "2026-12-17T10:55:26.585Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -24,6 +24,26 @@
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "bc679088d3f9d8b05d400ba3e5d890c34e4da26b",
           "lastSyncedAt": "2026-12-17T10:20:08.549Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1971",
+      "title": "Find if Path Exists in Graph",
+      "slug": "find-if-path-exists-in-graph",
+      "problemName": "1971-find-if-path-exists-in-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+      "folderPath": "1971-find-if-path-exists-in-graph/",
+      "readmePath": "1971-find-if-path-exists-in-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1971-find-if-path-exists-in-graph.java",
+          "path": "1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph.java",
+          "sha": "a84c84ee93860a5f7c5a0a477728b165937e5418",
+          "lastSyncedAt": "2026-12-17T10:55:26.585Z"
         }
       ]
     },
