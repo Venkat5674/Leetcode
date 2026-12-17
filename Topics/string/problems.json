@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:36:43.718Z",
+  "updatedAt": "2026-12-17T10:37:27.043Z",
   "problems": [
     {
       "frontendId": "5",
@@ -284,6 +284,26 @@
           "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.java",
           "sha": "a965b7206da6ffca2c9dc8c48189cea440da308b",
           "lastSyncedAt": "2026-12-17T10:28:11.591Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2390",
+      "title": "Removing Stars From a String",
+      "slug": "removing-stars-from-a-string",
+      "problemName": "2390-removing-stars-from-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/removing-stars-from-a-string/",
+      "folderPath": "2390-removing-stars-from-a-string/",
+      "readmePath": "2390-removing-stars-from-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2390-removing-stars-from-a-string.js",
+          "path": "2390-removing-stars-from-a-string/2390-removing-stars-from-a-string.js",
+          "sha": "6524b73c98a80024355243839640438054ba5a4e",
+          "lastSyncedAt": "2026-12-17T10:37:27.043Z"
         }
       ]
     },
