@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:39:22.900Z",
+  "updatedAt": "2026-12-17T11:39:37.193Z",
   "problems": [
     {
       "frontendId": "37",
@@ -164,6 +164,26 @@
           "path": "1301-number-of-paths-with-max-score/1301-number-of-paths-with-max-score.java",
           "sha": "3b27d2eea01e4a885fd47d9eb98d199c65316b61",
           "lastSyncedAt": "2026-12-17T11:25:10.682Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1391",
+      "title": "Check if There is a Valid Path in a Grid",
+      "slug": "check-if-there-is-a-valid-path-in-a-grid",
+      "problemName": "1391-check-if-there-is-a-valid-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid/",
+      "folderPath": "1391-check-if-there-is-a-valid-path-in-a-grid/",
+      "readmePath": "1391-check-if-there-is-a-valid-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1391-check-if-there-is-a-valid-path-in-a-grid.java",
+          "path": "1391-check-if-there-is-a-valid-path-in-a-grid/1391-check-if-there-is-a-valid-path-in-a-grid.java",
+          "sha": "02c807f7576dfac900a2c3b2749cb319b2157153",
+          "lastSyncedAt": "2026-12-17T11:39:37.193Z"
         }
       ]
     },
