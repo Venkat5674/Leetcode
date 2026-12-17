@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:31:46.199Z",
+  "updatedAt": "2026-12-17T11:32:02.587Z",
   "problems": [
     {
       "frontendId": "15",
@@ -784,6 +784,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "491ad1eb47d8bdba1794fcb35369890ddcf0b56d",
           "lastSyncedAt": "2026-12-17T10:29:48.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2144",
+      "title": "Minimum Cost of Buying Candies With Discount",
+      "slug": "minimum-cost-of-buying-candies-with-discount",
+      "problemName": "2144-minimum-cost-of-buying-candies-with-discount",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/",
+      "folderPath": "2144-minimum-cost-of-buying-candies-with-discount/",
+      "readmePath": "2144-minimum-cost-of-buying-candies-with-discount/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2144-minimum-cost-of-buying-candies-with-discount.java",
+          "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.java",
+          "sha": "d2f5772e32e824f34252749237404e8bbd4ef799",
+          "lastSyncedAt": "2026-12-17T11:32:02.587Z"
         }
       ]
     },
