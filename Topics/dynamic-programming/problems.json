@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:59:17.322Z",
+  "updatedAt": "2026-12-17T12:00:22.765Z",
   "problems": [
     {
       "frontendId": "5",
@@ -324,6 +324,26 @@
           "path": "0788-rotated-digits/0788-rotated-digits.java",
           "sha": "61efa9aa969fd07def27154043cb49686427b6d1",
           "lastSyncedAt": "2026-12-17T11:38:36.825Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "799",
+      "title": "Champagne Tower",
+      "slug": "champagne-tower",
+      "problemName": "0799-champagne-tower",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/champagne-tower/",
+      "folderPath": "0799-champagne-tower/",
+      "readmePath": "0799-champagne-tower/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0799-champagne-tower.java",
+          "path": "0799-champagne-tower/0799-champagne-tower.java",
+          "sha": "f73b8089fba0ae42e42e01b73b40d4799a919363",
+          "lastSyncedAt": "2026-12-17T12:00:22.765Z"
         }
       ]
     },
