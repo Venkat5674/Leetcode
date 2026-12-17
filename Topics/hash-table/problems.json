@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:58:23.582Z",
+  "updatedAt": "2026-12-17T10:58:33.448Z",
   "problems": [
     {
       "frontendId": "1",
@@ -604,6 +604,26 @@
           "path": "0961-n-repeated-element-in-size-2n-array/0961-n-repeated-element-in-size-2n-array.java",
           "sha": "7907cd9be51328510d6de837d3e12079da512f2c",
           "lastSyncedAt": "2026-12-17T10:34:56.627Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "1002-find-common-characters/",
+      "readmePath": "1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1002-find-common-characters.js",
+          "path": "1002-find-common-characters/1002-find-common-characters.js",
+          "sha": "c97f0efe1a4a8434503baa370a95d2429bb7a5d5",
+          "lastSyncedAt": "2026-12-17T10:58:33.448Z"
         }
       ]
     },
