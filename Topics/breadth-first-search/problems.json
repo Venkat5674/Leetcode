@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T11:25:40.480Z",
+  "updatedAt": "2026-12-17T11:34:47.797Z",
   "problems": [
     {
       "frontendId": "101",
@@ -204,6 +204,26 @@
           "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.java",
           "sha": "e76b8afb8b4014eb8c9805ff2d5aa03d86e716ba",
           "lastSyncedAt": "2026-12-17T10:27:37.150Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1345",
+      "title": "Jump Game IV",
+      "slug": "jump-game-iv",
+      "problemName": "1345-jump-game-iv",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-iv/",
+      "folderPath": "1345-jump-game-iv/",
+      "readmePath": "1345-jump-game-iv/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1345-jump-game-iv.java",
+          "path": "1345-jump-game-iv/1345-jump-game-iv.java",
+          "sha": "f91cb78535901f459e9298d5100e38743df9d72f",
+          "lastSyncedAt": "2026-12-17T11:34:47.797Z"
         }
       ]
     },
