@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:43:01.806Z",
+  "updatedAt": "2026-12-17T11:44:45.012Z",
   "problems": [
     {
       "frontendId": "15",
@@ -1284,6 +1284,26 @@
           "path": "3635-earliest-finish-time-for-land-and-water-rides-ii/3635-earliest-finish-time-for-land-and-water-rides-ii.java",
           "sha": "6095347a9907fe6bd9f3af6b6e3de8299e95291c",
           "lastSyncedAt": "2026-12-17T11:31:15.553Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3661",
+      "title": "Maximum Walls Destroyed by Robots",
+      "slug": "maximum-walls-destroyed-by-robots",
+      "problemName": "3661-maximum-walls-destroyed-by-robots",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-walls-destroyed-by-robots/",
+      "folderPath": "3661-maximum-walls-destroyed-by-robots/",
+      "readmePath": "3661-maximum-walls-destroyed-by-robots/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3661-maximum-walls-destroyed-by-robots.java",
+          "path": "3661-maximum-walls-destroyed-by-robots/3661-maximum-walls-destroyed-by-robots.java",
+          "sha": "2c350fee1eaff37e8856d6c27ebb8e4b5cf967d0",
+          "lastSyncedAt": "2026-12-17T11:44:45.012Z"
         }
       ]
     },
