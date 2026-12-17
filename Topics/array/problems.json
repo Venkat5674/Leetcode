@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:31:15.553Z",
+  "updatedAt": "2026-12-17T11:31:46.199Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3704,6 +3704,26 @@
           "path": "3620-network-recovery-pathways/3620-network-recovery-pathways.java",
           "sha": "c5340f8b653045216159ea2d8dc6403413aaca40",
           "lastSyncedAt": "2026-12-17T11:24:48.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3633",
+      "title": "Earliest Finish Time for Land and Water Rides I",
+      "slug": "earliest-finish-time-for-land-and-water-rides-i",
+      "problemName": "3633-earliest-finish-time-for-land-and-water-rides-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/",
+      "folderPath": "3633-earliest-finish-time-for-land-and-water-rides-i/",
+      "readmePath": "3633-earliest-finish-time-for-land-and-water-rides-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3633-earliest-finish-time-for-land-and-water-rides-i.java",
+          "path": "3633-earliest-finish-time-for-land-and-water-rides-i/3633-earliest-finish-time-for-land-and-water-rides-i.java",
+          "sha": "f14f500e5674c956fab285630ea07585f32bf885",
+          "lastSyncedAt": "2026-12-17T11:31:46.199Z"
         }
       ]
     },
