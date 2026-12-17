@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:00:26.787Z",
+  "updatedAt": "2026-12-17T11:01:28.186Z",
   "problems": [
     {
       "frontendId": "3",
@@ -284,6 +284,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.js",
           "sha": "1f5bb216eaf7887320f5a3d8789876c2bfd38d2a",
           "lastSyncedAt": "2026-12-17T10:42:02.189Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0412-fizz-buzz.js",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.js",
+          "sha": "2cb100fa68f70e82fbdc5d88bc06b1ab676a83a2",
+          "lastSyncedAt": "2026-12-17T11:01:28.186Z"
         }
       ]
     },
