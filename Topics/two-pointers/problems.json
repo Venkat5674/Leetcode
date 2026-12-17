@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:17:36.346Z",
+  "updatedAt": "2026-12-17T11:17:44.624Z",
   "problems": [
     {
       "frontendId": "5",
@@ -424,6 +424,26 @@
           "path": "0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "3fb0dbdd0e573277af34bf9ca4172294b7aa6cad",
           "lastSyncedAt": "2026-12-17T11:10:00.618Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "problemName": "0680-valid-palindrome-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "folderPath": "0680-valid-palindrome-ii/",
+      "readmePath": "0680-valid-palindrome-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0680-valid-palindrome-ii.java",
+          "path": "0680-valid-palindrome-ii/0680-valid-palindrome-ii.java",
+          "sha": "15ef16da1a04ef3dc6c3f8a4649923750380692c",
+          "lastSyncedAt": "2026-12-17T11:17:44.624Z"
         }
       ]
     },
