@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:51:08.678Z",
+  "updatedAt": "2026-12-17T10:52:27.740Z",
   "problems": [
     {
       "frontendId": "229",
@@ -204,6 +204,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.js",
           "sha": "a771d97f87f4f305134a1c898487dd0aa3d3098a",
           "lastSyncedAt": "2026-12-17T10:36:00.367Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1742",
+      "title": "Maximum Number of Balls in a Box",
+      "slug": "maximum-number-of-balls-in-a-box",
+      "problemName": "1742-maximum-number-of-balls-in-a-box",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-balls-in-a-box/",
+      "folderPath": "1742-maximum-number-of-balls-in-a-box/",
+      "readmePath": "1742-maximum-number-of-balls-in-a-box/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1742-maximum-number-of-balls-in-a-box.js",
+          "path": "1742-maximum-number-of-balls-in-a-box/1742-maximum-number-of-balls-in-a-box.js",
+          "sha": "37d73338e44b627833e86a658d398f8640b34969",
+          "lastSyncedAt": "2026-12-17T10:52:27.740Z"
         }
       ]
     },
