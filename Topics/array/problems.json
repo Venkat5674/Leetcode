@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:49:09.584Z",
+  "updatedAt": "2026-12-17T10:49:21.485Z",
   "problems": [
     {
       "frontendId": "1",
@@ -784,6 +784,26 @@
           "path": "0961-n-repeated-element-in-size-2n-array/0961-n-repeated-element-in-size-2n-array.java",
           "sha": "7907cd9be51328510d6de837d3e12079da512f2c",
           "lastSyncedAt": "2026-12-17T10:34:56.627Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1052",
+      "title": "Grumpy Bookstore Owner",
+      "slug": "grumpy-bookstore-owner",
+      "problemName": "1052-grumpy-bookstore-owner",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/grumpy-bookstore-owner/",
+      "folderPath": "1052-grumpy-bookstore-owner/",
+      "readmePath": "1052-grumpy-bookstore-owner/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1052-grumpy-bookstore-owner.js",
+          "path": "1052-grumpy-bookstore-owner/1052-grumpy-bookstore-owner.js",
+          "sha": "0a7ebf44eaa106134c92eeb51dc78c634b9200f0",
+          "lastSyncedAt": "2026-12-17T10:49:21.485Z"
         }
       ]
     },
