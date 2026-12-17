@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T11:43:48.039Z",
+  "updatedAt": "2026-12-17T11:59:58.218Z",
   "problems": [
     {
       "frontendId": "4",
@@ -64,6 +64,26 @@
           "path": "0148-sort-list/0148-sort-list.java",
           "sha": "cc864e9eef281e8636e4183bd1b5bc09d0fcdcf2",
           "lastSyncedAt": "2026-12-17T11:13:18.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "0190-reverse-bits/",
+      "readmePath": "0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0190-reverse-bits.java",
+          "path": "0190-reverse-bits/0190-reverse-bits.java",
+          "sha": "55f9ea8ed0d7797829b583a41cd7520281e2d177",
+          "lastSyncedAt": "2026-12-17T11:59:58.218Z"
         }
       ]
     },
