@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:35:45.815Z",
+  "updatedAt": "2026-12-17T11:36:31.438Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2224,6 +2224,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "a65c11f8cc4b5ec87b19b166264c26bacde93581",
           "lastSyncedAt": "2026-12-17T10:42:27.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1665",
+      "title": "Minimum Initial Energy to Finish Tasks",
+      "slug": "minimum-initial-energy-to-finish-tasks",
+      "problemName": "1665-minimum-initial-energy-to-finish-tasks",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/",
+      "folderPath": "1665-minimum-initial-energy-to-finish-tasks/",
+      "readmePath": "1665-minimum-initial-energy-to-finish-tasks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1665-minimum-initial-energy-to-finish-tasks.java",
+          "path": "1665-minimum-initial-energy-to-finish-tasks/1665-minimum-initial-energy-to-finish-tasks.java",
+          "sha": "5a383f47701a98a4ac9046896167f3b3daf1ba0b",
+          "lastSyncedAt": "2026-12-17T11:36:31.438Z"
         }
       ]
     },
