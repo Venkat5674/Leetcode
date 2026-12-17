@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:03:01.353Z",
+  "updatedAt": "2026-12-17T11:11:28.347Z",
   "problems": [
     {
       "frontendId": "33",
@@ -144,6 +144,26 @@
           "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
           "sha": "baa112e5316deac714befcee1fcbf9faa93fb9e6",
           "lastSyncedAt": "2026-12-17T10:24:54.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "problemName": "0713-subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+      "folderPath": "0713-subarray-product-less-than-k/",
+      "readmePath": "0713-subarray-product-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0713-subarray-product-less-than-k.java",
+          "path": "0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.java",
+          "sha": "414b611db23498b6b0fa0c77a469b56a2f16c566",
+          "lastSyncedAt": "2026-12-17T11:11:28.347Z"
         }
       ]
     },
