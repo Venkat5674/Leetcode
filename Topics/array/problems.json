@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:29:38.778Z",
+  "updatedAt": "2026-12-17T10:29:48.668Z",
   "problems": [
     {
       "frontendId": "34",
@@ -644,6 +644,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
           "lastSyncedAt": "2026-12-17T10:17:59.496Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "2089-find-target-indices-after-sorting-array/",
+      "readmePath": "2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2089-find-target-indices-after-sorting-array.java",
+          "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
+          "sha": "491ad1eb47d8bdba1794fcb35369890ddcf0b56d",
+          "lastSyncedAt": "2026-12-17T10:29:48.668Z"
         }
       ]
     },
