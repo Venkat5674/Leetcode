@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T11:31:33.362Z",
+  "updatedAt": "2026-12-17T11:46:26.444Z",
   "problems": [
     {
       "frontendId": "204",
@@ -204,6 +204,26 @@
           "path": "3499-maximize-active-section-with-trade-i/3499-maximize-active-section-with-trade-i.java",
           "sha": "f0bfd8d8992b49556c8d5b5b58833f52c81d5600",
           "lastSyncedAt": "2026-12-17T11:18:18.792Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3546",
+      "title": "Equal Sum Grid Partition I",
+      "slug": "equal-sum-grid-partition-i",
+      "problemName": "3546-equal-sum-grid-partition-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/equal-sum-grid-partition-i/",
+      "folderPath": "3546-equal-sum-grid-partition-i/",
+      "readmePath": "3546-equal-sum-grid-partition-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3546-equal-sum-grid-partition-i.java",
+          "path": "3546-equal-sum-grid-partition-i/3546-equal-sum-grid-partition-i.java",
+          "sha": "81f06dbc37292a00770b36aea28f438a86a287cf",
+          "lastSyncedAt": "2026-12-17T11:46:26.444Z"
         }
       ]
     },
