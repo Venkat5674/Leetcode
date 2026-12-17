@@ -5,8 +5,28 @@
     "name": "Shortest Path",
     "tagId": "61076"
   },
-  "updatedAt": "2026-12-17T10:30:28.802Z",
+  "updatedAt": "2026-12-17T11:24:48.977Z",
   "problems": [
+    {
+      "frontendId": "3620",
+      "title": "Network Recovery Pathways",
+      "slug": "network-recovery-pathways",
+      "problemName": "3620-network-recovery-pathways",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/network-recovery-pathways/",
+      "folderPath": "3620-network-recovery-pathways/",
+      "readmePath": "3620-network-recovery-pathways/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3620-network-recovery-pathways.java",
+          "path": "3620-network-recovery-pathways/3620-network-recovery-pathways.java",
+          "sha": "c5340f8b653045216159ea2d8dc6403413aaca40",
+          "lastSyncedAt": "2026-12-17T11:24:48.977Z"
+        }
+      ]
+    },
     {
       "frontendId": "3970",
       "title": "Shortest Path With At Most K Consecutive Identical Characters",
