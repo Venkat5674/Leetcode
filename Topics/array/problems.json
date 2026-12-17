@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:36:31.438Z",
+  "updatedAt": "2026-12-17T11:36:56.813Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3044,6 +3044,26 @@
           "path": "2540-minimum-common-value/2540-minimum-common-value.java",
           "sha": "3678518fc2e650b18c7841bdfebc4127ce35d7f9",
           "lastSyncedAt": "2026-12-17T11:34:31.666Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2553",
+      "title": "Separate the Digits in an Array",
+      "slug": "separate-the-digits-in-an-array",
+      "problemName": "2553-separate-the-digits-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/separate-the-digits-in-an-array/",
+      "folderPath": "2553-separate-the-digits-in-an-array/",
+      "readmePath": "2553-separate-the-digits-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2553-separate-the-digits-in-an-array.java",
+          "path": "2553-separate-the-digits-in-an-array/2553-separate-the-digits-in-an-array.java",
+          "sha": "2fa8d9528ceb0e03d867d8168d1b1a9adc765629",
+          "lastSyncedAt": "2026-12-17T11:36:56.813Z"
         }
       ]
     },
