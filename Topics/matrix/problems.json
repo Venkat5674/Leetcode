@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:39:52.498Z",
+  "updatedAt": "2026-12-17T11:45:02.335Z",
   "problems": [
     {
       "frontendId": "37",
@@ -384,6 +384,26 @@
           "path": "3286-find-a-safe-walk-through-a-grid/3286-find-a-safe-walk-through-a-grid.java",
           "sha": "d0e18d886b8412d255289e6b90d6d40c82376eb9",
           "lastSyncedAt": "2026-12-17T11:25:23.819Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3418",
+      "title": "Maximum Amount of Money Robot Can Earn",
+      "slug": "maximum-amount-of-money-robot-can-earn",
+      "problemName": "3418-maximum-amount-of-money-robot-can-earn",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/",
+      "folderPath": "3418-maximum-amount-of-money-robot-can-earn/",
+      "readmePath": "3418-maximum-amount-of-money-robot-can-earn/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3418-maximum-amount-of-money-robot-can-earn.java",
+          "path": "3418-maximum-amount-of-money-robot-can-earn/3418-maximum-amount-of-money-robot-can-earn.java",
+          "sha": "7096358bb387d5a099ea8d0f9c14a6f6916f37d4",
+          "lastSyncedAt": "2026-12-17T11:45:02.335Z"
         }
       ]
     },
