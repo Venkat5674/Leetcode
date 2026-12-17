@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T10:46:20.323Z",
+  "updatedAt": "2026-12-17T10:47:26.692Z",
   "problems": [
     {
       "frontendId": "88",
@@ -44,6 +44,26 @@
           "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.js",
           "sha": "b3a530df26591d17c0a3b08cd9dab176112dd3d9",
           "lastSyncedAt": "2026-12-17T10:40:31.686Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0217-contains-duplicate.js",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.js",
+          "sha": "36b3bce6d2423bcbfb53c7cb24672248bc85dc5b",
+          "lastSyncedAt": "2026-12-17T10:47:26.692Z"
         }
       ]
     },
