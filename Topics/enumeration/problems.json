@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T12:00:54.692Z",
+  "updatedAt": "2026-12-17T12:04:54.649Z",
   "problems": [
     {
       "frontendId": "204",
@@ -104,6 +104,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.js",
           "sha": "42798d4bd4096d073e2560d76bd85fcb5ce92cbe",
           "lastSyncedAt": "2026-12-17T10:38:33.499Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3010",
+      "title": "Divide an Array Into Subarrays With Minimum Cost I",
+      "slug": "divide-an-array-into-subarrays-with-minimum-cost-i",
+      "problemName": "3010-divide-an-array-into-subarrays-with-minimum-cost-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i/",
+      "folderPath": "3010-divide-an-array-into-subarrays-with-minimum-cost-i/",
+      "readmePath": "3010-divide-an-array-into-subarrays-with-minimum-cost-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3010-divide-an-array-into-subarrays-with-minimum-cost-i.java",
+          "path": "3010-divide-an-array-into-subarrays-with-minimum-cost-i/3010-divide-an-array-into-subarrays-with-minimum-cost-i.java",
+          "sha": "f640e861fa4d3fb8f74638700bb41c2990eb165c",
+          "lastSyncedAt": "2026-12-17T12:04:54.649Z"
         }
       ]
     },
