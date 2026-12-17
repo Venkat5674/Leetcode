@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T10:27:12.925Z",
+  "updatedAt": "2026-12-17T10:37:27.043Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -84,6 +84,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "b0ea9abb65f1ae506367838497dff3810d168ef7",
           "lastSyncedAt": "2026-12-17T10:18:46.184Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2390",
+      "title": "Removing Stars From a String",
+      "slug": "removing-stars-from-a-string",
+      "problemName": "2390-removing-stars-from-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/removing-stars-from-a-string/",
+      "folderPath": "2390-removing-stars-from-a-string/",
+      "readmePath": "2390-removing-stars-from-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2390-removing-stars-from-a-string.js",
+          "path": "2390-removing-stars-from-a-string/2390-removing-stars-from-a-string.js",
+          "sha": "6524b73c98a80024355243839640438054ba5a4e",
+          "lastSyncedAt": "2026-12-17T10:37:27.043Z"
         }
       ]
     },
