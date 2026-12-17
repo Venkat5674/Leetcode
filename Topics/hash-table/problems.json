@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:57:47.243Z",
+  "updatedAt": "2026-12-17T10:58:04.787Z",
   "problems": [
     {
       "frontendId": "1",
@@ -704,6 +704,26 @@
           "path": "1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.js",
           "sha": "0f20838eedbc01c41eadac730d2c53144b1eeae9",
           "lastSyncedAt": "2026-12-17T10:35:22.376Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "slug": "destination-city",
+      "problemName": "1436-destination-city",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/destination-city/",
+      "folderPath": "1436-destination-city/",
+      "readmePath": "1436-destination-city/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1436-destination-city.js",
+          "path": "1436-destination-city/1436-destination-city.js",
+          "sha": "62063231ea16ceaa5ccf3e066f8be81a180112dc",
+          "lastSyncedAt": "2026-12-17T10:58:04.787Z"
         }
       ]
     },
