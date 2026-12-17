@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T11:18:18.792Z",
+  "updatedAt": "2026-12-17T11:18:27.164Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "7dcf9805a5d7ae76a163b98a132262abfda3e678",
           "lastSyncedAt": "2026-12-17T10:18:07.304Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "845",
+      "title": "Longest Mountain in Array",
+      "slug": "longest-mountain-in-array",
+      "problemName": "0845-longest-mountain-in-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-mountain-in-array/",
+      "folderPath": "0845-longest-mountain-in-array/",
+      "readmePath": "0845-longest-mountain-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0845-longest-mountain-in-array.java",
+          "path": "0845-longest-mountain-in-array/0845-longest-mountain-in-array.java",
+          "sha": "b6a53b35d873fd9f7fee179a738a54ee7741ba06",
+          "lastSyncedAt": "2026-12-17T11:18:27.164Z"
         }
       ]
     },
