@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:47:18.239Z",
+  "updatedAt": "2026-12-17T11:49:19.742Z",
   "problems": [
     {
       "frontendId": "3",
@@ -604,6 +604,26 @@
           "path": "0520-detect-capital/0520-detect-capital.js",
           "sha": "390e2713e37d2500014a71bd68a6651a435708cd",
           "lastSyncedAt": "2026-12-17T11:21:19.366Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "541",
+      "title": "Reverse String II",
+      "slug": "reverse-string-ii",
+      "problemName": "0541-reverse-string-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string-ii/",
+      "folderPath": "0541-reverse-string-ii/",
+      "readmePath": "0541-reverse-string-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0541-reverse-string-ii.java",
+          "path": "0541-reverse-string-ii/0541-reverse-string-ii.java",
+          "sha": "4d2ed5857afc1bf12f17df779c091460602154c5",
+          "lastSyncedAt": "2026-12-17T11:49:19.742Z"
         }
       ]
     },
