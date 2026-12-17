@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:24:48.977Z",
+  "updatedAt": "2026-12-17T11:25:40.480Z",
   "problems": [
     {
       "frontendId": "4",
@@ -464,6 +464,26 @@
           "path": "2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
           "sha": "f6b209a9ee38feef32b0beaabb5ed2d8632eb8c5",
           "lastSyncedAt": "2026-12-17T10:36:22.227Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2812",
+      "title": "Find the Safest Path in a Grid",
+      "slug": "find-the-safest-path-in-a-grid",
+      "problemName": "2812-find-the-safest-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-safest-path-in-a-grid/",
+      "folderPath": "2812-find-the-safest-path-in-a-grid/",
+      "readmePath": "2812-find-the-safest-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2812-find-the-safest-path-in-a-grid.java",
+          "path": "2812-find-the-safest-path-in-a-grid/2812-find-the-safest-path-in-a-grid.java",
+          "sha": "e0f58690b9c629fc4a6205ef2ae01cba165bdad3",
+          "lastSyncedAt": "2026-12-17T11:25:40.480Z"
         }
       ]
     },
