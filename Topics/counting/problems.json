@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:57:34.916Z",
+  "updatedAt": "2026-12-17T10:58:52.289Z",
   "problems": [
     {
       "frontendId": "229",
@@ -424,6 +424,26 @@
           "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
           "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
           "lastSyncedAt": "2026-12-17T10:35:44.850Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3005",
+      "title": "Count Elements With Maximum Frequency",
+      "slug": "count-elements-with-maximum-frequency",
+      "problemName": "3005-count-elements-with-maximum-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-maximum-frequency/",
+      "folderPath": "3005-count-elements-with-maximum-frequency/",
+      "readmePath": "3005-count-elements-with-maximum-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3005-count-elements-with-maximum-frequency.js",
+          "path": "3005-count-elements-with-maximum-frequency/3005-count-elements-with-maximum-frequency.js",
+          "sha": "5f50ec5bbfe6086ae230217c1f5a31669105ba77",
+          "lastSyncedAt": "2026-12-17T10:58:52.289Z"
         }
       ]
     },
