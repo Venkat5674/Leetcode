@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:37:28.627Z",
+  "updatedAt": "2026-12-17T11:37:46.655Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4184,6 +4184,26 @@
           "path": "3644-maximum-k-to-sort-a-permutation/3644-maximum-k-to-sort-a-permutation.java",
           "sha": "ca91ec30528d721352139558a6cfe556fadfcc20",
           "lastSyncedAt": "2026-12-17T10:32:23.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3660",
+      "title": "Jump Game IX",
+      "slug": "jump-game-ix",
+      "problemName": "3660-jump-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-ix/",
+      "folderPath": "3660-jump-game-ix/",
+      "readmePath": "3660-jump-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3660-jump-game-ix.java",
+          "path": "3660-jump-game-ix/3660-jump-game-ix.java",
+          "sha": "35d753dea8b3a523d0fd90ed89a69e9f9a899a23",
+          "lastSyncedAt": "2026-12-17T11:37:46.655Z"
         }
       ]
     },
