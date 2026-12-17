@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:42:20.815Z",
+  "updatedAt": "2026-12-17T11:42:52.363Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1144,6 +1144,26 @@
           "path": "1249-minimum-remove-to-make-valid-parentheses/1249-minimum-remove-to-make-valid-parentheses.java",
           "sha": "bb80ccb6682ae1095a70391a7ba5535aaadc1fec",
           "lastSyncedAt": "2026-12-17T11:06:23.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1320",
+      "title": "Minimum Distance to Type a Word Using Two Fingers",
+      "slug": "minimum-distance-to-type-a-word-using-two-fingers",
+      "problemName": "1320-minimum-distance-to-type-a-word-using-two-fingers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-distance-to-type-a-word-using-two-fingers/",
+      "folderPath": "1320-minimum-distance-to-type-a-word-using-two-fingers/",
+      "readmePath": "1320-minimum-distance-to-type-a-word-using-two-fingers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1320-minimum-distance-to-type-a-word-using-two-fingers.java",
+          "path": "1320-minimum-distance-to-type-a-word-using-two-fingers/1320-minimum-distance-to-type-a-word-using-two-fingers.java",
+          "sha": "7244bdb4bb4b232bdb67b742d95e6983a11d889d",
+          "lastSyncedAt": "2026-12-17T11:42:52.363Z"
         }
       ]
     },
