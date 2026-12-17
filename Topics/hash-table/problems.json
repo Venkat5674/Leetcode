@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T12:00:54.692Z",
+  "updatedAt": "2026-12-17T12:01:11.956Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2424,6 +2424,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.java",
           "sha": "323b52047ad4ea19400d321aa3e7932bc480f7a1",
           "lastSyncedAt": "2026-12-17T11:00:09.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3721",
+      "title": "Longest Balanced Subarray II",
+      "slug": "longest-balanced-subarray-ii",
+      "problemName": "3721-longest-balanced-subarray-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-ii/",
+      "folderPath": "3721-longest-balanced-subarray-ii/",
+      "readmePath": "3721-longest-balanced-subarray-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3721-longest-balanced-subarray-ii.java",
+          "path": "3721-longest-balanced-subarray-ii/3721-longest-balanced-subarray-ii.java",
+          "sha": "0ddcfd964fa20edbb905f4fc55fdb362d6f443c2",
+          "lastSyncedAt": "2026-12-17T12:01:11.956Z"
         }
       ]
     },
