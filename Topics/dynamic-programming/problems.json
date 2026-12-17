@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:38:45.874Z",
+  "updatedAt": "2026-12-17T11:38:57.743Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1024,6 +1024,26 @@
           "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
           "sha": "618f98490db55a934ad0f053d8a394fc0c87696f",
           "lastSyncedAt": "2026-12-17T10:17:13.143Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3742",
+      "title": "Maximum Path Score in a Grid",
+      "slug": "maximum-path-score-in-a-grid",
+      "problemName": "3742-maximum-path-score-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-path-score-in-a-grid/",
+      "folderPath": "3742-maximum-path-score-in-a-grid/",
+      "readmePath": "3742-maximum-path-score-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3742-maximum-path-score-in-a-grid.java",
+          "path": "3742-maximum-path-score-in-a-grid/3742-maximum-path-score-in-a-grid.java",
+          "sha": "8d58f89be292afd3a4da89428d03afda3c60a51d",
+          "lastSyncedAt": "2026-12-17T11:38:57.743Z"
         }
       ]
     },
