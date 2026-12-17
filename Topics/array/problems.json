@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:42:27.281Z",
+  "updatedAt": "2026-12-17T10:42:37.547Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1264,6 +1264,26 @@
           "path": "2567-minimum-score-by-changing-two-elements/2567-minimum-score-by-changing-two-elements.java",
           "sha": "fff1c5dbafaa5e74f53681c708e268f468fc4b84",
           "lastSyncedAt": "2026-12-17T10:24:28.376Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "2574-left-and-right-sum-differences/",
+      "readmePath": "2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2574-left-and-right-sum-differences.js",
+          "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.js",
+          "sha": "5cfed43975f86861ae2a71be915a40e0fbce4f94",
+          "lastSyncedAt": "2026-12-17T10:42:37.547Z"
         }
       ]
     },
