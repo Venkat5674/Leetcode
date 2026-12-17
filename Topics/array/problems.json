@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:34:02.505Z",
+  "updatedAt": "2026-12-17T11:34:19.679Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2964,6 +2964,26 @@
           "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.js",
           "sha": "5cfed43975f86861ae2a71be915a40e0fbce4f94",
           "lastSyncedAt": "2026-12-17T10:42:37.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2657",
+      "title": "Find the Prefix Common Array of Two Arrays",
+      "slug": "find-the-prefix-common-array-of-two-arrays",
+      "problemName": "2657-find-the-prefix-common-array-of-two-arrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/",
+      "folderPath": "2657-find-the-prefix-common-array-of-two-arrays/",
+      "readmePath": "2657-find-the-prefix-common-array-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2657-find-the-prefix-common-array-of-two-arrays.java",
+          "path": "2657-find-the-prefix-common-array-of-two-arrays/2657-find-the-prefix-common-array-of-two-arrays.java",
+          "sha": "79d6b089008982292ce47d763fa5cdaef9bef19f",
+          "lastSyncedAt": "2026-12-17T11:34:19.679Z"
         }
       ]
     },
