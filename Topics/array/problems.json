@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:42:44.330Z",
+  "updatedAt": "2026-12-17T11:43:01.806Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1504,6 +1504,26 @@
           "path": "1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.js",
           "sha": "df386eddd34d3b96dee255dfa42db842c3bef5ef",
           "lastSyncedAt": "2026-12-17T10:50:33.825Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1005",
+      "title": "Maximize Sum Of Array After K Negations",
+      "slug": "maximize-sum-of-array-after-k-negations",
+      "problemName": "1005-maximize-sum-of-array-after-k-negations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/",
+      "folderPath": "1005-maximize-sum-of-array-after-k-negations/",
+      "readmePath": "1005-maximize-sum-of-array-after-k-negations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1005-maximize-sum-of-array-after-k-negations.java",
+          "path": "1005-maximize-sum-of-array-after-k-negations/1005-maximize-sum-of-array-after-k-negations.java",
+          "sha": "771d64f781df2bee2df689bcabf179a053158a09",
+          "lastSyncedAt": "2026-12-17T11:43:01.806Z"
         }
       ]
     },
