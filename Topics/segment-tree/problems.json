@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-17T12:01:11.956Z",
+  "updatedAt": "2026-12-17T12:01:32.200Z",
   "problems": [
     {
       "frontendId": "1622",
@@ -184,6 +184,26 @@
           "path": "3691-maximum-total-subarray-value-ii/3691-maximum-total-subarray-value-ii.java",
           "sha": "e3ae38c22b083aeb0e5df9eff796551c39e64767",
           "lastSyncedAt": "2026-12-17T11:30:05.531Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3719-longest-balanced-subarray-i.java",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
+          "sha": "777a96a4ca73919680253ad98e8297bf15fdc9cd",
+          "lastSyncedAt": "2026-12-17T12:01:32.200Z"
         }
       ]
     },
