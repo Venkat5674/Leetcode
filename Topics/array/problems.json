@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:49:45.252Z",
+  "updatedAt": "2026-12-17T11:50:14.436Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4144,6 +4144,26 @@
           "path": "3206-alternating-groups-i/3206-alternating-groups-i.java",
           "sha": "4f935f9a7cdb8588417bcb5684ee2dbd77c28901",
           "lastSyncedAt": "2026-12-17T10:23:01.651Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3212",
+      "title": "Count Submatrices With Equal Frequency of X and Y",
+      "slug": "count-submatrices-with-equal-frequency-of-x-and-y",
+      "problemName": "3212-count-submatrices-with-equal-frequency-of-x-and-y",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/",
+      "folderPath": "3212-count-submatrices-with-equal-frequency-of-x-and-y/",
+      "readmePath": "3212-count-submatrices-with-equal-frequency-of-x-and-y/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3212-count-submatrices-with-equal-frequency-of-x-and-y.java",
+          "path": "3212-count-submatrices-with-equal-frequency-of-x-and-y/3212-count-submatrices-with-equal-frequency-of-x-and-y.java",
+          "sha": "c53f554ad36031627303bdfa99b24d89f531c4e6",
+          "lastSyncedAt": "2026-12-17T11:50:14.436Z"
         }
       ]
     },
