@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T11:54:15.752Z",
+  "updatedAt": "2026-12-17T12:02:43.228Z",
   "problems": [
     {
       "frontendId": "3",
@@ -764,6 +764,26 @@
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "2de9a4dd884a3e1e44dbedf9dbfc9542c8f2d795",
           "lastSyncedAt": "2026-12-17T10:28:29.239Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3634",
+      "title": "Minimum Removals to Balance Array",
+      "slug": "minimum-removals-to-balance-array",
+      "problemName": "3634-minimum-removals-to-balance-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-removals-to-balance-array/",
+      "folderPath": "3634-minimum-removals-to-balance-array/",
+      "readmePath": "3634-minimum-removals-to-balance-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3634-minimum-removals-to-balance-array.java",
+          "path": "3634-minimum-removals-to-balance-array/3634-minimum-removals-to-balance-array.java",
+          "sha": "3b4573dcc6accef6d9b5977c85614cdd4803fee6",
+          "lastSyncedAt": "2026-12-17T12:02:43.228Z"
         }
       ]
     },
