@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-17T11:52:18.828Z",
+  "updatedAt": "2026-12-17T12:04:18.389Z",
   "problems": [
     {
       "frontendId": "215",
@@ -244,6 +244,26 @@
           "path": "2812-find-the-safest-path-in-a-grid/2812-find-the-safest-path-in-a-grid.java",
           "sha": "e0f58690b9c629fc4a6205ef2ae01cba165bdad3",
           "lastSyncedAt": "2026-12-17T11:25:40.480Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3013",
+      "title": "Divide an Array Into Subarrays With Minimum Cost II",
+      "slug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+      "problemName": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-ii/",
+      "folderPath": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii/",
+      "readmePath": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii.java",
+          "path": "3013-divide-an-array-into-subarrays-with-minimum-cost-ii/3013-divide-an-array-into-subarrays-with-minimum-cost-ii.java",
+          "sha": "f3dca640d3c4eda23d9b6fa03f9d7d3340fe503f",
+          "lastSyncedAt": "2026-12-17T12:04:18.389Z"
         }
       ]
     },
