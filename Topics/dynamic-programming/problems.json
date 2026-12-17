@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:27:27.154Z",
+  "updatedAt": "2026-12-17T11:27:37.800Z",
   "problems": [
     {
       "frontendId": "5",
@@ -824,6 +824,26 @@
           "path": "3693-climbing-stairs-ii/3693-climbing-stairs-ii.java",
           "sha": "570214e8855d616556b058e89eced81f547dedfd",
           "lastSyncedAt": "2026-12-17T10:26:56.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3699",
+      "title": "Number of ZigZag Arrays I",
+      "slug": "number-of-zigzag-arrays-i",
+      "problemName": "3699-number-of-zigzag-arrays-i",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-zigzag-arrays-i/",
+      "folderPath": "3699-number-of-zigzag-arrays-i/",
+      "readmePath": "3699-number-of-zigzag-arrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3699-number-of-zigzag-arrays-i.java",
+          "path": "3699-number-of-zigzag-arrays-i/3699-number-of-zigzag-arrays-i.java",
+          "sha": "2d19d3ac10ed00e2939bde845bc31e1183d298b9",
+          "lastSyncedAt": "2026-12-17T11:27:37.800Z"
         }
       ]
     },
