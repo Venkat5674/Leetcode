@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:54:44.548Z",
+  "updatedAt": "2026-12-17T11:55:40.529Z",
   "problems": [
     {
       "frontendId": "37",
@@ -184,6 +184,26 @@
           "path": "1391-check-if-there-is-a-valid-path-in-a-grid/1391-check-if-there-is-a-valid-path-in-a-grid.java",
           "sha": "02c807f7576dfac900a2c3b2749cb319b2157153",
           "lastSyncedAt": "2026-12-17T11:39:37.193Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1536",
+      "title": "Minimum Swaps to Arrange a Binary Grid",
+      "slug": "minimum-swaps-to-arrange-a-binary-grid",
+      "problemName": "1536-minimum-swaps-to-arrange-a-binary-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-swaps-to-arrange-a-binary-grid/",
+      "folderPath": "1536-minimum-swaps-to-arrange-a-binary-grid/",
+      "readmePath": "1536-minimum-swaps-to-arrange-a-binary-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1536-minimum-swaps-to-arrange-a-binary-grid.java",
+          "path": "1536-minimum-swaps-to-arrange-a-binary-grid/1536-minimum-swaps-to-arrange-a-binary-grid.java",
+          "sha": "4685bf5be57478406a277b9f362237e777fc51dc",
+          "lastSyncedAt": "2026-12-17T11:55:40.529Z"
         }
       ]
     },
