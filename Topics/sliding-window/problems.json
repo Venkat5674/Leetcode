@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T10:49:29.680Z",
+  "updatedAt": "2026-12-17T10:50:22.687Z",
   "problems": [
     {
       "frontendId": "76",
@@ -44,6 +44,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "3738f5bae25642dca63e9fee8b2944847736ad99",
           "lastSyncedAt": "2026-12-17T10:25:06.450Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "problemName": "0424-longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "folderPath": "0424-longest-repeating-character-replacement/",
+      "readmePath": "0424-longest-repeating-character-replacement/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0424-longest-repeating-character-replacement.js",
+          "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.js",
+          "sha": "a7870ed783ec85be07e7d3be368c94845aeb754e",
+          "lastSyncedAt": "2026-12-17T10:50:22.687Z"
         }
       ]
     },
