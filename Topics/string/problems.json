@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:55:05.369Z",
+  "updatedAt": "2026-12-17T11:55:53.213Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1444,6 +1444,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "a65c11f8cc4b5ec87b19b166264c26bacde93581",
           "lastSyncedAt": "2026-12-17T10:42:27.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1689",
+      "title": "Partitioning Into Minimum Number Of Deci-Binary Numbers",
+      "slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+      "problemName": "1689-partitioning-into-minimum-number-of-deci-binary-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partitioning-into-minimum-number-of-deci-binary-numbers/",
+      "folderPath": "1689-partitioning-into-minimum-number-of-deci-binary-numbers/",
+      "readmePath": "1689-partitioning-into-minimum-number-of-deci-binary-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1689-partitioning-into-minimum-number-of-deci-binary-numbers.java",
+          "path": "1689-partitioning-into-minimum-number-of-deci-binary-numbers/1689-partitioning-into-minimum-number-of-deci-binary-numbers.java",
+          "sha": "2340dd835be27878b33acfb49d4586a3584f43cf",
+          "lastSyncedAt": "2026-12-17T11:55:53.213Z"
         }
       ]
     },
