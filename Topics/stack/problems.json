@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T10:47:07.002Z",
+  "updatedAt": "2026-12-17T10:48:24.531Z",
   "problems": [
     {
       "frontendId": "20",
@@ -204,6 +204,26 @@
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.js",
           "sha": "a504ae37ee9426972ae6861c684e7227b428437c",
           "lastSyncedAt": "2026-12-17T10:40:11.025Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "1096-brace-expansion-ii/",
+      "readmePath": "1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1096-brace-expansion-ii.java",
+          "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.java",
+          "sha": "630bc35486926a469bbeeda55edd83a57371b528",
+          "lastSyncedAt": "2026-12-17T10:48:24.531Z"
         }
       ]
     },
