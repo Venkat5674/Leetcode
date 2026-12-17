@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T11:03:17.565Z",
+  "updatedAt": "2026-12-17T11:05:26.485Z",
   "problems": [
     {
       "frontendId": "229",
@@ -324,6 +324,26 @@
           "path": "1941-check-if-all-characters-have-equal-number-of-occurrences/1941-check-if-all-characters-have-equal-number-of-occurrences.js",
           "sha": "1a23615623abe1553488715190cd02bb635cd933",
           "lastSyncedAt": "2026-12-17T10:38:09.582Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2029",
+      "title": "Stone Game IX",
+      "slug": "stone-game-ix",
+      "problemName": "2029-stone-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ix/",
+      "folderPath": "2029-stone-game-ix/",
+      "readmePath": "2029-stone-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2029-stone-game-ix.java",
+          "path": "2029-stone-game-ix/2029-stone-game-ix.java",
+          "sha": "7831415ac1b7944810d5b1a3aceb790638ae3d07",
+          "lastSyncedAt": "2026-12-17T11:05:26.485Z"
         }
       ]
     },
