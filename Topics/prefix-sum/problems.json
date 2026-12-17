@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:53:41.122Z",
+  "updatedAt": "2026-12-17T11:53:50.028Z",
   "problems": [
     {
       "frontendId": "209",
@@ -164,6 +164,26 @@
           "path": "1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.java",
           "sha": "3978db41c4e55b3a285d3c3cbe4849a2d459dc3c",
           "lastSyncedAt": "2026-12-17T10:16:59.049Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "1480-running-sum-of-1d-array/",
+      "readmePath": "1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "9752790f4cf308774f46bee8c4231088049e4588",
+          "lastSyncedAt": "2026-12-17T11:53:50.028Z"
         }
       ]
     },
