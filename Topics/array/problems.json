@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T06:01:15.553Z",
+  "updatedAt": "2026-12-17T06:01:26.228Z",
   "problems": [
     {
       "frontendId": "34",
@@ -24,6 +24,26 @@
           "path": "0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java",
           "sha": "2ca90b8502984ee1ca590100881895571d9970bd",
           "lastSyncedAt": "2026-12-16T03:13:02.588Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "0046-permutations/",
+      "readmePath": "0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0046-permutations.java",
+          "path": "0046-permutations/0046-permutations.java",
+          "sha": "7cfd5f096a945d0174b93dfdd43920059603034b",
+          "lastSyncedAt": "2026-12-17T06:01:26.228Z"
         }
       ]
     },
