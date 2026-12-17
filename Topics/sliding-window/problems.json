@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T11:47:52.837Z",
+  "updatedAt": "2026-12-17T11:54:15.752Z",
   "problems": [
     {
       "frontendId": "3",
@@ -484,6 +484,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "dfce6eeafa06354e3069439dbe64cd99feef531a",
           "lastSyncedAt": "2026-12-17T10:27:25.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1888",
+      "title": "Minimum Number of Flips to Make the Binary String Alternating",
+      "slug": "minimum-number-of-flips-to-make-the-binary-string-alternating",
+      "problemName": "1888-minimum-number-of-flips-to-make-the-binary-string-alternating",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-flips-to-make-the-binary-string-alternating/",
+      "folderPath": "1888-minimum-number-of-flips-to-make-the-binary-string-alternating/",
+      "readmePath": "1888-minimum-number-of-flips-to-make-the-binary-string-alternating/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1888-minimum-number-of-flips-to-make-the-binary-string-alternating.java",
+          "path": "1888-minimum-number-of-flips-to-make-the-binary-string-alternating/1888-minimum-number-of-flips-to-make-the-binary-string-alternating.java",
+          "sha": "efaacd69969451646d39ed806ad4e51afae825e7",
+          "lastSyncedAt": "2026-12-17T11:54:15.752Z"
         }
       ]
     },
