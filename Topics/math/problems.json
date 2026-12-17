@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:12:07.232Z",
+  "updatedAt": "2026-12-17T11:12:41.976Z",
   "problems": [
     {
       "frontendId": "7",
@@ -664,6 +664,26 @@
           "path": "2409-count-days-spent-together/2409-count-days-spent-together.java",
           "sha": "238b896b41b2ec4fb50b5f981dbb6d974b5add88",
           "lastSyncedAt": "2026-12-17T10:32:14.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3014",
+      "title": "Minimum Number of Pushes to Type Word I",
+      "slug": "minimum-number-of-pushes-to-type-word-i",
+      "problemName": "3014-minimum-number-of-pushes-to-type-word-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/",
+      "folderPath": "3014-minimum-number-of-pushes-to-type-word-i/",
+      "readmePath": "3014-minimum-number-of-pushes-to-type-word-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3014-minimum-number-of-pushes-to-type-word-i.java",
+          "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.java",
+          "sha": "828e872c732e9e3400f42b31cdfbfc16d95bf168",
+          "lastSyncedAt": "2026-12-17T11:12:41.976Z"
         }
       ]
     },
