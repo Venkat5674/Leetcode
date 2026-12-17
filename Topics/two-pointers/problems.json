@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T12:08:31.469Z",
+  "updatedAt": "2026-12-17T13:33:26.454Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1303,7 +1303,7 @@
           "filename": "3983-subsequence-after-one-replacement.java",
           "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
           "sha": "97b4362c4d21204f76030a3ac7e043223b2f6182",
-          "lastSyncedAt": "2026-12-17T10:18:40.405Z"
+          "lastSyncedAt": "2026-12-17T13:33:26.454Z"
         }
       ]
     },
