@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:38:16.333Z",
+  "updatedAt": "2026-12-17T11:38:45.874Z",
   "problems": [
     {
       "frontendId": "1",
@@ -764,6 +764,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
           "sha": "9f30b1433d8d064e47ee3e67e8442f86bc4d1dc9",
           "lastSyncedAt": "2026-12-17T10:57:47.243Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "396",
+      "title": "Rotate Function",
+      "slug": "rotate-function",
+      "problemName": "0396-rotate-function",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-function/",
+      "folderPath": "0396-rotate-function/",
+      "readmePath": "0396-rotate-function/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0396-rotate-function.java",
+          "path": "0396-rotate-function/0396-rotate-function.java",
+          "sha": "2cc1ee2ac41c03cd6350a7b0e5c715d2c1e44cb5",
+          "lastSyncedAt": "2026-12-17T11:38:45.874Z"
         }
       ]
     },
