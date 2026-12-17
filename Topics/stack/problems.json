@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T11:06:13.493Z",
+  "updatedAt": "2026-12-17T11:06:23.891Z",
   "problems": [
     {
       "frontendId": "20",
@@ -344,6 +344,26 @@
           "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.js",
           "sha": "de796d153d260612e96ee9009cc26a1b9f3d2ab3",
           "lastSyncedAt": "2026-12-17T10:47:07.002Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1249",
+      "title": "Minimum Remove to Make Valid Parentheses",
+      "slug": "minimum-remove-to-make-valid-parentheses",
+      "problemName": "1249-minimum-remove-to-make-valid-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/",
+      "folderPath": "1249-minimum-remove-to-make-valid-parentheses/",
+      "readmePath": "1249-minimum-remove-to-make-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1249-minimum-remove-to-make-valid-parentheses.java",
+          "path": "1249-minimum-remove-to-make-valid-parentheses/1249-minimum-remove-to-make-valid-parentheses.java",
+          "sha": "bb80ccb6682ae1095a70391a7ba5535aaadc1fec",
+          "lastSyncedAt": "2026-12-17T11:06:23.891Z"
         }
       ]
     },
