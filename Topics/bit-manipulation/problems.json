@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T11:36:11.811Z",
+  "updatedAt": "2026-12-17T11:48:38.375Z",
   "problems": [
     {
       "frontendId": "67",
@@ -444,6 +444,26 @@
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
           "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
           "lastSyncedAt": "2026-12-17T10:31:06.155Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3878",
+      "title": "Count Good Subarrays",
+      "slug": "count-good-subarrays",
+      "problemName": "3878-count-good-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-subarrays/",
+      "folderPath": "3878-count-good-subarrays/",
+      "readmePath": "3878-count-good-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3878-count-good-subarrays.java",
+          "path": "3878-count-good-subarrays/3878-count-good-subarrays.java",
+          "sha": "e3b14196ade341133e0ad1fdddd225accc0f299c",
+          "lastSyncedAt": "2026-12-17T11:48:38.375Z"
         }
       ]
     },
