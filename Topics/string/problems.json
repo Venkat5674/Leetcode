@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:42:52.363Z",
+  "updatedAt": "2026-12-17T11:44:25.983Z",
   "problems": [
     {
       "frontendId": "3",
@@ -624,6 +624,26 @@
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.js",
           "sha": "d4f841319ee70ba613626d68b0a17f6c4c5bb983",
           "lastSyncedAt": "2026-12-17T10:59:20.887Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "657",
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "problemName": "0657-robot-return-to-origin",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-return-to-origin/",
+      "folderPath": "0657-robot-return-to-origin/",
+      "readmePath": "0657-robot-return-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0657-robot-return-to-origin.java",
+          "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.java",
+          "sha": "9ad6a4eadb16f030f2bcb65419491ab52db211af",
+          "lastSyncedAt": "2026-12-17T11:44:25.983Z"
         }
       ]
     },
