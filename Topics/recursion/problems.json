@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-17T11:03:51.881Z",
+  "updatedAt": "2026-12-17T11:06:13.493Z",
   "problems": [
     {
       "frontendId": "21",
@@ -64,6 +64,26 @@
           "path": "0342-power-of-four/0342-power-of-four.js",
           "sha": "973fe391e8a152c5173c516971b25bc9c089f428",
           "lastSyncedAt": "2026-12-17T10:54:41.660Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "394",
+      "title": "Decode String",
+      "slug": "decode-string",
+      "problemName": "0394-decode-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+      "folderPath": "0394-decode-string/",
+      "readmePath": "0394-decode-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0394-decode-string.java",
+          "path": "0394-decode-string/0394-decode-string.java",
+          "sha": "12b002754c5f695716e7b6a0c13049fb747309eb",
+          "lastSyncedAt": "2026-12-17T11:06:13.493Z"
         }
       ]
     },
