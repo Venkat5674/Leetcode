@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:40:59.142Z",
+  "updatedAt": "2026-12-17T11:41:11.760Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2704,6 +2704,26 @@
           "path": "2033-minimum-operations-to-make-a-uni-value-grid/2033-minimum-operations-to-make-a-uni-value-grid.java",
           "sha": "cb4015e31fac57f1c71d3d799e889b1466cd6e3d",
           "lastSyncedAt": "2026-12-17T11:39:22.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2078",
+      "title": "Two Furthest Houses With Different Colors",
+      "slug": "two-furthest-houses-with-different-colors",
+      "problemName": "2078-two-furthest-houses-with-different-colors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-furthest-houses-with-different-colors/",
+      "folderPath": "2078-two-furthest-houses-with-different-colors/",
+      "readmePath": "2078-two-furthest-houses-with-different-colors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2078-two-furthest-houses-with-different-colors.java",
+          "path": "2078-two-furthest-houses-with-different-colors/2078-two-furthest-houses-with-different-colors.java",
+          "sha": "808bba157564ddb017742b668ab47e030883a1bd",
+          "lastSyncedAt": "2026-12-17T11:41:11.760Z"
         }
       ]
     },
