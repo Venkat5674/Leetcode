@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-17T11:52:45.959Z",
+  "updatedAt": "2026-12-17T11:56:14.414Z",
   "problems": [
     {
       "frontendId": "128",
@@ -364,6 +364,26 @@
           "path": "3619-count-islands-with-total-value-divisible-by-k/3619-count-islands-with-total-value-divisible-by-k.java",
           "sha": "4aefafe9bd3944ca6b284d24c07b69c3e2a5c587",
           "lastSyncedAt": "2026-12-17T10:31:46.881Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3666",
+      "title": "Minimum Operations to Equalize Binary String",
+      "slug": "minimum-operations-to-equalize-binary-string",
+      "problemName": "3666-minimum-operations-to-equalize-binary-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/",
+      "folderPath": "3666-minimum-operations-to-equalize-binary-string/",
+      "readmePath": "3666-minimum-operations-to-equalize-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3666-minimum-operations-to-equalize-binary-string.java",
+          "path": "3666-minimum-operations-to-equalize-binary-string/3666-minimum-operations-to-equalize-binary-string.java",
+          "sha": "37a1937d68489cba9c5bc9d4d0b18ace1cc98511",
+          "lastSyncedAt": "2026-12-17T11:56:14.414Z"
         }
       ]
     }
