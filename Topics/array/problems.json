@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T13:32:51.114Z",
+  "updatedAt": "2026-12-17T13:33:15.556Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5823,7 +5823,7 @@
           "filename": "3732-maximum-product-of-three-elements-after-one-replacement.java",
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "c4fd36f8f722d04077b5892333949d81e0ae89a2",
-          "lastSyncedAt": "2026-12-17T10:18:28.888Z"
+          "lastSyncedAt": "2026-12-17T13:33:15.556Z"
         }
       ]
     },
