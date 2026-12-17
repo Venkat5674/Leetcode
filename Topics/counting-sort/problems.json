@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-17T10:41:47.639Z",
+  "updatedAt": "2026-12-17T11:13:07.735Z",
   "problems": [
     {
       "frontendId": "912",
@@ -44,6 +44,26 @@
           "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.js",
           "sha": "f90fa0802643c5b6fee65d0989c2872fa16d175e",
           "lastSyncedAt": "2026-12-17T10:41:47.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3517",
+      "title": "Smallest Palindromic Rearrangement I",
+      "slug": "smallest-palindromic-rearrangement-i",
+      "problemName": "3517-smallest-palindromic-rearrangement-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-palindromic-rearrangement-i/",
+      "folderPath": "3517-smallest-palindromic-rearrangement-i/",
+      "readmePath": "3517-smallest-palindromic-rearrangement-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3517-smallest-palindromic-rearrangement-i.java",
+          "path": "3517-smallest-palindromic-rearrangement-i/3517-smallest-palindromic-rearrangement-i.java",
+          "sha": "ce1159b1de51815b0975af68a8faa59879d6d0f7",
+          "lastSyncedAt": "2026-12-17T11:13:07.735Z"
         }
       ]
     }
