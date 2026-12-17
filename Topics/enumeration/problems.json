@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T11:22:50.787Z",
+  "updatedAt": "2026-12-17T11:26:33.817Z",
   "problems": [
     {
       "frontendId": "204",
@@ -104,6 +104,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.js",
           "sha": "42798d4bd4096d073e2560d76bd85fcb5ce92cbe",
           "lastSyncedAt": "2026-12-17T10:38:33.499Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3020",
+      "title": "Find the Maximum Number of Elements in Subset",
+      "slug": "find-the-maximum-number-of-elements-in-subset",
+      "problemName": "3020-find-the-maximum-number-of-elements-in-subset",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/",
+      "folderPath": "3020-find-the-maximum-number-of-elements-in-subset/",
+      "readmePath": "3020-find-the-maximum-number-of-elements-in-subset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3020-find-the-maximum-number-of-elements-in-subset.java",
+          "path": "3020-find-the-maximum-number-of-elements-in-subset/3020-find-the-maximum-number-of-elements-in-subset.java",
+          "sha": "61d5a6655902f8f7370c3a87328f5d713c8c4810",
+          "lastSyncedAt": "2026-12-17T11:26:33.817Z"
         }
       ]
     },
