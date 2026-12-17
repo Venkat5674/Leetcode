@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:48:29.467Z",
+  "updatedAt": "2026-12-17T11:48:38.375Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5364,6 +5364,26 @@
           "path": "3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.java",
           "sha": "9bf5bee25587fa3ed50f53ab95595e40f839ed84",
           "lastSyncedAt": "2026-12-17T10:56:49.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3878",
+      "title": "Count Good Subarrays",
+      "slug": "count-good-subarrays",
+      "problemName": "3878-count-good-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-subarrays/",
+      "folderPath": "3878-count-good-subarrays/",
+      "readmePath": "3878-count-good-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3878-count-good-subarrays.java",
+          "path": "3878-count-good-subarrays/3878-count-good-subarrays.java",
+          "sha": "e3b14196ade341133e0ad1fdddd225accc0f299c",
+          "lastSyncedAt": "2026-12-17T11:48:38.375Z"
         }
       ]
     },
