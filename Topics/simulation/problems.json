@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:45:28.146Z",
+  "updatedAt": "2026-12-17T11:47:02.947Z",
   "problems": [
     {
       "frontendId": "67",
@@ -364,6 +364,26 @@
           "path": "2751-robot-collisions/2751-robot-collisions.java",
           "sha": "5737b6c459934f6607524260ea1bae6b6b6b71e9",
           "lastSyncedAt": "2026-12-17T11:45:28.146Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2946",
+      "title": "Matrix Similarity After Cyclic Shifts",
+      "slug": "matrix-similarity-after-cyclic-shifts",
+      "problemName": "2946-matrix-similarity-after-cyclic-shifts",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-similarity-after-cyclic-shifts/",
+      "folderPath": "2946-matrix-similarity-after-cyclic-shifts/",
+      "readmePath": "2946-matrix-similarity-after-cyclic-shifts/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2946-matrix-similarity-after-cyclic-shifts.java",
+          "path": "2946-matrix-similarity-after-cyclic-shifts/2946-matrix-similarity-after-cyclic-shifts.java",
+          "sha": "d07fbbaef1640e25321813356822c10ab8497598",
+          "lastSyncedAt": "2026-12-17T11:47:02.947Z"
         }
       ]
     },
