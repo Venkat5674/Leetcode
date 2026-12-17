@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:55:40.529Z",
+  "updatedAt": "2026-12-17T12:06:58.801Z",
   "problems": [
     {
       "frontendId": "37",
@@ -744,6 +744,26 @@
           "path": "3643-flip-square-submatrix-vertically/3643-flip-square-submatrix-vertically.java",
           "sha": "2866e71c5ecae3c343115b4a599327ce777e265b",
           "lastSyncedAt": "2026-12-17T11:49:07.221Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3651",
+      "title": "Minimum Cost Path with Teleportations",
+      "slug": "minimum-cost-path-with-teleportations",
+      "problemName": "3651-minimum-cost-path-with-teleportations",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-path-with-teleportations/",
+      "folderPath": "3651-minimum-cost-path-with-teleportations/",
+      "readmePath": "3651-minimum-cost-path-with-teleportations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3651-minimum-cost-path-with-teleportations.java",
+          "path": "3651-minimum-cost-path-with-teleportations/3651-minimum-cost-path-with-teleportations.java",
+          "sha": "f8dfb900b21155fa888f8d8b552a6c7634822cb0",
+          "lastSyncedAt": "2026-12-17T12:06:58.801Z"
         }
       ]
     },
