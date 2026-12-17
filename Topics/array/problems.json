@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:57:47.243Z",
+  "updatedAt": "2026-12-17T10:58:04.787Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1144,6 +1144,26 @@
           "path": "1413-minimum-value-to-get-positive-step-by-step-sum/1413-minimum-value-to-get-positive-step-by-step-sum.java",
           "sha": "3978db41c4e55b3a285d3c3cbe4849a2d459dc3c",
           "lastSyncedAt": "2026-12-17T10:16:59.049Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "slug": "destination-city",
+      "problemName": "1436-destination-city",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/destination-city/",
+      "folderPath": "1436-destination-city/",
+      "readmePath": "1436-destination-city/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1436-destination-city.js",
+          "path": "1436-destination-city/1436-destination-city.js",
+          "sha": "62063231ea16ceaa5ccf3e066f8be81a180112dc",
+          "lastSyncedAt": "2026-12-17T10:58:04.787Z"
         }
       ]
     },
