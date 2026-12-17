@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:41:33.639Z",
+  "updatedAt": "2026-12-17T11:41:54.844Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4764,6 +4764,26 @@
           "path": "3742-maximum-path-score-in-a-grid/3742-maximum-path-score-in-a-grid.java",
           "sha": "8d58f89be292afd3a4da89428d03afda3c60a51d",
           "lastSyncedAt": "2026-12-17T11:38:57.743Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3761",
+      "title": "Minimum Absolute Distance Between Mirror Pairs",
+      "slug": "minimum-absolute-distance-between-mirror-pairs",
+      "problemName": "3761-minimum-absolute-distance-between-mirror-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/",
+      "folderPath": "3761-minimum-absolute-distance-between-mirror-pairs/",
+      "readmePath": "3761-minimum-absolute-distance-between-mirror-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3761-minimum-absolute-distance-between-mirror-pairs.java",
+          "path": "3761-minimum-absolute-distance-between-mirror-pairs/3761-minimum-absolute-distance-between-mirror-pairs.java",
+          "sha": "1b4fa57b19b9b9c198c89d7a5c331ee4d8929549",
+          "lastSyncedAt": "2026-12-17T11:41:54.844Z"
         }
       ]
     },
