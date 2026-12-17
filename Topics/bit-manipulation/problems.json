@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T10:39:26.936Z",
+  "updatedAt": "2026-12-17T10:44:27.124Z",
   "problems": [
     {
       "frontendId": "78",
@@ -44,6 +44,26 @@
           "path": "0260-single-number-iii/0260-single-number-iii.js",
           "sha": "b660306785544fa7aaab50f75dcd0a12eaa64536",
           "lastSyncedAt": "2026-12-17T10:38:01.667Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0645-set-mismatch.js",
+          "path": "0645-set-mismatch/0645-set-mismatch.js",
+          "sha": "9026271cbcc44f3b35fe50957bd15e62a2687c8f",
+          "lastSyncedAt": "2026-12-17T10:44:27.124Z"
         }
       ]
     },
