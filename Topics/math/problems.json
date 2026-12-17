@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:51:04.125Z",
+  "updatedAt": "2026-12-17T11:51:23.467Z",
   "problems": [
     {
       "frontendId": "7",
@@ -724,6 +724,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
           "sha": "3fba2be27e1de85b45974067d68388f32eb583a4",
           "lastSyncedAt": "2026-12-17T10:51:49.513Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1622",
+      "title": "Fancy Sequence",
+      "slug": "fancy-sequence",
+      "problemName": "1622-fancy-sequence",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/fancy-sequence/",
+      "folderPath": "1622-fancy-sequence/",
+      "readmePath": "1622-fancy-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1622-fancy-sequence.java",
+          "path": "1622-fancy-sequence/1622-fancy-sequence.java",
+          "sha": "c38b128c2184acc7377564667fa297c432a8cc20",
+          "lastSyncedAt": "2026-12-17T11:51:23.467Z"
         }
       ]
     },
