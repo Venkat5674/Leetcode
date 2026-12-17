@@ -5,8 +5,28 @@
     "name": "Bucket Sort",
     "tagId": "61060"
   },
-  "updatedAt": "2026-12-17T10:22:21.091Z",
+  "updatedAt": "2026-12-17T10:45:49.739Z",
   "problems": [
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0451-sort-characters-by-frequency.js",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
+          "sha": "726f4bf1b6ace39f6e77c105f0790b302dd459e5",
+          "lastSyncedAt": "2026-12-17T10:45:49.739Z"
+        }
+      ]
+    },
     {
       "frontendId": "912",
       "title": "Sort an Array",
