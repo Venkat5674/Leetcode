@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:43:06.802Z",
+  "updatedAt": "2026-12-17T10:43:37.045Z",
   "problems": [
     {
       "frontendId": "37",
@@ -564,6 +564,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
           "lastSyncedAt": "2026-12-17T10:18:55.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2341",
+      "title": "Maximum Number of Pairs in Array",
+      "slug": "maximum-number-of-pairs-in-array",
+      "problemName": "2341-maximum-number-of-pairs-in-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-pairs-in-array/",
+      "folderPath": "2341-maximum-number-of-pairs-in-array/",
+      "readmePath": "2341-maximum-number-of-pairs-in-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2341-maximum-number-of-pairs-in-array.js",
+          "path": "2341-maximum-number-of-pairs-in-array/2341-maximum-number-of-pairs-in-array.js",
+          "sha": "6a843560405ef15868d946ce1bf20985afec7855",
+          "lastSyncedAt": "2026-12-17T10:43:37.045Z"
         }
       ]
     },
