@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:44:14.500Z",
+  "updatedAt": "2026-12-17T10:44:27.124Z",
   "problems": [
     {
       "frontendId": "37",
@@ -184,6 +184,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "5f8236886d216282d88b8e88bdaccb3fed4d53c6",
           "lastSyncedAt": "2026-12-17T10:17:35.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0645-set-mismatch.js",
+          "path": "0645-set-mismatch/0645-set-mismatch.js",
+          "sha": "9026271cbcc44f3b35fe50957bd15e62a2687c8f",
+          "lastSyncedAt": "2026-12-17T10:44:27.124Z"
         }
       ]
     },
