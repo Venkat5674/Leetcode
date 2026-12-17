@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-16T03:10:43.257Z",
+  "updatedAt": "2026-12-17T10:01:50.938Z",
   "problems": [
     {
       "frontendId": "912",
@@ -103,7 +103,7 @@
           "filename": "3947-maximum-number-of-items-from-sale-ii.java",
           "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.java",
           "sha": "11e6a25cffe3b02f1c74fbb59ed1bc118e581677",
-          "lastSyncedAt": "2026-12-16T03:10:14.775Z"
+          "lastSyncedAt": "2026-12-17T10:01:50.938Z"
         }
       ]
     }
