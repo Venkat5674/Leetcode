@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:39:42.982Z",
+  "updatedAt": "2026-12-17T10:40:31.686Z",
   "problems": [
     {
       "frontendId": "34",
@@ -224,6 +224,26 @@
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "3738f5bae25642dca63e9fee8b2944847736ad99",
           "lastSyncedAt": "2026-12-17T10:25:06.450Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "215",
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "problemName": "0215-kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "folderPath": "0215-kth-largest-element-in-an-array/",
+      "readmePath": "0215-kth-largest-element-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0215-kth-largest-element-in-an-array.js",
+          "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.js",
+          "sha": "b3a530df26591d17c0a3b08cd9dab176112dd3d9",
+          "lastSyncedAt": "2026-12-17T10:40:31.686Z"
         }
       ]
     },
