@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T10:49:48.331Z",
+  "updatedAt": "2026-12-17T11:01:28.186Z",
   "problems": [
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0412-fizz-buzz.js",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.js",
+          "sha": "2cb100fa68f70e82fbdc5d88bc06b1ab676a83a2",
+          "lastSyncedAt": "2026-12-17T11:01:28.186Z"
+        }
+      ]
+    },
     {
       "frontendId": "1606",
       "title": "Find Servers That Handled Most Number of Requests",
