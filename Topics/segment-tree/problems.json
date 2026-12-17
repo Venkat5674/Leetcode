@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-17T11:06:42.976Z",
+  "updatedAt": "2026-12-17T11:17:56.095Z",
   "problems": [
     {
       "frontendId": "2213",
@@ -84,6 +84,26 @@
           "path": "3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.java",
           "sha": "d5c7d8d0f24e6f7eba0a06e17e0c638501f71885",
           "lastSyncedAt": "2026-12-17T10:26:26.872Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3501",
+      "title": "Maximize Active Section with Trade II",
+      "slug": "maximize-active-section-with-trade-ii",
+      "problemName": "3501-maximize-active-section-with-trade-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-active-section-with-trade-ii/",
+      "folderPath": "3501-maximize-active-section-with-trade-ii/",
+      "readmePath": "3501-maximize-active-section-with-trade-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3501-maximize-active-section-with-trade-ii.java",
+          "path": "3501-maximize-active-section-with-trade-ii/3501-maximize-active-section-with-trade-ii.java",
+          "sha": "8c6a57d45f69a272cdda48ef110921f42245507e",
+          "lastSyncedAt": "2026-12-17T11:17:56.095Z"
         }
       ]
     },
