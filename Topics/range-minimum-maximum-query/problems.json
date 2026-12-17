@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "range-minimum-maximum-query",
+    "name": "Range Minimum/Maximum Query",
+    "tagId": "122086"
+  },
+  "updatedAt": "2026-12-17T11:21:57.859Z",
+  "problems": [
+    {
+      "frontendId": "239",
+      "title": "Sliding Window Maximum",
+      "slug": "sliding-window-maximum",
+      "problemName": "0239-sliding-window-maximum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
+      "folderPath": "0239-sliding-window-maximum/",
+      "readmePath": "0239-sliding-window-maximum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0239-sliding-window-maximum.java",
+          "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.java",
+          "sha": "dad8a7cec7b32f1586aba0dd774e2b5cd8e6f603",
+          "lastSyncedAt": "2026-12-17T11:21:57.859Z"
+        }
+      ]
+    }
+  ]
+}
