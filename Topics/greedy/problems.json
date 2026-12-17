@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T10:52:13.400Z",
+  "updatedAt": "2026-12-17T10:59:11.176Z",
   "problems": [
     {
       "frontendId": "55",
@@ -264,6 +264,26 @@
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "28c20db802263155958ec4ab651a601a051e7cb7",
           "lastSyncedAt": "2026-12-17T10:19:27.860Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2091",
+      "title": "Removing Minimum and Maximum From Array",
+      "slug": "removing-minimum-and-maximum-from-array",
+      "problemName": "2091-removing-minimum-and-maximum-from-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/removing-minimum-and-maximum-from-array/",
+      "folderPath": "2091-removing-minimum-and-maximum-from-array/",
+      "readmePath": "2091-removing-minimum-and-maximum-from-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2091-removing-minimum-and-maximum-from-array.java",
+          "path": "2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.java",
+          "sha": "e42665248f0bafeda272e1061a41aa0844bf59b7",
+          "lastSyncedAt": "2026-12-17T10:59:11.176Z"
         }
       ]
     },
