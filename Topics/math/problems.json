@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:28:26.804Z",
+  "updatedAt": "2026-12-17T11:29:34.673Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1084,6 +1084,26 @@
           "path": "3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.java",
           "sha": "b90208c6a79b38773b6497af0a7168c3623ac1d3",
           "lastSyncedAt": "2026-12-17T10:48:43.693Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3559",
+      "title": "Number of Ways to Assign Edge Weights II",
+      "slug": "number-of-ways-to-assign-edge-weights-ii",
+      "problemName": "3559-number-of-ways-to-assign-edge-weights-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii/",
+      "folderPath": "3559-number-of-ways-to-assign-edge-weights-ii/",
+      "readmePath": "3559-number-of-ways-to-assign-edge-weights-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3559-number-of-ways-to-assign-edge-weights-ii.java",
+          "path": "3559-number-of-ways-to-assign-edge-weights-ii/3559-number-of-ways-to-assign-edge-weights-ii.java",
+          "sha": "e1d062b370af8f47d415f35a0e47c98b8ca596a6",
+          "lastSyncedAt": "2026-12-17T11:29:34.673Z"
         }
       ]
     },
