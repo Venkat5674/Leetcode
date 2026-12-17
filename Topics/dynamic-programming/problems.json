@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:39:08.883Z",
+  "updatedAt": "2026-12-17T11:42:31.233Z",
   "problems": [
     {
       "frontendId": "5",
@@ -664,6 +664,26 @@
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
           "sha": "51467711eec55fbd35ef418c855b87f5367703e5",
           "lastSyncedAt": "2026-12-17T10:46:41.438Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2463",
+      "title": "Minimum Total Distance Traveled",
+      "slug": "minimum-total-distance-traveled",
+      "problemName": "2463-minimum-total-distance-traveled",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-total-distance-traveled/",
+      "folderPath": "2463-minimum-total-distance-traveled/",
+      "readmePath": "2463-minimum-total-distance-traveled/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2463-minimum-total-distance-traveled.java",
+          "path": "2463-minimum-total-distance-traveled/2463-minimum-total-distance-traveled.java",
+          "sha": "3e2bcc3eb593002567c0ae6de6100a3077747dee",
+          "lastSyncedAt": "2026-12-17T11:42:31.233Z"
         }
       ]
     },
