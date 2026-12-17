@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T11:16:15.550Z",
+  "updatedAt": "2026-12-17T11:23:26.935Z",
   "problems": [
     {
       "frontendId": "78",
@@ -284,6 +284,26 @@
           "path": "3513-number-of-unique-xor-triplets-i/3513-number-of-unique-xor-triplets-i.java",
           "sha": "6e1c93309964b1d7ccbdbe92b5fa0f9992a88a7f",
           "lastSyncedAt": "2026-12-17T11:16:15.550Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3534",
+      "title": "Path Existence Queries in a Graph II",
+      "slug": "path-existence-queries-in-a-graph-ii",
+      "problemName": "3534-path-existence-queries-in-a-graph-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/path-existence-queries-in-a-graph-ii/",
+      "folderPath": "3534-path-existence-queries-in-a-graph-ii/",
+      "readmePath": "3534-path-existence-queries-in-a-graph-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3534-path-existence-queries-in-a-graph-ii.java",
+          "path": "3534-path-existence-queries-in-a-graph-ii/3534-path-existence-queries-in-a-graph-ii.java",
+          "sha": "542dce5f941406c7707fc436c225ff84650a3323",
+          "lastSyncedAt": "2026-12-17T11:23:26.935Z"
         }
       ]
     },
