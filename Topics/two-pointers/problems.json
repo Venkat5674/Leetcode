@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T10:52:13.400Z",
+  "updatedAt": "2026-12-17T10:57:47.243Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0189-rotate-array/0189-rotate-array.java",
           "sha": "41e93d822cc265bbe309230b890aa3d8ef7fb6f3",
           "lastSyncedAt": "2026-12-17T10:29:29.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "0350-intersection-of-two-arrays-ii/",
+      "readmePath": "0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0350-intersection-of-two-arrays-ii.js",
+          "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
+          "sha": "9f30b1433d8d064e47ee3e67e8442f86bc4d1dc9",
+          "lastSyncedAt": "2026-12-17T10:57:47.243Z"
         }
       ]
     },
