@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:29:48.668Z",
+  "updatedAt": "2026-12-17T10:29:59.435Z",
   "problems": [
     {
       "frontendId": "34",
@@ -564,6 +564,26 @@
           "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
           "sha": "f7c9349504781c046372b9e2bc04291de2988a03",
           "lastSyncedAt": "2026-12-17T10:26:06.950Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1534",
+      "title": "Count Good Triplets",
+      "slug": "count-good-triplets",
+      "problemName": "1534-count-good-triplets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-triplets/",
+      "folderPath": "1534-count-good-triplets/",
+      "readmePath": "1534-count-good-triplets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1534-count-good-triplets.java",
+          "path": "1534-count-good-triplets/1534-count-good-triplets.java",
+          "sha": "c65d1b334c99b8842ec8757f3e653215152a5e40",
+          "lastSyncedAt": "2026-12-17T10:29:59.435Z"
         }
       ]
     },
