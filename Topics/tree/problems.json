@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T10:55:40.867Z",
+  "updatedAt": "2026-12-17T10:55:55.351Z",
   "problems": [
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "0112-path-sum/",
+      "readmePath": "0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0112-path-sum.java",
+          "path": "0112-path-sum/0112-path-sum.java",
+          "sha": "6da21d377a00b08f414e2928aee2b795524e08c3",
+          "lastSyncedAt": "2026-12-17T10:55:55.351Z"
+        }
+      ]
+    },
     {
       "frontendId": "145",
       "title": "Binary Tree Postorder Traversal",
