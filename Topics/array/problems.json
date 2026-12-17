@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:28:17.074Z",
+  "updatedAt": "2026-12-17T10:28:29.239Z",
   "problems": [
     {
       "frontendId": "34",
@@ -883,7 +883,7 @@
           "filename": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "2de9a4dd884a3e1e44dbedf9dbfc9542c8f2d795",
-          "lastSyncedAt": "2026-12-17T10:08:17.844Z"
+          "lastSyncedAt": "2026-12-17T10:28:29.239Z"
         }
       ]
     },
