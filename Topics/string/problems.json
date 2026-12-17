@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:50:58.039Z",
+  "updatedAt": "2026-12-17T10:51:08.678Z",
   "problems": [
     {
       "frontendId": "3",
@@ -304,6 +304,26 @@
           "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
           "sha": "f8d668046d6ca2a9e95268e029d286f0bcb55cd0",
           "lastSyncedAt": "2026-12-17T10:43:21.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "0692-top-k-frequent-words/",
+      "readmePath": "0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0692-top-k-frequent-words.js",
+          "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.js",
+          "sha": "16162ff981861470804b158a9864a947f2bed798",
+          "lastSyncedAt": "2026-12-17T10:51:08.678Z"
         }
       ]
     },
