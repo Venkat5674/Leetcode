@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:41:02.084Z",
+  "updatedAt": "2026-12-17T10:41:14.466Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.java",
           "sha": "dde951626aa44f15d84f79ccfa32c43d19cb17fc",
           "lastSyncedAt": "2026-12-17T10:36:37.554Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "884",
+      "title": "Uncommon Words from Two Sentences",
+      "slug": "uncommon-words-from-two-sentences",
+      "problemName": "0884-uncommon-words-from-two-sentences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/uncommon-words-from-two-sentences/",
+      "folderPath": "0884-uncommon-words-from-two-sentences/",
+      "readmePath": "0884-uncommon-words-from-two-sentences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0884-uncommon-words-from-two-sentences.js",
+          "path": "0884-uncommon-words-from-two-sentences/0884-uncommon-words-from-two-sentences.js",
+          "sha": "1d123e89cc0ce578bac22677788b2c63ef5b8354",
+          "lastSyncedAt": "2026-12-17T10:41:14.466Z"
         }
       ]
     },
