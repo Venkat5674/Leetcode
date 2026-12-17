@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:47:52.837Z",
+  "updatedAt": "2026-12-17T11:48:05.301Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3744,6 +3744,26 @@
           "path": "2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.js",
           "sha": "628a0e8c8fef7b2268b7932666661c4ddcc832f9",
           "lastSyncedAt": "2026-12-17T10:37:04.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2906",
+      "title": "Construct Product Matrix",
+      "slug": "construct-product-matrix",
+      "problemName": "2906-construct-product-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-product-matrix/",
+      "folderPath": "2906-construct-product-matrix/",
+      "readmePath": "2906-construct-product-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2906-construct-product-matrix.java",
+          "path": "2906-construct-product-matrix/2906-construct-product-matrix.java",
+          "sha": "fce01150141cb9ea25f60ba18b03900579dc4361",
+          "lastSyncedAt": "2026-12-17T11:48:05.301Z"
         }
       ]
     },
