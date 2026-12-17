@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:43:48.039Z",
+  "updatedAt": "2026-12-17T11:44:03.426Z",
   "problems": [
     {
       "frontendId": "67",
@@ -124,6 +124,26 @@
           "path": "1914-cyclically-rotating-a-grid/1914-cyclically-rotating-a-grid.java",
           "sha": "159f2a1505852ce41dbff0ba7e504e8afc0ae6cd",
           "lastSyncedAt": "2026-12-17T11:37:16.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2069",
+      "title": "Walking Robot Simulation II",
+      "slug": "walking-robot-simulation-ii",
+      "problemName": "2069-walking-robot-simulation-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/walking-robot-simulation-ii/",
+      "folderPath": "2069-walking-robot-simulation-ii/",
+      "readmePath": "2069-walking-robot-simulation-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2069-walking-robot-simulation-ii.java",
+          "path": "2069-walking-robot-simulation-ii/2069-walking-robot-simulation-ii.java",
+          "sha": "81c57f5cca53094192e82713c5c18e1ae7ec8d6d",
+          "lastSyncedAt": "2026-12-17T11:44:03.426Z"
         }
       ]
     },
