@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:35:44.850Z",
+  "updatedAt": "2026-12-17T10:36:37.554Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.js",
           "sha": "830dbbf7278251d699304f3a7bb38abb62c16b03",
           "lastSyncedAt": "2026-12-17T10:28:45.130Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "434",
+      "title": "Number of Segments in a String",
+      "slug": "number-of-segments-in-a-string",
+      "problemName": "0434-number-of-segments-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-segments-in-a-string/",
+      "folderPath": "0434-number-of-segments-in-a-string/",
+      "readmePath": "0434-number-of-segments-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0434-number-of-segments-in-a-string.java",
+          "path": "0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.java",
+          "sha": "dde951626aa44f15d84f79ccfa32c43d19cb17fc",
+          "lastSyncedAt": "2026-12-17T10:36:37.554Z"
         }
       ]
     },
