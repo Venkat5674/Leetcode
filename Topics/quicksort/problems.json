@@ -5,7 +5,7 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-12-16T03:09:59.370Z",
+  "updatedAt": "2026-12-17T10:01:29.917Z",
   "problems": [
     {
       "frontendId": "455",
@@ -23,7 +23,7 @@
           "filename": "0455-assign-cookies.java",
           "path": "0455-assign-cookies/0455-assign-cookies.java",
           "sha": "da514f03e188e849d3620de762389cea1781c281",
-          "lastSyncedAt": "2026-12-16T03:09:59.370Z"
+          "lastSyncedAt": "2026-12-17T10:01:29.917Z"
         }
       ]
     }
