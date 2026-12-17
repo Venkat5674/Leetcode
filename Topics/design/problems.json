@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-17T10:24:19.954Z",
+  "updatedAt": "2026-12-17T10:34:11.472Z",
   "problems": [
     {
       "frontendId": "225",
@@ -44,6 +44,26 @@
           "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "994fb2c0150b27237218f9a57c2b644496b6a1d4",
           "lastSyncedAt": "2026-12-17T10:24:19.954Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0705-design-hashset.java",
+          "path": "0705-design-hashset/0705-design-hashset.java",
+          "sha": "6856417abd9d4e5af8e42b1eda91444d5b8dab05",
+          "lastSyncedAt": "2026-12-17T10:34:11.472Z"
         }
       ]
     },
