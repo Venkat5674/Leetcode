@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T11:26:20.897Z",
+  "updatedAt": "2026-12-17T11:27:59.250Z",
   "problems": [
     {
       "frontendId": "11",
@@ -304,6 +304,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.js",
           "sha": "930c47b65a45a334f43362e2edda8746d2bf1514",
           "lastSyncedAt": "2026-12-17T10:39:11.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1833",
+      "title": "Maximum Ice Cream Bars",
+      "slug": "maximum-ice-cream-bars",
+      "problemName": "1833-maximum-ice-cream-bars",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-ice-cream-bars/",
+      "folderPath": "1833-maximum-ice-cream-bars/",
+      "readmePath": "1833-maximum-ice-cream-bars/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1833-maximum-ice-cream-bars.java",
+          "path": "1833-maximum-ice-cream-bars/1833-maximum-ice-cream-bars.java",
+          "sha": "b2a68057f93bc2cc995dcdebe9344d5904f55e1f",
+          "lastSyncedAt": "2026-12-17T11:27:59.250Z"
         }
       ]
     },
