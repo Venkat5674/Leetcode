@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:38:45.874Z",
+  "updatedAt": "2026-12-17T11:39:22.900Z",
   "problems": [
     {
       "frontendId": "7",
@@ -844,6 +844,26 @@
           "path": "2029-stone-game-ix/2029-stone-game-ix.java",
           "sha": "7831415ac1b7944810d5b1a3aceb790638ae3d07",
           "lastSyncedAt": "2026-12-17T11:05:26.485Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2033",
+      "title": "Minimum Operations to Make a Uni-Value Grid",
+      "slug": "minimum-operations-to-make-a-uni-value-grid",
+      "problemName": "2033-minimum-operations-to-make-a-uni-value-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/",
+      "folderPath": "2033-minimum-operations-to-make-a-uni-value-grid/",
+      "readmePath": "2033-minimum-operations-to-make-a-uni-value-grid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2033-minimum-operations-to-make-a-uni-value-grid.java",
+          "path": "2033-minimum-operations-to-make-a-uni-value-grid/2033-minimum-operations-to-make-a-uni-value-grid.java",
+          "sha": "cb4015e31fac57f1c71d3d799e889b1466cd6e3d",
+          "lastSyncedAt": "2026-12-17T11:39:22.900Z"
         }
       ]
     },
