@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T11:40:26.573Z",
+  "updatedAt": "2026-12-17T12:00:54.692Z",
   "problems": [
     {
       "frontendId": "229",
@@ -604,6 +604,26 @@
           "path": "3518-smallest-palindromic-rearrangement-ii/3518-smallest-palindromic-rearrangement-ii.java",
           "sha": "689815d09ebe6deb8bacaf7c268be93b38487124",
           "lastSyncedAt": "2026-12-17T11:12:52.957Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3713",
+      "title": "Longest Balanced Substring I",
+      "slug": "longest-balanced-substring-i",
+      "problemName": "3713-longest-balanced-substring-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-substring-i/",
+      "folderPath": "3713-longest-balanced-substring-i/",
+      "readmePath": "3713-longest-balanced-substring-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3713-longest-balanced-substring-i.java",
+          "path": "3713-longest-balanced-substring-i/3713-longest-balanced-substring-i.java",
+          "sha": "4e09df2115efc023e3f80624ee7eadf226b894f4",
+          "lastSyncedAt": "2026-12-17T12:00:54.692Z"
         }
       ]
     },
