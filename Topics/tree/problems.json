@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T11:56:59.388Z",
+  "updatedAt": "2026-12-17T11:59:17.322Z",
   "problems": [
     {
       "frontendId": "100",
@@ -284,6 +284,26 @@
           "path": "3559-number-of-ways-to-assign-edge-weights-ii/3559-number-of-ways-to-assign-edge-weights-ii.java",
           "sha": "e1d062b370af8f47d415f35a0e47c98b8ca596a6",
           "lastSyncedAt": "2026-12-17T11:29:34.673Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3562",
+      "title": "Maximum Profit from Trading Stocks with Discounts",
+      "slug": "maximum-profit-from-trading-stocks-with-discounts",
+      "problemName": "3562-maximum-profit-from-trading-stocks-with-discounts",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-trading-stocks-with-discounts/",
+      "folderPath": "3562-maximum-profit-from-trading-stocks-with-discounts/",
+      "readmePath": "3562-maximum-profit-from-trading-stocks-with-discounts/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3562-maximum-profit-from-trading-stocks-with-discounts.java",
+          "path": "3562-maximum-profit-from-trading-stocks-with-discounts/3562-maximum-profit-from-trading-stocks-with-discounts.java",
+          "sha": "327b3b40be50809947d717deb7b22a61d5234199",
+          "lastSyncedAt": "2026-12-17T11:59:17.322Z"
         }
       ]
     },
