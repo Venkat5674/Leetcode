@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:00:43.930Z",
+  "updatedAt": "2026-12-17T10:01:13.325Z",
   "problems": [
     {
       "frontendId": "34",
@@ -383,7 +383,7 @@
           "filename": "1357-apply-discount-every-n-orders.java",
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "d3b5c7cdcb9c7175dbc8063087823447d9dce4de",
-          "lastSyncedAt": "2026-12-16T03:09:46.939Z"
+          "lastSyncedAt": "2026-12-17T10:01:13.325Z"
         }
       ]
     },
