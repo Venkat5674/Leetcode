@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T12:03:44.902Z",
+  "updatedAt": "2026-12-17T12:04:08.557Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5164,6 +5164,26 @@
           "path": "3635-earliest-finish-time-for-land-and-water-rides-ii/3635-earliest-finish-time-for-land-and-water-rides-ii.java",
           "sha": "6095347a9907fe6bd9f3af6b6e3de8299e95291c",
           "lastSyncedAt": "2026-12-17T11:31:15.553Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3637",
+      "title": "Trionic Array I",
+      "slug": "trionic-array-i",
+      "problemName": "3637-trionic-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/trionic-array-i/",
+      "folderPath": "3637-trionic-array-i/",
+      "readmePath": "3637-trionic-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3637-trionic-array-i.java",
+          "path": "3637-trionic-array-i/3637-trionic-array-i.java",
+          "sha": "b56f1a207be62a52682b0270d5c1744c5d7bd7af",
+          "lastSyncedAt": "2026-12-17T12:04:08.557Z"
         }
       ]
     },
