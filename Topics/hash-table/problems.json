@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:50:07.533Z",
+  "updatedAt": "2026-12-17T10:50:22.687Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.js",
           "sha": "1f5bb216eaf7887320f5a3d8789876c2bfd38d2a",
           "lastSyncedAt": "2026-12-17T10:42:02.189Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "problemName": "0424-longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "folderPath": "0424-longest-repeating-character-replacement/",
+      "readmePath": "0424-longest-repeating-character-replacement/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0424-longest-repeating-character-replacement.js",
+          "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.js",
+          "sha": "a7870ed783ec85be07e7d3be368c94845aeb754e",
+          "lastSyncedAt": "2026-12-17T10:50:22.687Z"
         }
       ]
     },
