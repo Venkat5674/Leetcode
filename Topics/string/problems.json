@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:28:42.969Z",
+  "updatedAt": "2026-12-17T11:28:52.911Z",
   "problems": [
     {
       "frontendId": "3",
@@ -2064,6 +2064,26 @@
           "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
           "sha": "74055d8897c45ac93be15293f76c935469b6a5fc",
           "lastSyncedAt": "2026-12-17T10:19:53.219Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3612",
+      "title": "Process String with Special Operations I",
+      "slug": "process-string-with-special-operations-i",
+      "problemName": "3612-process-string-with-special-operations-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/process-string-with-special-operations-i/",
+      "folderPath": "3612-process-string-with-special-operations-i/",
+      "readmePath": "3612-process-string-with-special-operations-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3612-process-string-with-special-operations-i.java",
+          "path": "3612-process-string-with-special-operations-i/3612-process-string-with-special-operations-i.java",
+          "sha": "462982abaef59fad931abfbd436c6436bb704c7c",
+          "lastSyncedAt": "2026-12-17T11:28:52.911Z"
         }
       ]
     },
