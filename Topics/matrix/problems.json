@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:48:17.853Z",
+  "updatedAt": "2026-12-17T11:48:29.467Z",
   "problems": [
     {
       "frontendId": "37",
@@ -244,6 +244,26 @@
           "path": "1861-rotating-the-box/1861-rotating-the-box.java",
           "sha": "472a1621d89a7c86a95aa76e45d3c17ab4adece9",
           "lastSyncedAt": "2026-12-17T11:37:57.116Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1886",
+      "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+      "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+      "problemName": "1886-determine-whether-matrix-can-be-obtained-by-rotation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/",
+      "folderPath": "1886-determine-whether-matrix-can-be-obtained-by-rotation/",
+      "readmePath": "1886-determine-whether-matrix-can-be-obtained-by-rotation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1886-determine-whether-matrix-can-be-obtained-by-rotation.java",
+          "path": "1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java",
+          "sha": "7a8943403fc7a50d52af1b6ac0b00d0b9d92bde9",
+          "lastSyncedAt": "2026-12-17T11:48:29.467Z"
         }
       ]
     },
