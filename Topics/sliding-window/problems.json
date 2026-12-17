@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T11:25:57.034Z",
+  "updatedAt": "2026-12-17T11:33:25.985Z",
   "problems": [
     {
       "frontendId": "3",
@@ -424,6 +424,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
           "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
           "lastSyncedAt": "2026-12-17T10:39:26.936Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1871",
+      "title": "Jump Game VII",
+      "slug": "jump-game-vii",
+      "problemName": "1871-jump-game-vii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-vii/",
+      "folderPath": "1871-jump-game-vii/",
+      "readmePath": "1871-jump-game-vii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1871-jump-game-vii.java",
+          "path": "1871-jump-game-vii/1871-jump-game-vii.java",
+          "sha": "3f297e9bd9f53acf828166671b4c1a48ac9b76f8",
+          "lastSyncedAt": "2026-12-17T11:33:25.985Z"
         }
       ]
     },
