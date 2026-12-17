@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:14:12.316Z",
+  "updatedAt": "2026-12-17T11:14:24.755Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0189-rotate-array/0189-rotate-array.java",
           "sha": "41e93d822cc265bbe309230b890aa3d8ef7fb6f3",
           "lastSyncedAt": "2026-12-17T10:29:29.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0202-happy-number.java",
+          "path": "0202-happy-number/0202-happy-number.java",
+          "sha": "f5dab00114b5cb9e6721e876228c17ef91f97b98",
+          "lastSyncedAt": "2026-12-17T11:14:24.755Z"
         }
       ]
     },
