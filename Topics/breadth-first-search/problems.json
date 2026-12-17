@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T10:32:01.494Z",
+  "updatedAt": "2026-12-17T10:41:02.084Z",
   "problems": [
+    {
+      "frontendId": "301",
+      "title": "Remove Invalid Parentheses",
+      "slug": "remove-invalid-parentheses",
+      "problemName": "0301-remove-invalid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-invalid-parentheses/",
+      "folderPath": "0301-remove-invalid-parentheses/",
+      "readmePath": "0301-remove-invalid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0301-remove-invalid-parentheses.js",
+          "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
+          "sha": "633ca2dc6b0e8429b24f296ef223eec370bc7212",
+          "lastSyncedAt": "2026-12-17T10:41:02.084Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
