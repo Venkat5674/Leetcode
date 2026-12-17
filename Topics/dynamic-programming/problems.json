@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T12:00:22.765Z",
+  "updatedAt": "2026-12-17T12:02:27.398Z",
   "problems": [
     {
       "frontendId": "5",
@@ -644,6 +644,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
           "sha": "3fba2be27e1de85b45974067d68388f32eb583a4",
           "lastSyncedAt": "2026-12-17T10:51:49.513Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1653",
+      "title": "Minimum Deletions to Make String Balanced",
+      "slug": "minimum-deletions-to-make-string-balanced",
+      "problemName": "1653-minimum-deletions-to-make-string-balanced",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/",
+      "folderPath": "1653-minimum-deletions-to-make-string-balanced/",
+      "readmePath": "1653-minimum-deletions-to-make-string-balanced/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1653-minimum-deletions-to-make-string-balanced.java",
+          "path": "1653-minimum-deletions-to-make-string-balanced/1653-minimum-deletions-to-make-string-balanced.java",
+          "sha": "42c4fa7461f29384f9f0619aa0d350890a0a4946",
+          "lastSyncedAt": "2026-12-17T12:02:27.398Z"
         }
       ]
     },
