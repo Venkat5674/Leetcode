@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:48:38.375Z",
+  "updatedAt": "2026-12-17T11:48:54.473Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5364,6 +5364,26 @@
           "path": "3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.java",
           "sha": "9bf5bee25587fa3ed50f53ab95595e40f839ed84",
           "lastSyncedAt": "2026-12-17T10:56:49.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3877",
+      "title": "Minimum Removals to Achieve Target XOR",
+      "slug": "minimum-removals-to-achieve-target-xor",
+      "problemName": "3877-minimum-removals-to-achieve-target-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-removals-to-achieve-target-xor/",
+      "folderPath": "3877-minimum-removals-to-achieve-target-xor/",
+      "readmePath": "3877-minimum-removals-to-achieve-target-xor/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3877-minimum-removals-to-achieve-target-xor.java",
+          "path": "3877-minimum-removals-to-achieve-target-xor/3877-minimum-removals-to-achieve-target-xor.java",
+          "sha": "34a2afaaca1c6b0db34554a7dc337008b2317668",
+          "lastSyncedAt": "2026-12-17T11:48:54.473Z"
         }
       ]
     },
