@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T12:07:13.087Z",
+  "updatedAt": "2026-12-17T12:08:08.560Z",
   "problems": [
     {
       "frontendId": "15",
@@ -604,6 +604,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "630bc35486926a469bbeeda55edd83a57371b528",
           "lastSyncedAt": "2026-12-17T10:48:24.531Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1200",
+      "title": "Minimum Absolute Difference",
+      "slug": "minimum-absolute-difference",
+      "problemName": "1200-minimum-absolute-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference/",
+      "folderPath": "1200-minimum-absolute-difference/",
+      "readmePath": "1200-minimum-absolute-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1200-minimum-absolute-difference.java",
+          "path": "1200-minimum-absolute-difference/1200-minimum-absolute-difference.java",
+          "sha": "4af252d3a8cabeccb7c034f148fd5a96d9b930d7",
+          "lastSyncedAt": "2026-12-17T12:08:08.560Z"
         }
       ]
     },
