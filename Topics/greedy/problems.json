@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T11:46:42.157Z",
+  "updatedAt": "2026-12-17T11:50:48.731Z",
   "problems": [
     {
       "frontendId": "11",
@@ -344,6 +344,26 @@
           "path": "1665-minimum-initial-energy-to-finish-tasks/1665-minimum-initial-energy-to-finish-tasks.java",
           "sha": "5a383f47701a98a4ac9046896167f3b3daf1ba0b",
           "lastSyncedAt": "2026-12-17T11:36:31.438Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1727",
+      "title": "Largest Submatrix With Rearrangements",
+      "slug": "largest-submatrix-with-rearrangements",
+      "problemName": "1727-largest-submatrix-with-rearrangements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-submatrix-with-rearrangements/",
+      "folderPath": "1727-largest-submatrix-with-rearrangements/",
+      "readmePath": "1727-largest-submatrix-with-rearrangements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1727-largest-submatrix-with-rearrangements.java",
+          "path": "1727-largest-submatrix-with-rearrangements/1727-largest-submatrix-with-rearrangements.java",
+          "sha": "6e5ef3ab9e054a344581716f280a11d0c588cdde",
+          "lastSyncedAt": "2026-12-17T11:50:48.731Z"
         }
       ]
     },
