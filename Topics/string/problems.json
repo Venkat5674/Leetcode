@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:26:11.625Z",
+  "updatedAt": "2026-12-17T11:27:46.432Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1024,6 +1024,26 @@
           "path": "1160-find-words-that-can-be-formed-by-characters/1160-find-words-that-can-be-formed-by-characters.java",
           "sha": "02a60819e0dd3c0aa564cafc5f3143ecc3adfb85",
           "lastSyncedAt": "2026-12-17T10:34:44.166Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1189",
+      "title": "Maximum Number of Balloons",
+      "slug": "maximum-number-of-balloons",
+      "problemName": "1189-maximum-number-of-balloons",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-balloons/",
+      "folderPath": "1189-maximum-number-of-balloons/",
+      "readmePath": "1189-maximum-number-of-balloons/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1189-maximum-number-of-balloons.java",
+          "path": "1189-maximum-number-of-balloons/1189-maximum-number-of-balloons.java",
+          "sha": "152a065e159fe37bbfbff6df32de79dbda4d7e79",
+          "lastSyncedAt": "2026-12-17T11:27:46.432Z"
         }
       ]
     },
