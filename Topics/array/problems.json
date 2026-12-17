@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T13:34:20.383Z",
+  "updatedAt": "2026-12-17T13:35:04.812Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1923,7 +1923,7 @@
           "filename": "1202-smallest-string-with-swaps.java",
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
-          "lastSyncedAt": "2026-12-17T10:20:22.259Z"
+          "lastSyncedAt": "2026-12-17T13:35:04.812Z"
         }
       ]
     },
