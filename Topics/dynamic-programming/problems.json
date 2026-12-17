@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T10:25:42.440Z",
+  "updatedAt": "2026-12-17T10:26:06.950Z",
   "problems": [
     {
       "frontendId": "5",
@@ -83,7 +83,7 @@
           "filename": "1524-number-of-sub-arrays-with-odd-sum.java",
           "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
           "sha": "f7c9349504781c046372b9e2bc04291de2988a03",
-          "lastSyncedAt": "2026-12-17T10:06:02.580Z"
+          "lastSyncedAt": "2026-12-17T10:26:06.950Z"
         }
       ]
     },
