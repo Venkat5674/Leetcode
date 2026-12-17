@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:52:35.262Z",
+  "updatedAt": "2026-12-17T11:53:08.563Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5484,6 +5484,26 @@
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.java",
           "sha": "6724567b4b6e6cab4415a74c56365f8eb4c94ca8",
           "lastSyncedAt": "2026-12-17T10:31:06.155Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3861",
+      "title": "Minimum Capacity Box",
+      "slug": "minimum-capacity-box",
+      "problemName": "3861-minimum-capacity-box",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-capacity-box/",
+      "folderPath": "3861-minimum-capacity-box/",
+      "readmePath": "3861-minimum-capacity-box/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3861-minimum-capacity-box.java",
+          "path": "3861-minimum-capacity-box/3861-minimum-capacity-box.java",
+          "sha": "cb832a8067e7b0f802d0f2eb93e6d0d0ec5f5805",
+          "lastSyncedAt": "2026-12-17T11:53:08.563Z"
         }
       ]
     },
