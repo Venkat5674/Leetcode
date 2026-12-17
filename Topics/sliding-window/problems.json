@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T03:13:19.448Z",
+  "updatedAt": "2026-12-17T10:00:43.930Z",
   "problems": [
     {
       "frontendId": "76",
@@ -63,7 +63,7 @@
           "filename": "0643-maximum-average-subarray-i.js",
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
-          "lastSyncedAt": "2026-12-16T03:09:18.595Z"
+          "lastSyncedAt": "2026-12-17T10:00:43.930Z"
         }
       ]
     },
