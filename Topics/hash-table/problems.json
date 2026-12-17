@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:39:00.710Z",
+  "updatedAt": "2026-12-17T10:39:26.936Z",
   "problems": [
     {
       "frontendId": "37",
@@ -304,6 +304,26 @@
           "path": "1512-number-of-good-pairs/1512-number-of-good-pairs.js",
           "sha": "a771d97f87f4f305134a1c898487dd0aa3d3098a",
           "lastSyncedAt": "2026-12-17T10:36:00.367Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1763-longest-nice-substring.js",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
+          "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
+          "lastSyncedAt": "2026-12-17T10:39:26.936Z"
         }
       ]
     },
