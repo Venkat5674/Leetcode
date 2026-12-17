@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:57:24.656Z",
+  "updatedAt": "2026-12-17T11:00:47.369Z",
   "problems": [
     {
       "frontendId": "7",
@@ -344,6 +344,26 @@
           "path": "1742-maximum-number-of-balls-in-a-box/1742-maximum-number-of-balls-in-a-box.js",
           "sha": "37d73338e44b627833e86a658d398f8640b34969",
           "lastSyncedAt": "2026-12-17T10:52:27.740Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "1872-stone-game-viii/",
+      "readmePath": "1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1872-stone-game-viii.java",
+          "path": "1872-stone-game-viii/1872-stone-game-viii.java",
+          "sha": "cef82f310f1c7c5e61efd0d1875359dcf7fbefab",
+          "lastSyncedAt": "2026-12-17T11:00:47.369Z"
         }
       ]
     },
