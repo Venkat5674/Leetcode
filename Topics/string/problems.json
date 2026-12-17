@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:44:25.983Z",
+  "updatedAt": "2026-12-17T11:44:36.906Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1584,6 +1584,26 @@
           "path": "2068-check-whether-two-strings-are-almost-equivalent/2068-check-whether-two-strings-are-almost-equivalent.js",
           "sha": "4fa336baac7ae04e54f4da71d5eed7d67e0ae388",
           "lastSyncedAt": "2026-12-17T10:40:00.307Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2075",
+      "title": "Decode the Slanted Ciphertext",
+      "slug": "decode-the-slanted-ciphertext",
+      "problemName": "2075-decode-the-slanted-ciphertext",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-the-slanted-ciphertext/",
+      "folderPath": "2075-decode-the-slanted-ciphertext/",
+      "readmePath": "2075-decode-the-slanted-ciphertext/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2075-decode-the-slanted-ciphertext.java",
+          "path": "2075-decode-the-slanted-ciphertext/2075-decode-the-slanted-ciphertext.java",
+          "sha": "f94145e0e1b5c91f3cba462a9f0f1b1c7a342315",
+          "lastSyncedAt": "2026-12-17T11:44:36.906Z"
         }
       ]
     },
