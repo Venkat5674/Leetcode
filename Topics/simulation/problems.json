@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:44:25.983Z",
+  "updatedAt": "2026-12-17T11:44:36.906Z",
   "problems": [
     {
       "frontendId": "67",
@@ -184,6 +184,26 @@
           "path": "2069-walking-robot-simulation-ii/2069-walking-robot-simulation-ii.java",
           "sha": "81c57f5cca53094192e82713c5c18e1ae7ec8d6d",
           "lastSyncedAt": "2026-12-17T11:44:03.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2075",
+      "title": "Decode the Slanted Ciphertext",
+      "slug": "decode-the-slanted-ciphertext",
+      "problemName": "2075-decode-the-slanted-ciphertext",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-the-slanted-ciphertext/",
+      "folderPath": "2075-decode-the-slanted-ciphertext/",
+      "readmePath": "2075-decode-the-slanted-ciphertext/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2075-decode-the-slanted-ciphertext.java",
+          "path": "2075-decode-the-slanted-ciphertext/2075-decode-the-slanted-ciphertext.java",
+          "sha": "f94145e0e1b5c91f3cba462a9f0f1b1c7a342315",
+          "lastSyncedAt": "2026-12-17T11:44:36.906Z"
         }
       ]
     },
