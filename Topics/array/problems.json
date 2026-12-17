@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:53:58.994Z",
+  "updatedAt": "2026-12-17T11:54:44.548Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2444,6 +2444,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "7b340334f4e54f2ab42bee9956ecc8077f56389b",
           "lastSyncedAt": "2026-12-17T10:32:57.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1582",
+      "title": "Special Positions in a Binary Matrix",
+      "slug": "special-positions-in-a-binary-matrix",
+      "problemName": "1582-special-positions-in-a-binary-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/special-positions-in-a-binary-matrix/",
+      "folderPath": "1582-special-positions-in-a-binary-matrix/",
+      "readmePath": "1582-special-positions-in-a-binary-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1582-special-positions-in-a-binary-matrix.java",
+          "path": "1582-special-positions-in-a-binary-matrix/1582-special-positions-in-a-binary-matrix.java",
+          "sha": "6b8b1e302c8d0614af8ac5e11e730dddced8b562",
+          "lastSyncedAt": "2026-12-17T11:54:44.548Z"
         }
       ]
     },
