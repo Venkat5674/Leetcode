@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T10:28:29.239Z",
+  "updatedAt": "2026-12-17T10:39:26.936Z",
   "problems": [
     {
       "frontendId": "76",
@@ -64,6 +64,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.js",
           "sha": "12fc369b037f7cf7a9e36a51ddc514f62edbd62e",
           "lastSyncedAt": "2026-12-17T10:20:40.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "1763-longest-nice-substring/",
+      "readmePath": "1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1763-longest-nice-substring.js",
+          "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
+          "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
+          "lastSyncedAt": "2026-12-17T10:39:26.936Z"
         }
       ]
     },
