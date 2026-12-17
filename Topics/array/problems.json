@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:34:31.666Z",
+  "updatedAt": "2026-12-17T11:34:47.797Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1704,6 +1704,26 @@
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.java",
           "sha": "7d163cefa22738dadeaf18f8c65c9cc3b6b05e40",
           "lastSyncedAt": "2026-12-17T10:49:29.680Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1345",
+      "title": "Jump Game IV",
+      "slug": "jump-game-iv",
+      "problemName": "1345-jump-game-iv",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-iv/",
+      "folderPath": "1345-jump-game-iv/",
+      "readmePath": "1345-jump-game-iv/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1345-jump-game-iv.java",
+          "path": "1345-jump-game-iv/1345-jump-game-iv.java",
+          "sha": "f91cb78535901f459e9298d5100e38743df9d72f",
+          "lastSyncedAt": "2026-12-17T11:34:47.797Z"
         }
       ]
     },
