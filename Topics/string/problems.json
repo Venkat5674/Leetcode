@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:34:44.166Z",
+  "updatedAt": "2026-12-17T10:35:44.850Z",
   "problems": [
     {
       "frontendId": "5",
@@ -264,6 +264,26 @@
           "path": "2409-count-days-spent-together/2409-count-days-spent-together.java",
           "sha": "238b896b41b2ec4fb50b5f981dbb6d974b5add88",
           "lastSyncedAt": "2026-12-17T10:32:14.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2506",
+      "title": "Count Pairs Of Similar Strings",
+      "slug": "count-pairs-of-similar-strings",
+      "problemName": "2506-count-pairs-of-similar-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-of-similar-strings/",
+      "folderPath": "2506-count-pairs-of-similar-strings/",
+      "readmePath": "2506-count-pairs-of-similar-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2506-count-pairs-of-similar-strings.js",
+          "path": "2506-count-pairs-of-similar-strings/2506-count-pairs-of-similar-strings.js",
+          "sha": "2b3289ec94a5b0205e77dbae86d39f4babbfe803",
+          "lastSyncedAt": "2026-12-17T10:35:44.850Z"
         }
       ]
     },
