@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:24:48.977Z",
+  "updatedAt": "2026-12-17T11:25:10.682Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1624,6 +1624,26 @@
           "path": "1288-remove-covered-intervals/1288-remove-covered-intervals.java",
           "sha": "87581dcb15d9c96605ee1d33dd50cbbd7f442869",
           "lastSyncedAt": "2026-12-17T11:24:24.576Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1301",
+      "title": "Number of Paths with Max Score",
+      "slug": "number-of-paths-with-max-score",
+      "problemName": "1301-number-of-paths-with-max-score",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-paths-with-max-score/",
+      "folderPath": "1301-number-of-paths-with-max-score/",
+      "readmePath": "1301-number-of-paths-with-max-score/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1301-number-of-paths-with-max-score.java",
+          "path": "1301-number-of-paths-with-max-score/1301-number-of-paths-with-max-score.java",
+          "sha": "3b27d2eea01e4a885fd47d9eb98d199c65316b61",
+          "lastSyncedAt": "2026-12-17T11:25:10.682Z"
         }
       ]
     },
