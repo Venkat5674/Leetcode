@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:43:01.806Z",
+  "updatedAt": "2026-12-17T11:43:13.196Z",
   "problems": [
     {
       "frontendId": "1",
@@ -4844,6 +4844,26 @@
           "path": "3739-count-subarrays-with-majority-element-ii/3739-count-subarrays-with-majority-element-ii.java",
           "sha": "b64ceb8bb812102a0c3a5a51f573e3f67540233b",
           "lastSyncedAt": "2026-12-17T11:26:45.054Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3741",
+      "title": "Minimum Distance Between Three Equal Elements II",
+      "slug": "minimum-distance-between-three-equal-elements-ii",
+      "problemName": "3741-minimum-distance-between-three-equal-elements-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/",
+      "folderPath": "3741-minimum-distance-between-three-equal-elements-ii/",
+      "readmePath": "3741-minimum-distance-between-three-equal-elements-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3741-minimum-distance-between-three-equal-elements-ii.java",
+          "path": "3741-minimum-distance-between-three-equal-elements-ii/3741-minimum-distance-between-three-equal-elements-ii.java",
+          "sha": "d881497d7f5f6cfa8610e71429196ccd6e7a8c27",
+          "lastSyncedAt": "2026-12-17T11:43:13.196Z"
         }
       ]
     },
