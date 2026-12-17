@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "zero-sum-game",
+    "name": "Zero-Sum Game",
+    "tagId": "122082"
+  },
+  "updatedAt": "2026-12-17T11:00:47.369Z",
+  "problems": [
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "1872-stone-game-viii/",
+      "readmePath": "1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1872-stone-game-viii.java",
+          "path": "1872-stone-game-viii/1872-stone-game-viii.java",
+          "sha": "cef82f310f1c7c5e61efd0d1875359dcf7fbefab",
+          "lastSyncedAt": "2026-12-17T11:00:47.369Z"
+        }
+      ]
+    }
+  ]
+}
