@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:31:05.764Z",
+  "updatedAt": "2026-12-17T11:31:33.362Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1244,6 +1244,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.js",
           "sha": "0c7d048982880fdbc938d77e5bd2cd617c09ae89",
           "lastSyncedAt": "2026-12-17T10:29:21.063Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3751",
+      "title": "Total Waviness of Numbers in Range I",
+      "slug": "total-waviness-of-numbers-in-range-i",
+      "problemName": "3751-total-waviness-of-numbers-in-range-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/",
+      "folderPath": "3751-total-waviness-of-numbers-in-range-i/",
+      "readmePath": "3751-total-waviness-of-numbers-in-range-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3751-total-waviness-of-numbers-in-range-i.java",
+          "path": "3751-total-waviness-of-numbers-in-range-i/3751-total-waviness-of-numbers-in-range-i.java",
+          "sha": "10b845bc09f84ff177b3d7c12212a3a82ed81dd3",
+          "lastSyncedAt": "2026-12-17T11:31:33.362Z"
         }
       ]
     },
