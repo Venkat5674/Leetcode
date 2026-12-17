@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:08:20.277Z",
+  "updatedAt": "2026-12-17T11:10:55.603Z",
   "problems": [
     {
       "frontendId": "88",
@@ -804,6 +804,26 @@
           "path": "3727-maximum-alternating-sum-of-squares/3727-maximum-alternating-sum-of-squares.java",
           "sha": "8ebdc4819e54987312195e2299dd96c577ec004a",
           "lastSyncedAt": "2026-12-17T10:36:53.399Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3731-find-missing-elements.java",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.java",
+          "sha": "8c89fda49e147fcc82420c179aacf27b8f1833bb",
+          "lastSyncedAt": "2026-12-17T11:10:55.603Z"
         }
       ]
     },
