@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:09:48.149Z",
+  "updatedAt": "2026-12-17T11:10:00.618Z",
   "problems": [
     {
       "frontendId": "3",
@@ -464,6 +464,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
           "sha": "726f4bf1b6ace39f6e77c105f0790b302dd459e5",
           "lastSyncedAt": "2026-12-17T10:45:49.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "0567-permutation-in-string/",
+      "readmePath": "0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0567-permutation-in-string.java",
+          "path": "0567-permutation-in-string/0567-permutation-in-string.java",
+          "sha": "3fb0dbdd0e573277af34bf9ca4172294b7aa6cad",
+          "lastSyncedAt": "2026-12-17T11:10:00.618Z"
         }
       ]
     },
