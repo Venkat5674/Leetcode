@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:41:11.760Z",
+  "updatedAt": "2026-12-17T11:41:21.512Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2384,6 +2384,26 @@
           "path": "1695-maximum-erasure-value/1695-maximum-erasure-value.java",
           "sha": "df8236192ed2ece09ff3445cd9736f5d7644b56a",
           "lastSyncedAt": "2026-12-17T11:10:44.102Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1722",
+      "title": "Minimize Hamming Distance After Swap Operations",
+      "slug": "minimize-hamming-distance-after-swap-operations",
+      "problemName": "1722-minimize-hamming-distance-after-swap-operations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimize-hamming-distance-after-swap-operations/",
+      "folderPath": "1722-minimize-hamming-distance-after-swap-operations/",
+      "readmePath": "1722-minimize-hamming-distance-after-swap-operations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1722-minimize-hamming-distance-after-swap-operations.java",
+          "path": "1722-minimize-hamming-distance-after-swap-operations/1722-minimize-hamming-distance-after-swap-operations.java",
+          "sha": "91f3124f1900100fdfbe1fed4c60bc4d66e2c87f",
+          "lastSyncedAt": "2026-12-17T11:41:21.512Z"
         }
       ]
     },
