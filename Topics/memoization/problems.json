@@ -5,8 +5,28 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-17T10:32:57.426Z",
+  "updatedAt": "2026-12-17T12:03:56.576Z",
   "problems": [
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "0070-climbing-stairs/",
+      "readmePath": "0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0070-climbing-stairs.java",
+          "path": "0070-climbing-stairs/0070-climbing-stairs.java",
+          "sha": "f2d2a3bb23c9724503359b21496e7308dc3ff7f7",
+          "lastSyncedAt": "2026-12-17T12:03:56.576Z"
+        }
+      ]
+    },
     {
       "frontendId": "1569",
       "title": "Number of Ways to Reorder Array to Get Same BST",
