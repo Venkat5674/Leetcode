@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-17T10:45:49.739Z",
+  "updatedAt": "2026-12-17T10:46:20.323Z",
   "problems": [
     {
       "frontendId": "215",
@@ -24,6 +24,26 @@
           "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.js",
           "sha": "b3a530df26591d17c0a3b08cd9dab176112dd3d9",
           "lastSyncedAt": "2026-12-17T10:40:31.686Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0347-top-k-frequent-elements.js",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.js",
+          "sha": "c1b2ab7bcb2b2531aedc8a1e64ee12019767c603",
+          "lastSyncedAt": "2026-12-17T10:46:20.323Z"
         }
       ]
     },
