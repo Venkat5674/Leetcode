@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:17:15.905Z",
+  "updatedAt": "2026-12-17T11:17:25.090Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1124,6 +1124,26 @@
           "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.js",
           "sha": "6bf000cf3992bdc9f2bd9873bd57cc4e92c4537d",
           "lastSyncedAt": "2026-12-17T10:50:48.461Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0905-sort-array-by-parity.java",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.java",
+          "sha": "9610a1ee07a54197c6cf8b18a995a3e94c9a68a3",
+          "lastSyncedAt": "2026-12-17T11:17:25.090Z"
         }
       ]
     },
