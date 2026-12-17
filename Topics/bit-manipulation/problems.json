@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T11:03:01.353Z",
+  "updatedAt": "2026-12-17T11:03:17.565Z",
   "problems": [
     {
       "frontendId": "78",
@@ -144,6 +144,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
           "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
           "lastSyncedAt": "2026-12-17T10:39:26.936Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2206",
+      "title": "Divide Array Into Equal Pairs",
+      "slug": "divide-array-into-equal-pairs",
+      "problemName": "2206-divide-array-into-equal-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-array-into-equal-pairs/",
+      "folderPath": "2206-divide-array-into-equal-pairs/",
+      "readmePath": "2206-divide-array-into-equal-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2206-divide-array-into-equal-pairs.java",
+          "path": "2206-divide-array-into-equal-pairs/2206-divide-array-into-equal-pairs.java",
+          "sha": "eccf53562ba675159087c0508ad7a36fc56d8b97",
+          "lastSyncedAt": "2026-12-17T11:03:17.565Z"
         }
       ]
     },
