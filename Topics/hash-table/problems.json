@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:34:47.797Z",
+  "updatedAt": "2026-12-17T11:35:32.641Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1644,6 +1644,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
           "sha": "49ed3f7c06aa262dabe80d53d3cb14437c84ade3",
           "lastSyncedAt": "2026-12-17T10:28:00.387Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2784",
+      "title": "Check if Array is Good",
+      "slug": "check-if-array-is-good",
+      "problemName": "2784-check-if-array-is-good",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-good/",
+      "folderPath": "2784-check-if-array-is-good/",
+      "readmePath": "2784-check-if-array-is-good/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2784-check-if-array-is-good.java",
+          "path": "2784-check-if-array-is-good/2784-check-if-array-is-good.java",
+          "sha": "501ea3d524d7c59fc4e66e8024a00d40fba5bbfc",
+          "lastSyncedAt": "2026-12-17T11:35:32.641Z"
         }
       ]
     },
