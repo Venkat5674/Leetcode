@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:38:07.722Z",
+  "updatedAt": "2026-12-17T11:41:33.639Z",
   "problems": [
     {
       "frontendId": "5",
@@ -764,6 +764,26 @@
           "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.java",
           "sha": "d4898f8b5f87bad0d6412f03b753654c6296e78e",
           "lastSyncedAt": "2026-12-17T11:17:36.346Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1855",
+      "title": "Maximum Distance Between a Pair of Values",
+      "slug": "maximum-distance-between-a-pair-of-values",
+      "problemName": "1855-maximum-distance-between-a-pair-of-values",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/",
+      "folderPath": "1855-maximum-distance-between-a-pair-of-values/",
+      "readmePath": "1855-maximum-distance-between-a-pair-of-values/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1855-maximum-distance-between-a-pair-of-values.java",
+          "path": "1855-maximum-distance-between-a-pair-of-values/1855-maximum-distance-between-a-pair-of-values.java",
+          "sha": "edf53e47387cd2926a7b90c95e7320916b3d8170",
+          "lastSyncedAt": "2026-12-17T11:41:33.639Z"
         }
       ]
     },
