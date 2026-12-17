@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T10:17:48.224Z",
+  "updatedAt": "2026-12-17T10:20:08.549Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -43,7 +43,7 @@
           "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "bc679088d3f9d8b05d400ba3e5d890c34e4da26b",
-          "lastSyncedAt": "2026-12-17T10:00:12.394Z"
+          "lastSyncedAt": "2026-12-17T10:20:08.549Z"
         }
       ]
     },
