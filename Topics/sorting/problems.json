@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T10:40:31.686Z",
+  "updatedAt": "2026-12-17T10:41:26.047Z",
   "problems": [
     {
       "frontendId": "88",
@@ -124,6 +124,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "52f0627a382759f86ef88dcc5ceb8b439acf3019",
           "lastSyncedAt": "2026-12-17T10:29:38.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "747",
+      "title": "Largest Number At Least Twice of Others",
+      "slug": "largest-number-at-least-twice-of-others",
+      "problemName": "0747-largest-number-at-least-twice-of-others",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
+      "folderPath": "0747-largest-number-at-least-twice-of-others/",
+      "readmePath": "0747-largest-number-at-least-twice-of-others/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0747-largest-number-at-least-twice-of-others.js",
+          "path": "0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.js",
+          "sha": "9a8267c7f19ea870dec95e9e0087eeecf68071f2",
+          "lastSyncedAt": "2026-12-17T10:41:26.047Z"
         }
       ]
     },
