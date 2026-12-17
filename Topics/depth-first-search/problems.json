@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-17T10:20:22.259Z",
+  "updatedAt": "2026-12-17T10:23:19.648Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -123,7 +123,7 @@
           "filename": "3331-find-subtree-sizes-after-changes.java",
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
-          "lastSyncedAt": "2026-12-17T10:03:28.010Z"
+          "lastSyncedAt": "2026-12-17T10:23:19.648Z"
         }
       ]
     }
