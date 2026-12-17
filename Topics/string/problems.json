@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:38:09.582Z",
+  "updatedAt": "2026-12-17T10:38:21.854Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "dfce6eeafa06354e3069439dbe64cd99feef531a",
           "lastSyncedAt": "2026-12-17T10:27:25.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1903",
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "problemName": "1903-largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+      "folderPath": "1903-largest-odd-number-in-string/",
+      "readmePath": "1903-largest-odd-number-in-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1903-largest-odd-number-in-string.js",
+          "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.js",
+          "sha": "b32b96919e5ae4e87095735eadc5962420de851d",
+          "lastSyncedAt": "2026-12-17T10:38:21.854Z"
         }
       ]
     },
