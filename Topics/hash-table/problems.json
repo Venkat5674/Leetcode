@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T11:47:52.837Z",
+  "updatedAt": "2026-12-17T11:53:58.994Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1444,6 +1444,26 @@
           "path": "1941-check-if-all-characters-have-equal-number-of-occurrences/1941-check-if-all-characters-have-equal-number-of-occurrences.js",
           "sha": "1a23615623abe1553488715190cd02bb635cd933",
           "lastSyncedAt": "2026-12-17T10:38:09.582Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1980",
+      "title": "Find Unique Binary String",
+      "slug": "find-unique-binary-string",
+      "problemName": "1980-find-unique-binary-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-unique-binary-string/",
+      "folderPath": "1980-find-unique-binary-string/",
+      "readmePath": "1980-find-unique-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1980-find-unique-binary-string.java",
+          "path": "1980-find-unique-binary-string/1980-find-unique-binary-string.java",
+          "sha": "d828f1017857afc02c5e860f1f803448931fad86",
+          "lastSyncedAt": "2026-12-17T11:53:58.994Z"
         }
       ]
     },
