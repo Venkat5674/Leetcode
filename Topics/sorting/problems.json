@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:24:24.576Z",
+  "updatedAt": "2026-12-17T11:26:20.897Z",
   "problems": [
     {
       "frontendId": "15",
@@ -704,6 +704,26 @@
           "path": "1520-maximum-number-of-non-overlapping-substrings/1520-maximum-number-of-non-overlapping-substrings.js",
           "sha": "97c0810171f123fdbe7575ffb3d22f8ad93154b4",
           "lastSyncedAt": "2026-12-17T10:50:07.533Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1846",
+      "title": "Maximum Element After Decreasing and Rearranging",
+      "slug": "maximum-element-after-decreasing-and-rearranging",
+      "problemName": "1846-maximum-element-after-decreasing-and-rearranging",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/",
+      "folderPath": "1846-maximum-element-after-decreasing-and-rearranging/",
+      "readmePath": "1846-maximum-element-after-decreasing-and-rearranging/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1846-maximum-element-after-decreasing-and-rearranging.java",
+          "path": "1846-maximum-element-after-decreasing-and-rearranging/1846-maximum-element-after-decreasing-and-rearranging.java",
+          "sha": "9d7f85a20d6a4607c05c556a3a8fb01a2ecb362e",
+          "lastSyncedAt": "2026-12-17T11:26:20.897Z"
         }
       ]
     },
