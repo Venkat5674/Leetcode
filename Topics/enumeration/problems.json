@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T11:47:25.393Z",
+  "updatedAt": "2026-12-17T12:00:54.692Z",
   "problems": [
     {
       "frontendId": "204",
@@ -244,6 +244,26 @@
           "path": "3548-equal-sum-grid-partition-ii/3548-equal-sum-grid-partition-ii.java",
           "sha": "0e6fc292860b996a35d50875f946f46384316f90",
           "lastSyncedAt": "2026-12-17T11:47:25.393Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3713",
+      "title": "Longest Balanced Substring I",
+      "slug": "longest-balanced-substring-i",
+      "problemName": "3713-longest-balanced-substring-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-substring-i/",
+      "folderPath": "3713-longest-balanced-substring-i/",
+      "readmePath": "3713-longest-balanced-substring-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3713-longest-balanced-substring-i.java",
+          "path": "3713-longest-balanced-substring-i/3713-longest-balanced-substring-i.java",
+          "sha": "4e09df2115efc023e3f80624ee7eadf226b894f4",
+          "lastSyncedAt": "2026-12-17T12:00:54.692Z"
         }
       ]
     },
