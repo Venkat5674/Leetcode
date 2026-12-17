@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:53:50.028Z",
+  "updatedAt": "2026-12-17T11:53:58.994Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2964,6 +2964,26 @@
           "path": "1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.java",
           "sha": "f37db6008b03e4dd795509558546c6a27c0faacc",
           "lastSyncedAt": "2026-12-17T11:20:07.084Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1980",
+      "title": "Find Unique Binary String",
+      "slug": "find-unique-binary-string",
+      "problemName": "1980-find-unique-binary-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-unique-binary-string/",
+      "folderPath": "1980-find-unique-binary-string/",
+      "readmePath": "1980-find-unique-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1980-find-unique-binary-string.java",
+          "path": "1980-find-unique-binary-string/1980-find-unique-binary-string.java",
+          "sha": "d828f1017857afc02c5e860f1f803448931fad86",
+          "lastSyncedAt": "2026-12-17T11:53:58.994Z"
         }
       ]
     },
