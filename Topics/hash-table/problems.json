@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:07:16.370Z",
+  "updatedAt": "2026-12-17T10:07:50.202Z",
   "problems": [
     {
       "frontendId": "76",
@@ -203,7 +203,7 @@
           "filename": "2747-count-zero-request-servers.java",
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
           "sha": "49ed3f7c06aa262dabe80d53d3cb14437c84ade3",
-          "lastSyncedAt": "2026-12-16T03:07:03.709Z"
+          "lastSyncedAt": "2026-12-17T10:07:50.202Z"
         }
       ]
     },
