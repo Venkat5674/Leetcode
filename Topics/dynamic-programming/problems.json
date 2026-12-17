@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T11:46:42.157Z",
+  "updatedAt": "2026-12-17T11:48:17.853Z",
   "problems": [
     {
       "frontendId": "5",
@@ -564,6 +564,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "7b340334f4e54f2ab42bee9956ecc8077f56389b",
           "lastSyncedAt": "2026-12-17T10:32:57.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1594",
+      "title": "Maximum Non Negative Product in a Matrix",
+      "slug": "maximum-non-negative-product-in-a-matrix",
+      "problemName": "1594-maximum-non-negative-product-in-a-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-non-negative-product-in-a-matrix/",
+      "folderPath": "1594-maximum-non-negative-product-in-a-matrix/",
+      "readmePath": "1594-maximum-non-negative-product-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1594-maximum-non-negative-product-in-a-matrix.java",
+          "path": "1594-maximum-non-negative-product-in-a-matrix/1594-maximum-non-negative-product-in-a-matrix.java",
+          "sha": "cccb874cd9979c290ab72deb262bc6407dca0f62",
+          "lastSyncedAt": "2026-12-17T11:48:17.853Z"
         }
       ]
     },
