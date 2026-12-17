@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:46:19.543Z",
+  "updatedAt": "2026-12-17T11:46:42.157Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1904,6 +1904,26 @@
           "path": "2515-shortest-distance-to-target-string-in-a-circular-array/2515-shortest-distance-to-target-string-in-a-circular-array.java",
           "sha": "78fd9e2dbeb6a3007c002103577adc34c02bf1aa",
           "lastSyncedAt": "2026-12-17T11:42:20.815Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2573",
+      "title": "Find the String with LCP",
+      "slug": "find-the-string-with-lcp",
+      "problemName": "2573-find-the-string-with-lcp",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-string-with-lcp/",
+      "folderPath": "2573-find-the-string-with-lcp/",
+      "readmePath": "2573-find-the-string-with-lcp/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2573-find-the-string-with-lcp.java",
+          "path": "2573-find-the-string-with-lcp/2573-find-the-string-with-lcp.java",
+          "sha": "90b525595b77b7c8ec72f3036ca5fb8f601d299d",
+          "lastSyncedAt": "2026-12-17T11:46:42.157Z"
         }
       ]
     },
