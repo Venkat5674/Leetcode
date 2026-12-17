@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:53:08.563Z",
+  "updatedAt": "2026-12-17T11:53:50.028Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2264,6 +2264,26 @@
           "path": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.js",
           "sha": "51035f96ad65ec29bad57b7fe2c4bbc3d15b130b",
           "lastSyncedAt": "2026-12-17T10:51:33.269Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "1480-running-sum-of-1d-array/",
+      "readmePath": "1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "9752790f4cf308774f46bee8c4231088049e4588",
+          "lastSyncedAt": "2026-12-17T11:53:50.028Z"
         }
       ]
     },
