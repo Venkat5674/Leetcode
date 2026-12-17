@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:38:01.667Z",
+  "updatedAt": "2026-12-17T10:38:33.499Z",
   "problems": [
     {
       "frontendId": "34",
@@ -1144,6 +1144,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
           "sha": "49ed3f7c06aa262dabe80d53d3cb14437c84ade3",
           "lastSyncedAt": "2026-12-17T10:28:00.387Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2778",
+      "title": "Sum of Squares of Special Elements ",
+      "slug": "sum-of-squares-of-special-elements",
+      "problemName": "2778-sum-of-squares-of-special-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-squares-of-special-elements/",
+      "folderPath": "2778-sum-of-squares-of-special-elements/",
+      "readmePath": "2778-sum-of-squares-of-special-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2778-sum-of-squares-of-special-elements.js",
+          "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.js",
+          "sha": "42798d4bd4096d073e2560d76bd85fcb5ce92cbe",
+          "lastSyncedAt": "2026-12-17T10:38:33.499Z"
         }
       ]
     },
