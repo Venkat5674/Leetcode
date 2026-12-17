@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T11:28:52.911Z",
+  "updatedAt": "2026-12-17T11:29:23.696Z",
   "problems": [
     {
       "frontendId": "412",
@@ -304,6 +304,26 @@
           "path": "3614-process-string-with-special-operations-ii/3614-process-string-with-special-operations-ii.java",
           "sha": "8ac68562f41a3571039f00d4b0c0943d8f33da4c",
           "lastSyncedAt": "2026-12-17T11:28:42.969Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3838",
+      "title": "Weighted Word Mapping",
+      "slug": "weighted-word-mapping",
+      "problemName": "3838-weighted-word-mapping",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/weighted-word-mapping/",
+      "folderPath": "3838-weighted-word-mapping/",
+      "readmePath": "3838-weighted-word-mapping/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3838-weighted-word-mapping.java",
+          "path": "3838-weighted-word-mapping/3838-weighted-word-mapping.java",
+          "sha": "793d8d4548ef649d6d5d2fbddd7cc9b7397db4f4",
+          "lastSyncedAt": "2026-12-17T11:29:23.696Z"
         }
       ]
     },
