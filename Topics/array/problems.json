@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:04:30.871Z",
+  "updatedAt": "2026-12-17T10:04:39.088Z",
   "problems": [
     {
       "frontendId": "34",
@@ -323,7 +323,7 @@
           "filename": "0922-sort-array-by-parity-ii.js",
           "path": "0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.js",
           "sha": "20a42cf90683408076ad9729b047967950677869",
-          "lastSyncedAt": "2026-12-16T03:12:55.050Z"
+          "lastSyncedAt": "2026-12-17T10:04:39.088Z"
         }
       ]
     },
