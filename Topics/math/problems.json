@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T10:22:41.185Z",
+  "updatedAt": "2026-12-17T10:22:48.130Z",
   "problems": [
     {
       "frontendId": "7",
@@ -123,7 +123,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.java",
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "388c4d328bf298c2b5dd47d0ab2d0544cb7e2164",
-          "lastSyncedAt": "2026-12-17T10:02:53.822Z"
+          "lastSyncedAt": "2026-12-17T10:22:48.130Z"
         }
       ]
     },
