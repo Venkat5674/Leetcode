@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-17T12:05:58.844Z",
+  "updatedAt": "2026-12-17T12:06:24.957Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -124,6 +124,26 @@
           "path": "2685-count-the-number-of-complete-components/2685-count-the-number-of-complete-components.java",
           "sha": "6c12daf976109905d0a0956adbfc28c0cfdc4d54",
           "lastSyncedAt": "2026-12-17T11:23:11.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2976",
+      "title": "Minimum Cost to Convert String I",
+      "slug": "minimum-cost-to-convert-string-i",
+      "problemName": "2976-minimum-cost-to-convert-string-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-convert-string-i/",
+      "folderPath": "2976-minimum-cost-to-convert-string-i/",
+      "readmePath": "2976-minimum-cost-to-convert-string-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2976-minimum-cost-to-convert-string-i.java",
+          "path": "2976-minimum-cost-to-convert-string-i/2976-minimum-cost-to-convert-string-i.java",
+          "sha": "612002dae2306f9d1cd0400307a74b6afdaad1ae",
+          "lastSyncedAt": "2026-12-17T12:06:24.957Z"
         }
       ]
     },
