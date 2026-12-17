@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T11:17:44.624Z",
+  "updatedAt": "2026-12-17T11:18:27.164Z",
   "problems": [
     {
       "frontendId": "5",
@@ -464,6 +464,26 @@
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.java",
           "sha": "848974f228fd591542d0c761520822b3fc4d02b7",
           "lastSyncedAt": "2026-12-17T11:07:32.983Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "845",
+      "title": "Longest Mountain in Array",
+      "slug": "longest-mountain-in-array",
+      "problemName": "0845-longest-mountain-in-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-mountain-in-array/",
+      "folderPath": "0845-longest-mountain-in-array/",
+      "readmePath": "0845-longest-mountain-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0845-longest-mountain-in-array.java",
+          "path": "0845-longest-mountain-in-array/0845-longest-mountain-in-array.java",
+          "sha": "b6a53b35d873fd9f7fee179a738a54ee7741ba06",
+          "lastSyncedAt": "2026-12-17T11:18:27.164Z"
         }
       ]
     },
