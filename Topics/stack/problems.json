@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T12:02:27.398Z",
+  "updatedAt": "2026-12-17T12:03:05.289Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "06d32aa1a1efb86ac891255c83126c5c73d8da58",
           "lastSyncedAt": "2026-12-17T11:18:41.377Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "problemName": "0094-binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+      "folderPath": "0094-binary-tree-inorder-traversal/",
+      "readmePath": "0094-binary-tree-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0094-binary-tree-inorder-traversal.java",
+          "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
+          "sha": "e09c03d782d66bce3efcf0859deda3701bbad74b",
+          "lastSyncedAt": "2026-12-17T12:03:05.289Z"
         }
       ]
     },
