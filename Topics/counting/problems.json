@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:46:20.323Z",
+  "updatedAt": "2026-12-17T10:51:08.678Z",
   "problems": [
     {
       "frontendId": "229",
@@ -64,6 +64,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
           "sha": "726f4bf1b6ace39f6e77c105f0790b302dd459e5",
           "lastSyncedAt": "2026-12-17T10:45:49.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "0692-top-k-frequent-words/",
+      "readmePath": "0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0692-top-k-frequent-words.js",
+          "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.js",
+          "sha": "16162ff981861470804b158a9864a947f2bed798",
+          "lastSyncedAt": "2026-12-17T10:51:08.678Z"
         }
       ]
     },
