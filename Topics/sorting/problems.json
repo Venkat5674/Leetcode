@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T10:44:14.500Z",
+  "updatedAt": "2026-12-17T10:44:27.124Z",
   "problems": [
     {
       "frontendId": "88",
@@ -144,6 +144,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "52f0627a382759f86ef88dcc5ceb8b439acf3019",
           "lastSyncedAt": "2026-12-17T10:29:38.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0645-set-mismatch.js",
+          "path": "0645-set-mismatch/0645-set-mismatch.js",
+          "sha": "9026271cbcc44f3b35fe50957bd15e62a2687c8f",
+          "lastSyncedAt": "2026-12-17T10:44:27.124Z"
         }
       ]
     },
