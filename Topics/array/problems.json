@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:30:05.531Z",
+  "updatedAt": "2026-12-17T11:30:23.581Z",
   "problems": [
     {
       "frontendId": "1",
@@ -3704,6 +3704,26 @@
           "path": "3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.java",
           "sha": "af68bac6ec01c6b31d417751631e9963d940ddd8",
           "lastSyncedAt": "2026-12-17T10:30:17.433Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3689",
+      "title": "Maximum Total Subarray Value I",
+      "slug": "maximum-total-subarray-value-i",
+      "problemName": "3689-maximum-total-subarray-value-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-total-subarray-value-i/",
+      "folderPath": "3689-maximum-total-subarray-value-i/",
+      "readmePath": "3689-maximum-total-subarray-value-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3689-maximum-total-subarray-value-i.java",
+          "path": "3689-maximum-total-subarray-value-i/3689-maximum-total-subarray-value-i.java",
+          "sha": "4bf40a25b723641a04be5d8c5dbb00cb86297263",
+          "lastSyncedAt": "2026-12-17T11:30:23.581Z"
         }
       ]
     },
