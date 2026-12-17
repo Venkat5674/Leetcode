@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:46:26.444Z",
+  "updatedAt": "2026-12-17T11:46:42.157Z",
   "problems": [
     {
       "frontendId": "37",
@@ -324,6 +324,26 @@
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
           "sha": "51467711eec55fbd35ef418c855b87f5367703e5",
           "lastSyncedAt": "2026-12-17T10:46:41.438Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2573",
+      "title": "Find the String with LCP",
+      "slug": "find-the-string-with-lcp",
+      "problemName": "2573-find-the-string-with-lcp",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-string-with-lcp/",
+      "folderPath": "2573-find-the-string-with-lcp/",
+      "readmePath": "2573-find-the-string-with-lcp/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2573-find-the-string-with-lcp.java",
+          "path": "2573-find-the-string-with-lcp/2573-find-the-string-with-lcp.java",
+          "sha": "90b525595b77b7c8ec72f3036ca5fb8f601d299d",
+          "lastSyncedAt": "2026-12-17T11:46:42.157Z"
         }
       ]
     },
