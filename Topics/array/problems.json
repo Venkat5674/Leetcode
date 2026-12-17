@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:32:02.587Z",
+  "updatedAt": "2026-12-17T11:32:14.345Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2524,6 +2524,26 @@
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.java",
           "sha": "09a60e99d94f01e3541f6c1ecebb8470be486724",
           "lastSyncedAt": "2026-12-17T10:30:45.255Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2126",
+      "title": "Destroying Asteroids",
+      "slug": "destroying-asteroids",
+      "problemName": "2126-destroying-asteroids",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/destroying-asteroids/",
+      "folderPath": "2126-destroying-asteroids/",
+      "readmePath": "2126-destroying-asteroids/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2126-destroying-asteroids.java",
+          "path": "2126-destroying-asteroids/2126-destroying-asteroids.java",
+          "sha": "3d5c6e07fd3774167007a84488d74ec75f442d22",
+          "lastSyncedAt": "2026-12-17T11:32:14.345Z"
         }
       ]
     },
