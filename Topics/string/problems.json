@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:25:42.440Z",
+  "updatedAt": "2026-12-17T10:25:51.806Z",
   "problems": [
     {
       "frontendId": "5",
@@ -43,7 +43,7 @@
           "filename": "0076-minimum-window-substring.java",
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "7df47a9a4cb6c91061165937222fc6a5f7c6dd2e",
-          "lastSyncedAt": "2026-12-17T10:05:49.622Z"
+          "lastSyncedAt": "2026-12-17T10:25:51.806Z"
         }
       ]
     },
