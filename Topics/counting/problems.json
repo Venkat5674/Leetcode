@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-17T10:58:52.289Z",
+  "updatedAt": "2026-12-17T11:00:09.869Z",
   "problems": [
     {
       "frontendId": "229",
@@ -464,6 +464,26 @@
           "path": "3184-count-pairs-that-form-a-complete-day-i/3184-count-pairs-that-form-a-complete-day-i.java",
           "sha": "dd6107d41e531ddfb970f9373ef66bed03dcab96",
           "lastSyncedAt": "2026-12-17T10:35:34.213Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3720",
+      "title": "Lexicographically Smallest Permutation Greater Than Target",
+      "slug": "lexicographically-smallest-permutation-greater-than-target",
+      "problemName": "3720-lexicographically-smallest-permutation-greater-than-target",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/",
+      "folderPath": "3720-lexicographically-smallest-permutation-greater-than-target/",
+      "readmePath": "3720-lexicographically-smallest-permutation-greater-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3720-lexicographically-smallest-permutation-greater-than-target.java",
+          "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.java",
+          "sha": "323b52047ad4ea19400d321aa3e7932bc480f7a1",
+          "lastSyncedAt": "2026-12-17T11:00:09.869Z"
         }
       ]
     }
