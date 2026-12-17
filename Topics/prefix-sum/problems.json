@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T11:53:50.028Z",
+  "updatedAt": "2026-12-17T12:00:32.547Z",
   "problems": [
     {
       "frontendId": "209",
@@ -664,6 +664,26 @@
           "path": "3699-number-of-zigzag-arrays-i/3699-number-of-zigzag-arrays-i.java",
           "sha": "2d19d3ac10ed00e2939bde845bc31e1183d298b9",
           "lastSyncedAt": "2026-12-17T11:27:37.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3714",
+      "title": "Longest Balanced Substring II",
+      "slug": "longest-balanced-substring-ii",
+      "problemName": "3714-longest-balanced-substring-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-substring-ii/",
+      "folderPath": "3714-longest-balanced-substring-ii/",
+      "readmePath": "3714-longest-balanced-substring-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3714-longest-balanced-substring-ii.java",
+          "path": "3714-longest-balanced-substring-ii/3714-longest-balanced-substring-ii.java",
+          "sha": "382e06672d03c22e8140896604b6b8b142cbbb25",
+          "lastSyncedAt": "2026-12-17T12:00:32.547Z"
         }
       ]
     },
