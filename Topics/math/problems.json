@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:24:18.064Z",
+  "updatedAt": "2026-12-17T11:27:27.154Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1084,6 +1084,26 @@
           "path": "3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
           "sha": "effaa5bb8e2a75f2b5bf5797f8e648ba4119db7b",
           "lastSyncedAt": "2026-12-17T11:21:43.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3700",
+      "title": "Number of ZigZag Arrays II",
+      "slug": "number-of-zigzag-arrays-ii",
+      "problemName": "3700-number-of-zigzag-arrays-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-zigzag-arrays-ii/",
+      "folderPath": "3700-number-of-zigzag-arrays-ii/",
+      "readmePath": "3700-number-of-zigzag-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3700-number-of-zigzag-arrays-ii.java",
+          "path": "3700-number-of-zigzag-arrays-ii/3700-number-of-zigzag-arrays-ii.java",
+          "sha": "8916617505390cfdf448b1f35d2f33f9dbc86564",
+          "lastSyncedAt": "2026-12-17T11:27:27.154Z"
         }
       ]
     },
