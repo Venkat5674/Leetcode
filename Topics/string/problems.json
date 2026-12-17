@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T10:58:15.174Z",
+  "updatedAt": "2026-12-17T10:58:23.582Z",
   "problems": [
     {
       "frontendId": "3",
@@ -524,6 +524,26 @@
           "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.java",
           "sha": "3b10d3e268eb0a403eed81e770cc9348997d64f1",
           "lastSyncedAt": "2026-12-17T10:54:59.032Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "953",
+      "title": "Verifying an Alien Dictionary",
+      "slug": "verifying-an-alien-dictionary",
+      "problemName": "0953-verifying-an-alien-dictionary",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/verifying-an-alien-dictionary/",
+      "folderPath": "0953-verifying-an-alien-dictionary/",
+      "readmePath": "0953-verifying-an-alien-dictionary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0953-verifying-an-alien-dictionary.js",
+          "path": "0953-verifying-an-alien-dictionary/0953-verifying-an-alien-dictionary.js",
+          "sha": "8d29990799867f6e9008f4305aee833871d50dbf",
+          "lastSyncedAt": "2026-12-17T10:58:23.582Z"
         }
       ]
     },
