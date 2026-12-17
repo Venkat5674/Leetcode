@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-17T11:06:23.891Z",
+  "updatedAt": "2026-12-17T11:06:57.149Z",
   "problems": [
     {
       "frontendId": "20",
@@ -424,6 +424,26 @@
           "path": "2390-removing-stars-from-a-string/2390-removing-stars-from-a-string.js",
           "sha": "6524b73c98a80024355243839640438054ba5a4e",
           "lastSyncedAt": "2026-12-17T10:37:27.043Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2696",
+      "title": "Minimum String Length After Removing Substrings",
+      "slug": "minimum-string-length-after-removing-substrings",
+      "problemName": "2696-minimum-string-length-after-removing-substrings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings/",
+      "folderPath": "2696-minimum-string-length-after-removing-substrings/",
+      "readmePath": "2696-minimum-string-length-after-removing-substrings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2696-minimum-string-length-after-removing-substrings.java",
+          "path": "2696-minimum-string-length-after-removing-substrings/2696-minimum-string-length-after-removing-substrings.java",
+          "sha": "587d8547cfc5bd9799020724a859b6244b57bb67",
+          "lastSyncedAt": "2026-12-17T11:06:57.149Z"
         }
       ]
     },
