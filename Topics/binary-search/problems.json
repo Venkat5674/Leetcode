@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T11:31:46.199Z",
+  "updatedAt": "2026-12-17T11:32:26.043Z",
   "problems": [
     {
       "frontendId": "4",
@@ -504,6 +504,26 @@
           "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.java",
           "sha": "4e74b2d6c610a3e4344b7e6784abc08f010f3eea",
           "lastSyncedAt": "2026-12-17T11:03:01.353Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3161",
+      "title": "Block Placement Queries",
+      "slug": "block-placement-queries",
+      "problemName": "3161-block-placement-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/block-placement-queries/",
+      "folderPath": "3161-block-placement-queries/",
+      "readmePath": "3161-block-placement-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3161-block-placement-queries.java",
+          "path": "3161-block-placement-queries/3161-block-placement-queries.java",
+          "sha": "624f5b2185669685e8d13dbdc89c0b60c1ac7515",
+          "lastSyncedAt": "2026-12-17T11:32:26.043Z"
         }
       ]
     },
