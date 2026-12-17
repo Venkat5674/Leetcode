@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T11:56:14.414Z",
+  "updatedAt": "2026-12-17T13:32:31.151Z",
   "problems": [
     {
       "frontendId": "100",
@@ -343,7 +343,7 @@
           "filename": "1992-find-all-groups-of-farmland.java",
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
-          "lastSyncedAt": "2026-12-17T10:17:48.224Z"
+          "lastSyncedAt": "2026-12-17T13:32:31.151Z"
         }
       ]
     },
