@@ -5,7 +5,7 @@
     "name": "Ordered Set",
     "tagId": "61070"
   },
-  "updatedAt": "2026-12-17T11:06:42.976Z",
+  "updatedAt": "2026-12-17T11:32:26.043Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -44,6 +44,26 @@
           "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.java",
           "sha": "55b785943589a52b79c67ce1915c645de60e3d98",
           "lastSyncedAt": "2026-12-17T11:06:42.976Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3161",
+      "title": "Block Placement Queries",
+      "slug": "block-placement-queries",
+      "problemName": "3161-block-placement-queries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/block-placement-queries/",
+      "folderPath": "3161-block-placement-queries/",
+      "readmePath": "3161-block-placement-queries/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3161-block-placement-queries.java",
+          "path": "3161-block-placement-queries/3161-block-placement-queries.java",
+          "sha": "624f5b2185669685e8d13dbdc89c0b60c1ac7515",
+          "lastSyncedAt": "2026-12-17T11:32:26.043Z"
         }
       ]
     }
