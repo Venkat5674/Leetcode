@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T11:35:32.641Z",
+  "updatedAt": "2026-12-17T11:36:31.438Z",
   "problems": [
     {
       "frontendId": "15",
@@ -724,6 +724,26 @@
           "path": "1520-maximum-number-of-non-overlapping-substrings/1520-maximum-number-of-non-overlapping-substrings.js",
           "sha": "97c0810171f123fdbe7575ffb3d22f8ad93154b4",
           "lastSyncedAt": "2026-12-17T10:50:07.533Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1665",
+      "title": "Minimum Initial Energy to Finish Tasks",
+      "slug": "minimum-initial-energy-to-finish-tasks",
+      "problemName": "1665-minimum-initial-energy-to-finish-tasks",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/",
+      "folderPath": "1665-minimum-initial-energy-to-finish-tasks/",
+      "readmePath": "1665-minimum-initial-energy-to-finish-tasks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1665-minimum-initial-energy-to-finish-tasks.java",
+          "path": "1665-minimum-initial-energy-to-finish-tasks/1665-minimum-initial-energy-to-finish-tasks.java",
+          "sha": "5a383f47701a98a4ac9046896167f3b3daf1ba0b",
+          "lastSyncedAt": "2026-12-17T11:36:31.438Z"
         }
       ]
     },
