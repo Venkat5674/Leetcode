@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:58:38.466Z",
+  "updatedAt": "2026-12-17T12:00:10.485Z",
   "problems": [
     {
       "frontendId": "7",
@@ -524,6 +524,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.java",
           "sha": "f373d6f5b906afc164ce06ea82168570ae905ac4",
           "lastSyncedAt": "2026-12-17T11:08:56.477Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1154",
+      "title": "Day of the Year",
+      "slug": "day-of-the-year",
+      "problemName": "1154-day-of-the-year",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/day-of-the-year/",
+      "folderPath": "1154-day-of-the-year/",
+      "readmePath": "1154-day-of-the-year/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1154-day-of-the-year.java",
+          "path": "1154-day-of-the-year/1154-day-of-the-year.java",
+          "sha": "3e6c41aa6f0e8decb0521f216dacba4735ab9ac7",
+          "lastSyncedAt": "2026-12-17T12:00:10.485Z"
         }
       ]
     },
