@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:38:36.825Z",
+  "updatedAt": "2026-12-17T11:38:45.874Z",
   "problems": [
     {
       "frontendId": "7",
@@ -284,6 +284,26 @@
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.js",
           "sha": "c65dd8c73ae0a8dfb3c37ccdcbcc3fce83d83fd7",
           "lastSyncedAt": "2026-12-17T10:48:17.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "396",
+      "title": "Rotate Function",
+      "slug": "rotate-function",
+      "problemName": "0396-rotate-function",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-function/",
+      "folderPath": "0396-rotate-function/",
+      "readmePath": "0396-rotate-function/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0396-rotate-function.java",
+          "path": "0396-rotate-function/0396-rotate-function.java",
+          "sha": "2cc1ee2ac41c03cd6350a7b0e5c715d2c1e44cb5",
+          "lastSyncedAt": "2026-12-17T11:38:45.874Z"
         }
       ]
     },
