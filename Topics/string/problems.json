@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T06:02:59.179Z",
+  "updatedAt": "2026-12-17T06:03:15.986Z",
   "problems": [
     {
       "frontendId": "5",
@@ -303,7 +303,7 @@
           "filename": "3983-subsequence-after-one-replacement.java",
           "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
           "sha": "97b4362c4d21204f76030a3ac7e043223b2f6182",
-          "lastSyncedAt": "2026-12-16T03:07:39.749Z"
+          "lastSyncedAt": "2026-12-17T06:03:15.986Z"
         }
       ]
     }
