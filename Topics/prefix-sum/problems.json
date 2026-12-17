@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T12:01:11.956Z",
+  "updatedAt": "2026-12-17T12:01:32.200Z",
   "problems": [
     {
       "frontendId": "209",
@@ -684,6 +684,26 @@
           "path": "3714-longest-balanced-substring-ii/3714-longest-balanced-substring-ii.java",
           "sha": "382e06672d03c22e8140896604b6b8b142cbbb25",
           "lastSyncedAt": "2026-12-17T12:00:32.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3719-longest-balanced-subarray-i.java",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.java",
+          "sha": "777a96a4ca73919680253ad98e8297bf15fdc9cd",
+          "lastSyncedAt": "2026-12-17T12:01:32.200Z"
         }
       ]
     },
