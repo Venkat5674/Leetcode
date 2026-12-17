@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T11:40:08.529Z",
+  "updatedAt": "2026-12-17T11:41:47.045Z",
   "problems": [
     {
       "frontendId": "7",
@@ -1484,6 +1484,26 @@
           "path": "3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.java",
           "sha": "733122e0cabdafd33fd3fcf7a2e97f56e9bf8339",
           "lastSyncedAt": "2026-12-17T11:24:06.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3783",
+      "title": "Mirror Distance of an Integer",
+      "slug": "mirror-distance-of-an-integer",
+      "problemName": "3783-mirror-distance-of-an-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/mirror-distance-of-an-integer/",
+      "folderPath": "3783-mirror-distance-of-an-integer/",
+      "readmePath": "3783-mirror-distance-of-an-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3783-mirror-distance-of-an-integer.java",
+          "path": "3783-mirror-distance-of-an-integer/3783-mirror-distance-of-an-integer.java",
+          "sha": "8600eac8115092e521673a0567ad5b6e40fb2b32",
+          "lastSyncedAt": "2026-12-17T11:41:47.045Z"
         }
       ]
     },
