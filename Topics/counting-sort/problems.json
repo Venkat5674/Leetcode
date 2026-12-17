@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-17T11:13:07.735Z",
+  "updatedAt": "2026-12-17T11:27:59.250Z",
   "problems": [
     {
       "frontendId": "912",
@@ -44,6 +44,26 @@
           "path": "1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.js",
           "sha": "f90fa0802643c5b6fee65d0989c2872fa16d175e",
           "lastSyncedAt": "2026-12-17T10:41:47.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1833",
+      "title": "Maximum Ice Cream Bars",
+      "slug": "maximum-ice-cream-bars",
+      "problemName": "1833-maximum-ice-cream-bars",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-ice-cream-bars/",
+      "folderPath": "1833-maximum-ice-cream-bars/",
+      "readmePath": "1833-maximum-ice-cream-bars/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1833-maximum-ice-cream-bars.java",
+          "path": "1833-maximum-ice-cream-bars/1833-maximum-ice-cream-bars.java",
+          "sha": "b2a68057f93bc2cc995dcdebe9344d5904f55e1f",
+          "lastSyncedAt": "2026-12-17T11:27:59.250Z"
         }
       ]
     },
