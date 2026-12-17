@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:50:48.461Z",
+  "updatedAt": "2026-12-17T10:51:08.678Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "0674-longest-continuous-increasing-subsequence/0674-longest-continuous-increasing-subsequence.js",
           "sha": "f0d275742d6e3c5da11c8181811f5d76f24abc06",
           "lastSyncedAt": "2026-12-17T10:42:59.458Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "0692-top-k-frequent-words/",
+      "readmePath": "0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0692-top-k-frequent-words.js",
+          "path": "0692-top-k-frequent-words/0692-top-k-frequent-words.js",
+          "sha": "16162ff981861470804b158a9864a947f2bed798",
+          "lastSyncedAt": "2026-12-17T10:51:08.678Z"
         }
       ]
     },
