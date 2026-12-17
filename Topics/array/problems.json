@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T11:35:32.641Z",
+  "updatedAt": "2026-12-17T11:35:45.815Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2224,6 +2224,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.java",
           "sha": "a65c11f8cc4b5ec87b19b166264c26bacde93581",
           "lastSyncedAt": "2026-12-17T10:42:27.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1674",
+      "title": "Minimum Moves to Make Array Complementary",
+      "slug": "minimum-moves-to-make-array-complementary",
+      "problemName": "1674-minimum-moves-to-make-array-complementary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-make-array-complementary/",
+      "folderPath": "1674-minimum-moves-to-make-array-complementary/",
+      "readmePath": "1674-minimum-moves-to-make-array-complementary/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1674-minimum-moves-to-make-array-complementary.java",
+          "path": "1674-minimum-moves-to-make-array-complementary/1674-minimum-moves-to-make-array-complementary.java",
+          "sha": "ebdab5c0a5b7fca47aefd0eea8980bfd2bff1a90",
+          "lastSyncedAt": "2026-12-17T11:35:45.815Z"
         }
       ]
     },
