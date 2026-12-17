@@ -5,7 +5,7 @@
     "name": "Hash Function",
     "tagId": "61065"
   },
-  "updatedAt": "2026-12-17T10:34:30.128Z",
+  "updatedAt": "2026-12-17T11:01:51.242Z",
   "problems": [
     {
       "frontendId": "705",
@@ -44,6 +44,26 @@
           "path": "0706-design-hashmap/0706-design-hashmap.java",
           "sha": "e72f06c0ed302265ce29c60434c57c23cd5abcc7",
           "lastSyncedAt": "2026-12-17T10:34:30.128Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4033",
+      "title": "Valid K-Unique Subarrays I",
+      "slug": "valid-k-unique-subarrays-i",
+      "problemName": "4033-valid-k-unique-subarrays-i",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-k-unique-subarrays-i/",
+      "folderPath": "4033-valid-k-unique-subarrays-i/",
+      "readmePath": "4033-valid-k-unique-subarrays-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4033-valid-k-unique-subarrays-i.java",
+          "path": "4033-valid-k-unique-subarrays-i/4033-valid-k-unique-subarrays-i.java",
+          "sha": "3a8587ab4c9c64e3478d23b1398bf5973ae0bf29",
+          "lastSyncedAt": "2026-12-17T11:01:51.242Z"
         }
       ]
     }
