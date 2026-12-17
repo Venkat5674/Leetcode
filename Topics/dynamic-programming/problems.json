@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T12:05:58.844Z",
+  "updatedAt": "2026-12-17T12:06:58.801Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1224,6 +1224,26 @@
           "path": "3640-trionic-array-ii/3640-trionic-array-ii.java",
           "sha": "9abaf65b5f1bbf73cea2dbe98eb4c5b07938c7fd",
           "lastSyncedAt": "2026-12-17T12:03:44.902Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3651",
+      "title": "Minimum Cost Path with Teleportations",
+      "slug": "minimum-cost-path-with-teleportations",
+      "problemName": "3651-minimum-cost-path-with-teleportations",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-path-with-teleportations/",
+      "folderPath": "3651-minimum-cost-path-with-teleportations/",
+      "readmePath": "3651-minimum-cost-path-with-teleportations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3651-minimum-cost-path-with-teleportations.java",
+          "path": "3651-minimum-cost-path-with-teleportations/3651-minimum-cost-path-with-teleportations.java",
+          "sha": "f8dfb900b21155fa888f8d8b552a6c7634822cb0",
+          "lastSyncedAt": "2026-12-17T12:06:58.801Z"
         }
       ]
     },
