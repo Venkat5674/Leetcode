@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T11:13:07.735Z",
+  "updatedAt": "2026-12-17T11:17:36.346Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1104,6 +1104,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.js",
           "sha": "5f71e3655e62c1a511100fdd555e28aabcb06e6d",
           "lastSyncedAt": "2026-12-17T10:39:26.936Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "1768-merge-strings-alternately/",
+      "readmePath": "1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1768-merge-strings-alternately.java",
+          "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.java",
+          "sha": "d4898f8b5f87bad0d6412f03b753654c6296e78e",
+          "lastSyncedAt": "2026-12-17T11:17:36.346Z"
         }
       ]
     },
