@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-18T03:08:14.805Z",
+  "updatedAt": "2026-12-18T03:09:50.703Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1003,7 +1003,7 @@
           "filename": "1202-smallest-string-with-swaps.java",
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "e4cd93679166d2279656d16548a25cb8537be48b",
-          "lastSyncedAt": "2026-12-17T10:20:22.259Z"
+          "lastSyncedAt": "2026-12-18T03:09:50.703Z"
         }
       ]
     },
