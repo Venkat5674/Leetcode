@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T13:35:04.812Z",
+  "updatedAt": "2026-12-18T02:59:07.688Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5004,6 +5004,26 @@
           "path": "3488-closest-equal-element-queries/3488-closest-equal-element-queries.java",
           "sha": "22139e7fc30308b98019eeabe2aeba7d3d8da2ac",
           "lastSyncedAt": "2026-12-17T11:42:09.052Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.java",
+          "path": "3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.java",
+          "sha": "2c60edf700ddd82c9e407e72c717fbafcf206262",
+          "lastSyncedAt": "2026-12-18T02:59:07.688Z"
         }
       ]
     },
