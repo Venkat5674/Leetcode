@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-18T03:09:37.064Z",
+  "updatedAt": "2026-12-18T03:11:15.763Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -63,7 +63,7 @@
           "filename": "2076-process-restricted-friend-requests.java",
           "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
           "sha": "e99fdbe405eaaddd031376db32c4a4e574d9c94c",
-          "lastSyncedAt": "2026-12-17T10:21:38.726Z"
+          "lastSyncedAt": "2026-12-18T03:11:15.763Z"
         }
       ]
     },
