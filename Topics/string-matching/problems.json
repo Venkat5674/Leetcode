@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-18T03:03:00.568Z",
+  "updatedAt": "2026-12-18T03:08:14.805Z",
   "problems": [
     {
       "frontendId": "28",
@@ -63,7 +63,7 @@
           "filename": "2301-match-substring-after-replacement.java",
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "5608cff5a93618f79eec27e9e416f699df66d944",
-          "lastSyncedAt": "2026-12-18T03:03:00.568Z"
+          "lastSyncedAt": "2026-12-18T03:08:14.805Z"
         }
       ]
     },
