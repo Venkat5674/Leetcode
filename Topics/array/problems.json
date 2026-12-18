@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T03:01:09.185Z",
+  "updatedAt": "2026-12-18T03:01:15.250Z",
   "problems": [
     {
       "frontendId": "1",
@@ -5903,7 +5903,7 @@
           "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
           "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
           "sha": "618f98490db55a934ad0f053d8a394fc0c87696f",
-          "lastSyncedAt": "2026-12-17T13:31:53.870Z"
+          "lastSyncedAt": "2026-12-18T03:01:15.250Z"
         }
       ]
     },
