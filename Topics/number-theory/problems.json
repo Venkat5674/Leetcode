@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-18T03:07:18.505Z",
+  "updatedAt": "2026-12-18T03:10:17.665Z",
   "problems": [
     {
       "frontendId": "204",
@@ -43,7 +43,7 @@
           "filename": "1201-ugly-number-iii.java",
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "ee42d3e8ab4f69cd8b299ad37f1d72b5b6f6ad5e",
-          "lastSyncedAt": "2026-12-17T10:20:47.196Z"
+          "lastSyncedAt": "2026-12-18T03:10:17.665Z"
         }
       ]
     },
