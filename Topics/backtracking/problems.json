@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-18T03:01:09.185Z",
+  "updatedAt": "2026-12-18T03:01:28.942Z",
   "problems": [
     {
       "frontendId": "22",
@@ -103,7 +103,7 @@
           "filename": "0078-subsets.java",
           "path": "0078-subsets/0078-subsets.java",
           "sha": "075941b985fb3612e0650aaa538492c6df8e172b",
-          "lastSyncedAt": "2026-12-17T13:32:07.415Z"
+          "lastSyncedAt": "2026-12-18T03:01:28.942Z"
         }
       ]
     },
