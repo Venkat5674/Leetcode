@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 1 | 0 | 0 |
+| 2 | 2 | 0 | 0 |
 
 ## Activity
 
@@ -15,22 +15,23 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 1 | 100% |
-| Hash Table | 1 | 100% |
-| Sorting | 1 | 100% |
+| Array | 2 | 100% |
+| Hash Table | 1 | 50% |
+| Prefix Sum | 1 | 50% |
+| Sorting | 1 | 50% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 319 |
+| [Array](Topics/array/) | 320 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 5 |
 | [Binary Search](Topics/binary-search/) | 50 |
@@ -86,7 +87,7 @@ Contains topicwise list of solved problems.
 | [Number Theory](Topics/number-theory/) | 13 |
 | [Ordered Set](Topics/ordered-set/) | 4 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 43 |
+| [Prefix Sum](Topics/prefix-sum/) | 44 |
 | [Primality Test](Topics/primality-test/) | 2 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 4 |
