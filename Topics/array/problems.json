@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T02:22:21.129Z",
+  "updatedAt": "2026-12-19T02:23:46.477Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2831,7 +2831,7 @@
           "filename": "1720-decode-xored-array.java",
           "path": "1720-decode-xored-array/1720-decode-xored-array.java",
           "sha": "c6fe90ac47070447f154c42be80ddf41b6a5effd",
-          "lastSyncedAt": "2026-12-19T02:22:21.129Z"
+          "lastSyncedAt": "2026-12-19T02:23:46.477Z"
         }
       ]
     },
