@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 0 |
 
 ## Activity
 
@@ -15,18 +15,20 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-19 | 4 |
+| 2026-12-19 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 100% |
-| Hash Table | 2 | 50% |
-| Bit Manipulation | 1 | 25% |
-| Counting | 1 | 25% |
-| Prefix Sum | 1 | 25% |
-| Sorting | 1 | 25% |
+| Array | 4 | 80% |
+| Hash Table | 3 | 60% |
+| Counting | 2 | 40% |
+| Bit Manipulation | 1 | 20% |
+| Prefix Sum | 1 | 20% |
+| Queue | 1 | 20% |
+| Sorting | 1 | 20% |
+| String | 1 | 20% |
 
 ## Topics
 
@@ -47,7 +49,7 @@ Contains topicwise list of solved problems.
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 4 |
 | [Combinatorics](Topics/combinatorics/) | 6 |
-| [Counting](Topics/counting/) | 35 |
+| [Counting](Topics/counting/) | 36 |
 | [Counting Sort](Topics/counting-sort/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 9 |
@@ -68,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 57 |
 | [Hash Function](Topics/hash-function/) | 4 |
-| [Hash Table](Topics/hash-table/) | 135 |
+| [Hash Table](Topics/hash-table/) | 136 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
@@ -92,7 +94,7 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 44 |
 | [Primality Test](Topics/primality-test/) | 2 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
-| [Queue](Topics/queue/) | 4 |
+| [Queue](Topics/queue/) | 5 |
 | [Quickselect](Topics/quickselect/) | 2 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
@@ -108,7 +110,7 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 85 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 39 |
-| [String](Topics/string/) | 152 |
+| [String](Topics/string/) | 153 |
 | [String Matching](Topics/string-matching/) | 4 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 20 |
