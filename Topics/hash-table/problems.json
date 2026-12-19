@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T02:06:45.358Z",
+  "updatedAt": "2026-12-19T02:18:14.401Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1552,6 +1552,26 @@
           "path": "1980-find-unique-binary-string/1980-find-unique-binary-string.java",
           "sha": "d828f1017857afc02c5e860f1f803448931fad86",
           "lastSyncedAt": "2026-12-17T11:53:58.994Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2006",
+      "title": "Count Number of Pairs With Absolute Difference K",
+      "slug": "count-number-of-pairs-with-absolute-difference-k",
+      "problemName": "2006-count-number-of-pairs-with-absolute-difference-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k/",
+      "folderPath": "2006-count-number-of-pairs-with-absolute-difference-k/",
+      "readmePath": "2006-count-number-of-pairs-with-absolute-difference-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2006-count-number-of-pairs-with-absolute-difference-k.java",
+          "path": "2006-count-number-of-pairs-with-absolute-difference-k/2006-count-number-of-pairs-with-absolute-difference-k.java",
+          "sha": "d1e312f42795e7322b0abe9e483b69bf44b3db0b",
+          "lastSyncedAt": "2026-12-19T02:18:14.401Z"
         }
       ]
     },
