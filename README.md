@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 2 | 2 | 0 | 0 |
+| 3 | 3 | 0 | 0 |
 
 ## Activity
 
@@ -15,23 +15,24 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-19 | 2 |
+| 2026-12-19 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 100% |
-| Hash Table | 1 | 50% |
-| Prefix Sum | 1 | 50% |
-| Sorting | 1 | 50% |
+| Array | 3 | 100% |
+| Hash Table | 2 | 67% |
+| Counting | 1 | 33% |
+| Prefix Sum | 1 | 33% |
+| Sorting | 1 | 33% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 320 |
+| [Array](Topics/array/) | 321 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 5 |
 | [Binary Search](Topics/binary-search/) | 50 |
@@ -45,7 +46,7 @@ Contains topicwise list of solved problems.
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 4 |
 | [Combinatorics](Topics/combinatorics/) | 6 |
-| [Counting](Topics/counting/) | 34 |
+| [Counting](Topics/counting/) | 35 |
 | [Counting Sort](Topics/counting-sort/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 9 |
@@ -66,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 57 |
 | [Hash Function](Topics/hash-function/) | 4 |
-| [Hash Table](Topics/hash-table/) | 134 |
+| [Hash Table](Topics/hash-table/) | 135 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
