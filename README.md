@@ -5,45 +5,23 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 493 | 214 | 208 | 71 |
+| 0 | 0 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 53 days | 268 |
+| 0 days | 0 days | 0 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-21 | 1 |
-| 2026-10-22 | 1 |
-| 2026-10-24 | 1 |
-| 2026-10-25 | 2 |
-| 2026-10-26 | 1 |
-| 2026-10-27 | 1 |
-| 2026-10-28 | 1 |
-| 2026-10-29 | 2 |
-| 2026-10-31 | 1 |
-| 2026-11-01 | 2 |
-| 2026-11-02 | 3 |
-| 2026-11-03 | 1 |
-| 2026-11-04 | 1 |
-| 2026-12-18 | 1 |
+| - | 0 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 269 | 55% |
-| String | 136 | 28% |
-| Hash Table | 121 | 25% |
-| Math | 89 | 18% |
-| Sorting | 73 | 15% |
-| Dynamic Programming | 64 | 13% |
-| Two Pointers | 57 | 12% |
-| Greedy | 46 | 9% |
-| Binary Search | 44 | 9% |
-| Matrix | 37 | 8% |
+| - | 0 | 0% |
 
 ## Topics
 
