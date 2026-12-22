@@ -5,32 +5,34 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 6 | 5 | 0 | 1 |
+| 7 | 6 | 0 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 2 |
+| 2 days | 2 days | 3 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-19 | 5 |
 | 2026-12-21 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 67% |
-| Hash Table | 3 | 50% |
-| Counting | 2 | 33% |
-| String | 2 | 33% |
-| Bit Manipulation | 1 | 17% |
-| Dynamic Programming | 1 | 17% |
-| Prefix Sum | 1 | 17% |
-| Queue | 1 | 17% |
-| Sorting | 1 | 17% |
+| Array | 4 | 57% |
+| Hash Table | 4 | 57% |
+| Counting | 3 | 43% |
+| String | 3 | 43% |
+| Sorting | 2 | 29% |
+| Bit Manipulation | 1 | 14% |
+| Dynamic Programming | 1 | 14% |
+| Greedy | 1 | 14% |
+| Prefix Sum | 1 | 14% |
+| Queue | 1 | 14% |
 
 ## Topics
 
@@ -51,7 +53,7 @@ Contains topicwise list of solved problems.
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 4 |
 | [Combinatorics](Topics/combinatorics/) | 6 |
-| [Counting](Topics/counting/) | 36 |
+| [Counting](Topics/counting/) | 37 |
 | [Counting Sort](Topics/counting-sort/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 9 |
@@ -70,9 +72,9 @@ Contains topicwise list of solved problems.
 | [Geometry](Topics/geometry/) | 3 |
 | [Graph Theory](Topics/graph/) | 16 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
-| [Greedy](Topics/greedy/) | 57 |
+| [Greedy](Topics/greedy/) | 58 |
 | [Hash Function](Topics/hash-function/) | 4 |
-| [Hash Table](Topics/hash-table/) | 136 |
+| [Hash Table](Topics/hash-table/) | 137 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
@@ -109,10 +111,10 @@ Contains topicwise list of solved problems.
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 33 |
 | [Sliding Window](Topics/sliding-window/) | 43 |
-| [Sorting](Topics/sorting/) | 85 |
+| [Sorting](Topics/sorting/) | 86 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 39 |
-| [String](Topics/string/) | 154 |
+| [String](Topics/string/) | 155 |
 | [String Matching](Topics/string-matching/) | 4 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 20 |
