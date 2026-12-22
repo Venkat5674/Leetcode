@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T03:38:40.849Z",
+  "updatedAt": "2026-12-22T03:38:05.301Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2372,6 +2372,26 @@
           "path": "3532-path-existence-queries-in-a-graph-i/3532-path-existence-queries-in-a-graph-i.java",
           "sha": "06b7217b3f32f4343ae758a4df10b62d5b01e9e4",
           "lastSyncedAt": "2026-12-17T11:23:52.269Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "sha": "b266d0137b5a6aea5e0a23391ed18d751487c0a0",
+          "lastSyncedAt": "2026-12-22T03:38:05.301Z"
         }
       ]
     },
