@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 7 | 6 | 0 | 1 |
+| 8 | 6 | 1 | 1 |
 
 ## Activity
 
@@ -17,29 +17,29 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | 2026-12-19 | 5 |
 | 2026-12-21 | 1 |
-| 2026-12-22 | 1 |
+| 2026-12-22 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 57% |
-| Hash Table | 4 | 57% |
-| Counting | 3 | 43% |
-| String | 3 | 43% |
-| Sorting | 2 | 29% |
-| Bit Manipulation | 1 | 14% |
-| Dynamic Programming | 1 | 14% |
-| Greedy | 1 | 14% |
-| Prefix Sum | 1 | 14% |
-| Queue | 1 | 14% |
+| Array | 5 | 63% |
+| Hash Table | 4 | 50% |
+| Counting | 3 | 38% |
+| String | 3 | 38% |
+| Sorting | 2 | 25% |
+| Bit Manipulation | 1 | 13% |
+| Dynamic Programming | 1 | 13% |
+| Greedy | 1 | 13% |
+| Matrix | 1 | 13% |
+| Prefix Sum | 1 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 322 |
+| [Array](Topics/array/) | 323 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 5 |
 | [Binary Search](Topics/binary-search/) | 50 |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 98 |
-| [Matrix](Topics/matrix/) | 41 |
+| [Matrix](Topics/matrix/) | 42 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 4 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
@@ -109,7 +109,7 @@ Contains topicwise list of solved problems.
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 6 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 33 |
+| [Simulation](Topics/simulation/) | 34 |
 | [Sliding Window](Topics/sliding-window/) | 43 |
 | [Sorting](Topics/sorting/) | 86 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
