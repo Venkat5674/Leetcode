@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T10:41:00.124Z",
+  "updatedAt": "2026-12-22T10:26:11.098Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "de06b52bda08d34b5bec98847fbdba02075ca27e",
           "lastSyncedAt": "2026-12-17T10:47:50.570Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "0054-spiral-matrix/",
+      "readmePath": "0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0054-spiral-matrix.java",
+          "path": "0054-spiral-matrix/0054-spiral-matrix.java",
+          "sha": "94a0954903666f9f093fb803ed35aa22d81fd1e3",
+          "lastSyncedAt": "2026-12-22T10:26:11.098Z"
         }
       ]
     },
