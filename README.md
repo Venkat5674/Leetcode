@@ -5,34 +5,35 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 6 | 1 | 1 |
+| 9 | 6 | 1 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 3 |
+| 3 days | 3 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-19 | 5 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 2 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 5 | 63% |
-| Hash Table | 4 | 50% |
-| Counting | 3 | 38% |
-| String | 3 | 38% |
-| Sorting | 2 | 25% |
-| Bit Manipulation | 1 | 13% |
-| Dynamic Programming | 1 | 13% |
-| Greedy | 1 | 13% |
-| Matrix | 1 | 13% |
-| Prefix Sum | 1 | 13% |
+| Array | 5 | 56% |
+| Hash Table | 5 | 56% |
+| String | 4 | 44% |
+| Counting | 3 | 33% |
+| Dynamic Programming | 2 | 22% |
+| Sorting | 2 | 22% |
+| Bit Manipulation | 1 | 11% |
+| Greedy | 1 | 11% |
+| Matrix | 1 | 11% |
+| Prefix Sum | 1 | 11% |
 
 ## Topics
 
@@ -61,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 10 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 19 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 77 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 78 |
 | [Enumeration](Topics/enumeration/) | 19 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 4 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -74,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 58 |
 | [Hash Function](Topics/hash-function/) | 4 |
-| [Hash Table](Topics/hash-table/) | 137 |
+| [Hash Table](Topics/hash-table/) | 138 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
@@ -114,7 +115,7 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 86 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 39 |
-| [String](Topics/string/) | 155 |
+| [String](Topics/string/) | 156 |
 | [String Matching](Topics/string-matching/) | 4 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 20 |
