@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 6 | 2 | 2 |
+| 11 | 6 | 3 | 2 |
 
 ## Activity
 
@@ -19,22 +19,22 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-22 | 2 |
 | 2026-12-23 | 1 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 6 | 60% |
-| Hash Table | 5 | 50% |
-| String | 4 | 40% |
-| Counting | 3 | 30% |
-| Dynamic Programming | 2 | 20% |
-| Matrix | 2 | 20% |
-| Simulation | 2 | 20% |
-| Sorting | 2 | 20% |
-| Bit Manipulation | 1 | 10% |
-| Greedy | 1 | 10% |
+| Array | 6 | 55% |
+| Hash Table | 5 | 45% |
+| String | 4 | 36% |
+| Counting | 3 | 27% |
+| Dynamic Programming | 2 | 18% |
+| Matrix | 2 | 18% |
+| Simulation | 2 | 18% |
+| Sorting | 2 | 18% |
+| Bit Manipulation | 1 | 9% |
+| Brainteaser | 1 | 9% |
 
 ## Topics
 
@@ -51,6 +51,7 @@ Contains topicwise list of solved problems.
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 26 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 4 |
@@ -85,7 +86,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 98 |
+| [Math](Topics/math/) | 99 |
 | [Matrix](Topics/matrix/) | 43 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 4 |
