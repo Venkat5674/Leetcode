@@ -5,7 +5,7 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-12-17T11:27:04.165Z",
+  "updatedAt": "2026-12-24T03:17:38.394Z",
   "problems": [
     {
       "frontendId": "148",
@@ -43,7 +43,7 @@
           "filename": "0912-sort-an-array.java",
           "path": "0912-sort-an-array/0912-sort-an-array.java",
           "sha": "b030f6f1e15ef699ac34a174073224bf558bed33",
-          "lastSyncedAt": "2026-12-17T10:22:21.091Z"
+          "lastSyncedAt": "2026-12-24T03:17:38.394Z"
         }
       ]
     },
