@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 11 | 6 | 3 | 2 |
+| 12 | 6 | 4 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 5 |
+| 5 days | 5 days | 6 |
 
 | Date | Problems |
 | --- | ---: |
@@ -20,21 +20,22 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 2 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 2 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 6 | 55% |
-| Hash Table | 5 | 45% |
-| String | 4 | 36% |
-| Counting | 3 | 27% |
-| Dynamic Programming | 2 | 18% |
-| Matrix | 2 | 18% |
-| Simulation | 2 | 18% |
-| Sorting | 2 | 18% |
-| Bit Manipulation | 1 | 9% |
-| Brainteaser | 1 | 9% |
+| Array | 6 | 50% |
+| Hash Table | 5 | 42% |
+| String | 4 | 33% |
+| Counting | 3 | 25% |
+| Bit Manipulation | 2 | 17% |
+| Dynamic Programming | 2 | 17% |
+| Math | 2 | 17% |
+| Matrix | 2 | 17% |
+| Simulation | 2 | 17% |
+| Sorting | 2 | 17% |
 
 ## Topics
 
@@ -47,12 +48,12 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 50 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
 | [Binary Tree](Topics/binary-tree/) | 15 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 38 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 39 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 26 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 27 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 4 |
 | [Combinatorics](Topics/combinatorics/) | 6 |
@@ -60,7 +61,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 9 |
-| [Depth-First Search](Topics/depth-first-search/) | 32 |
+| [Depth-First Search](Topics/depth-first-search/) | 33 |
 | [Design](Topics/design/) | 10 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 19 |
@@ -86,7 +87,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 99 |
+| [Math](Topics/math/) | 100 |
 | [Matrix](Topics/matrix/) | 43 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 4 |
