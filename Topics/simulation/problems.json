@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-24T03:13:25.925Z",
+  "updatedAt": "2026-12-26T03:25:31.789Z",
   "problems": [
     {
       "frontendId": "54",
@@ -684,6 +684,26 @@
           "path": "3838-weighted-word-mapping/3838-weighted-word-mapping.java",
           "sha": "793d8d4548ef649d6d5d2fbddd7cc9b7397db4f4",
           "lastSyncedAt": "2026-12-17T11:29:23.696Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "a77054365827efc317859b4eb6598ff828d88f7a",
+          "lastSyncedAt": "2026-12-26T03:25:31.789Z"
         }
       ]
     },
