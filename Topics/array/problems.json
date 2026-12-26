@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T03:25:31.789Z",
+  "updatedAt": "2026-12-26T10:25:14.125Z",
   "problems": [
     {
       "frontendId": "1",
@@ -137,6 +137,14 @@
       "folderPath": "0033-search-in-rotated-sorted-array/",
       "readmePath": "0033-search-in-rotated-sorted-array/README.md",
       "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0033-search-in-rotated-sorted-array.java",
+          "path": "0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+          "sha": "2441577b0ae0c6d2ebe23cc4cee86f057d95c49a",
+          "lastSyncedAt": "2026-12-26T10:25:14.125Z"
+        },
         {
           "language": "JavaScript",
           "extension": ".js",
