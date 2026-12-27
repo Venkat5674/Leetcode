@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 14 | 7 | 5 | 2 |
+| 15 | 8 | 5 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 6 days | 7 |
+| 7 days | 7 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,21 +22,22 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 2 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 2 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 57% |
-| Hash Table | 6 | 43% |
-| String | 4 | 29% |
-| Counting | 3 | 21% |
-| Simulation | 3 | 21% |
-| Sorting | 3 | 21% |
-| Bit Manipulation | 2 | 14% |
-| Dynamic Programming | 2 | 14% |
-| Math | 2 | 14% |
-| Matrix | 2 | 14% |
+| Array | 8 | 53% |
+| Hash Table | 6 | 40% |
+| String | 5 | 33% |
+| Simulation | 4 | 27% |
+| Counting | 3 | 20% |
+| Math | 3 | 20% |
+| Sorting | 3 | 20% |
+| Bit Manipulation | 2 | 13% |
+| Dynamic Programming | 2 | 13% |
+| Matrix | 2 | 13% |
 
 ## Topics
 
@@ -88,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 100 |
+| [Math](Topics/math/) | 101 |
 | [Matrix](Topics/matrix/) | 43 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 4 |
@@ -114,12 +115,12 @@ Contains topicwise list of solved problems.
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 6 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 36 |
+| [Simulation](Topics/simulation/) | 37 |
 | [Sliding Window](Topics/sliding-window/) | 43 |
 | [Sorting](Topics/sorting/) | 87 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 39 |
-| [String](Topics/string/) | 156 |
+| [String](Topics/string/) | 157 |
 | [String Matching](Topics/string-matching/) | 4 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 20 |
