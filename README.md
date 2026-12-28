@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 16 | 8 | 6 | 2 |
+| 17 | 9 | 6 | 2 |
 
 ## Activity
 
@@ -23,22 +23,22 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 9 | 56% |
-| Hash Table | 6 | 38% |
-| String | 5 | 31% |
-| Simulation | 4 | 25% |
-| Counting | 3 | 19% |
-| Math | 3 | 19% |
-| Sorting | 3 | 19% |
-| Bit Manipulation | 2 | 13% |
-| Dynamic Programming | 2 | 13% |
-| Matrix | 2 | 13% |
+| Array | 9 | 53% |
+| Hash Table | 6 | 35% |
+| String | 5 | 29% |
+| Math | 4 | 24% |
+| Simulation | 4 | 24% |
+| Counting | 3 | 18% |
+| Sorting | 3 | 18% |
+| Binary Search | 2 | 12% |
+| Bit Manipulation | 2 | 12% |
+| Dynamic Programming | 2 | 12% |
 
 ## Topics
 
@@ -48,7 +48,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 326 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 5 |
-| [Binary Search](Topics/binary-search/) | 50 |
+| [Binary Search](Topics/binary-search/) | 51 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
 | [Binary Tree](Topics/binary-tree/) | 15 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 39 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 19 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 101 |
+| [Math](Topics/math/) | 102 |
 | [Matrix](Topics/matrix/) | 43 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 4 |
@@ -98,6 +98,7 @@ Contains topicwise list of solved problems.
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 6 |
+| [Newton's Method](Topics/newtons-method/) | 1 |
 | [Nim Game](Topics/nim-game/) | 2 |
 | [Number Theory](Topics/number-theory/) | 13 |
 | [Ordered Set](Topics/ordered-set/) | 4 |
