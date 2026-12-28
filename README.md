@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 15 | 8 | 5 | 2 |
+| 16 | 8 | 6 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 7 days | 7 days | 8 |
+| 8 days | 8 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,18 +23,19 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 53% |
-| Hash Table | 6 | 40% |
-| String | 5 | 33% |
-| Simulation | 4 | 27% |
-| Counting | 3 | 20% |
-| Math | 3 | 20% |
-| Sorting | 3 | 20% |
+| Array | 9 | 56% |
+| Hash Table | 6 | 38% |
+| String | 5 | 31% |
+| Simulation | 4 | 25% |
+| Counting | 3 | 19% |
+| Math | 3 | 19% |
+| Sorting | 3 | 19% |
 | Bit Manipulation | 2 | 13% |
 | Dynamic Programming | 2 | 13% |
 | Matrix | 2 | 13% |
@@ -44,7 +45,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 325 |
+| [Array](Topics/array/) | 326 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 5 |
 | [Binary Search](Topics/binary-search/) | 50 |
@@ -101,7 +102,7 @@ Contains topicwise list of solved problems.
 | [Number Theory](Topics/number-theory/) | 13 |
 | [Ordered Set](Topics/ordered-set/) | 4 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 44 |
+| [Prefix Sum](Topics/prefix-sum/) | 45 |
 | [Primality Test](Topics/primality-test/) | 2 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 5 |
