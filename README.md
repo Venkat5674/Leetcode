@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 17 | 9 | 6 | 2 |
+| 18 | 9 | 6 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 8 days | 9 |
+| 9 days | 9 days | 10 |
 
 | Date | Problems |
 | --- | ---: |
@@ -24,34 +24,36 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 2 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 9 | 53% |
-| Hash Table | 6 | 35% |
-| String | 5 | 29% |
-| Math | 4 | 24% |
-| Simulation | 4 | 24% |
-| Counting | 3 | 18% |
-| Sorting | 3 | 18% |
-| Binary Search | 2 | 12% |
-| Bit Manipulation | 2 | 12% |
-| Dynamic Programming | 2 | 12% |
+| Array | 10 | 56% |
+| Hash Table | 6 | 33% |
+| String | 5 | 28% |
+| Math | 4 | 22% |
+| Simulation | 4 | 22% |
+| Bit Manipulation | 3 | 17% |
+| Counting | 3 | 17% |
+| Dynamic Programming | 3 | 17% |
+| Sorting | 3 | 17% |
+| Binary Search | 2 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 326 |
+| [Array](Topics/array/) | 327 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 5 |
 | [Binary Search](Topics/binary-search/) | 51 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
 | [Binary Tree](Topics/binary-tree/) | 15 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 39 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 40 |
+| [Bitmask](Topics/bitmask/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
@@ -68,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 10 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 19 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 78 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 79 |
 | [Enumeration](Topics/enumeration/) | 19 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 4 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -77,7 +79,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Game Theory](Topics/game-theory/) | 9 |
 | [Geometry](Topics/geometry/) | 3 |
-| [Graph Theory](Topics/graph/) | 16 |
+| [Graph Theory](Topics/graph/) | 17 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 58 |
 | [Hash Function](Topics/hash-function/) | 4 |
@@ -124,7 +126,7 @@ Contains topicwise list of solved problems.
 | [Stack](Topics/stack/) | 39 |
 | [String](Topics/string/) | 157 |
 | [String Matching](Topics/string-matching/) | 4 |
-| [Topological Sort](Topics/topological-sort/) | 2 |
+| [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tree](Topics/tree/) | 20 |
 | [Trie](Topics/trie/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 66 |
