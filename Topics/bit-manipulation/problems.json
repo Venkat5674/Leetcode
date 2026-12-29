@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-25T16:08:35.629Z",
+  "updatedAt": "2026-12-29T01:56:06.533Z",
   "problems": [
     {
       "frontendId": "67",
@@ -564,6 +564,26 @@
           "path": "3513-number-of-unique-xor-triplets-i/3513-number-of-unique-xor-triplets-i.java",
           "sha": "6e1c93309964b1d7ccbdbe92b5fa0f9992a88a7f",
           "lastSyncedAt": "2026-12-17T11:16:15.550Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "problemName": "3530-maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+      "folderPath": "3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "readmePath": "3530-maximum-profit-from-valid-topological-order-in-dag/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "path": "3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "sha": "e2256e494a574687749004888e5c72bd083a6597",
+          "lastSyncedAt": "2026-12-29T01:56:06.533Z"
         }
       ]
     },
