@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 9 | 6 | 3 |
+| 19 | 9 | 7 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 9 days | 10 |
+| 10 days | 10 days | 11 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,20 +25,21 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 56% |
-| Hash Table | 6 | 33% |
-| String | 5 | 28% |
-| Math | 4 | 22% |
-| Simulation | 4 | 22% |
-| Bit Manipulation | 3 | 17% |
-| Counting | 3 | 17% |
-| Dynamic Programming | 3 | 17% |
-| Sorting | 3 | 17% |
+| Array | 10 | 53% |
+| Hash Table | 7 | 37% |
+| String | 6 | 32% |
+| Math | 4 | 21% |
+| Simulation | 4 | 21% |
+| Bit Manipulation | 3 | 16% |
+| Counting | 3 | 16% |
+| Dynamic Programming | 3 | 16% |
+| Sorting | 3 | 16% |
 | Binary Search | 2 | 11% |
 
 ## Topics
