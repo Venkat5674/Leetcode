@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 19 | 9 | 7 | 3 |
+| 20 | 10 | 7 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 10 days | 10 days | 11 |
+| 11 days | 11 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -26,21 +26,22 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 2 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 53% |
-| Hash Table | 7 | 37% |
-| String | 6 | 32% |
-| Math | 4 | 21% |
-| Simulation | 4 | 21% |
-| Bit Manipulation | 3 | 16% |
-| Counting | 3 | 16% |
-| Dynamic Programming | 3 | 16% |
-| Sorting | 3 | 16% |
-| Binary Search | 2 | 11% |
+| Array | 10 | 50% |
+| Hash Table | 7 | 35% |
+| String | 6 | 30% |
+| Math | 4 | 20% |
+| Simulation | 4 | 20% |
+| Bit Manipulation | 3 | 15% |
+| Counting | 3 | 15% |
+| Dynamic Programming | 3 | 15% |
+| Sorting | 3 | 15% |
+| Binary Search | 2 | 10% |
 
 ## Topics
 
@@ -80,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Game Theory](Topics/game-theory/) | 9 |
 | [Geometry](Topics/geometry/) | 3 |
-| [Graph Theory](Topics/graph/) | 17 |
+| [Graph Theory](Topics/graph/) | 18 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 58 |
 | [Hash Function](Topics/hash-function/) | 4 |
